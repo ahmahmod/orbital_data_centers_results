@@ -1,0 +1,1757 @@
+[E3] mode=aware; scheduler=BatchScheduler
+[E3] topology=full_mesh; required_edges=12
+[DILOCO64] Step=1 Loss=4.7128 Samples=32 Elapsed=0.4s Speed=2.79 steps/s
+[DILOCO64] Step=20 Loss=5.4650 Samples=640 Elapsed=0.6s Speed=31.65 steps/s
+[DILOCO64] Step=40 Loss=4.8944 Samples=1280 Elapsed=0.9s Speed=43.86 steps/s
+[DILOCO64] Step=60 Loss=4.6351 Samples=1920 Elapsed=1.2s Speed=50.50 steps/s
+[E3] batch_outer_000000064 WAIT_READY 
+[E3] batch_outer_000000064 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000000064 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=80 Loss=4.5941 Samples=2560 Elapsed=4.3s Speed=18.65 steps/s
+[DILOCO64] Step=100 Loss=4.5106 Samples=3200 Elapsed=4.5s Speed=22.02 steps/s
+[DILOCO64] Step=120 Loss=4.6935 Samples=3840 Elapsed=4.8s Speed=25.04 steps/s
+[E3] batch_outer_000000064 DRAIN K=2
+[E3] batch_outer_000000064 DONE drain_s=0.219 overrun=0
+[DILOCO64] Step=140 Loss=4.3534 Samples=4480 Elapsed=7.4s Speed=19.02 steps/s
+[DILOCO64] Step=160 Loss=4.4306 Samples=5120 Elapsed=7.6s Speed=21.02 steps/s
+[DILOCO64] Step=180 Loss=4.4880 Samples=5760 Elapsed=7.9s Speed=22.90 steps/s
+[E3] batch_outer_000000192 WAIT_READY 
+[E3] batch_outer_000000192 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000000192 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=200 Loss=4.3300 Samples=6400 Elapsed=10.0s Speed=20.04 steps/s
+[DILOCO64] Step=220 Loss=4.2243 Samples=7040 Elapsed=10.3s Speed=21.46 steps/s
+[DILOCO64] Step=240 Loss=4.3569 Samples=7680 Elapsed=10.5s Speed=22.81 steps/s
+[E3] batch_outer_000000192 DRAIN K=2
+[E3] batch_outer_000000192 DONE drain_s=0.164 overrun=0
+[DILOCO64] Step=260 Loss=4.0670 Samples=8320 Elapsed=12.5s Speed=20.82 steps/s
+[DILOCO64] Step=280 Loss=4.0402 Samples=8960 Elapsed=12.7s Speed=21.98 steps/s
+[DILOCO64] Step=300 Loss=3.8396 Samples=9600 Elapsed=13.0s Speed=23.10 steps/s
+[E3] batch_outer_000000320 WAIT_READY 
+[E3] batch_outer_000000320 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000000320 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=320 Loss=4.1395 Samples=10240 Elapsed=14.7s Speed=21.82 steps/s
+[DILOCO64] Step=340 Loss=4.0779 Samples=10880 Elapsed=14.9s Speed=22.76 steps/s
+[DILOCO64] Step=360 Loss=4.0808 Samples=11506 Elapsed=15.4s Speed=23.37 steps/s
+[DILOCO64] Step=380 Loss=4.2511 Samples=12146 Elapsed=15.7s Speed=24.24 steps/s
+[E3] batch_outer_000000320 DRAIN K=2
+[E3] batch_outer_000000320 DONE drain_s=0.11 overrun=0
+[DILOCO64] Step=400 Loss=4.0189 Samples=12786 Elapsed=17.5s Speed=22.86 steps/s
+[DILOCO64] Step=420 Loss=4.1547 Samples=13426 Elapsed=17.8s Speed=23.66 steps/s
+[DILOCO64] Step=440 Loss=4.0038 Samples=14066 Elapsed=18.0s Speed=24.44 steps/s
+[E3] batch_outer_000000448 WAIT_READY 
+[E3] batch_outer_000000448 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000000448 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=460 Loss=4.2191 Samples=14706 Elapsed=19.7s Speed=23.31 steps/s
+[DILOCO64] Step=480 Loss=3.7511 Samples=15346 Elapsed=20.0s Speed=24.02 steps/s
+[DILOCO64] Step=500 Loss=4.1808 Samples=15986 Elapsed=20.2s Speed=24.71 steps/s
+[E3] batch_outer_000000448 DRAIN K=2
+[E3] batch_outer_000000448 DONE drain_s=0.116 overrun=0
+[DILOCO64] Step=520 Loss=3.9325 Samples=16626 Elapsed=21.9s Speed=23.77 steps/s
+[DILOCO64] Step=540 Loss=3.8276 Samples=17266 Elapsed=22.1s Speed=24.40 steps/s
+[DILOCO64] Step=560 Loss=3.9626 Samples=17906 Elapsed=22.4s Speed=25.02 steps/s
+[E3] batch_outer_000000576 WAIT_READY 
+[E3] batch_outer_000000576 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000000576 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=580 Loss=4.1451 Samples=18546 Elapsed=24.0s Speed=24.16 steps/s
+[DILOCO64] Step=600 Loss=3.8457 Samples=19186 Elapsed=24.3s Speed=24.73 steps/s
+[DILOCO64] Step=620 Loss=4.2147 Samples=19826 Elapsed=24.5s Speed=25.28 steps/s
+[E3] batch_outer_000000576 DRAIN K=2
+[E3] batch_outer_000000576 DONE drain_s=0.111 overrun=0
+[DILOCO64] Step=640 Loss=3.8697 Samples=20466 Elapsed=26.1s Speed=24.54 steps/s
+[DILOCO64] Step=660 Loss=4.1080 Samples=21106 Elapsed=26.3s Speed=25.06 steps/s
+[DILOCO64] Step=680 Loss=3.8441 Samples=21746 Elapsed=26.6s Speed=25.58 steps/s
+[DILOCO64] Step=700 Loss=3.9358 Samples=22386 Elapsed=26.8s Speed=26.08 steps/s
+[E3] batch_outer_000000704 WAIT_READY 
+[E3] batch_outer_000000704 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000000704 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=720 Loss=4.0215 Samples=23012 Elapsed=28.7s Speed=25.13 steps/s
+[DILOCO64] Step=740 Loss=4.1297 Samples=23652 Elapsed=28.9s Speed=25.58 steps/s
+[DILOCO64] Step=760 Loss=4.2364 Samples=24292 Elapsed=29.2s Speed=26.00 steps/s
+[E3] batch_outer_000000704 DRAIN K=2
+[E3] batch_outer_000000704 DONE drain_s=0.11 overrun=0
+[DILOCO64] Step=780 Loss=3.7913 Samples=24932 Elapsed=30.6s Speed=25.47 steps/s
+[DILOCO64] Step=800 Loss=3.5915 Samples=25572 Elapsed=30.9s Speed=25.90 steps/s
+[DILOCO64] Step=820 Loss=3.7735 Samples=26212 Elapsed=31.2s Speed=26.32 steps/s
+[E3] batch_outer_000000832 WAIT_READY 
+[E3] batch_outer_000000832 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000000832 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=840 Loss=3.8168 Samples=26852 Elapsed=32.5s Speed=25.82 steps/s
+[DILOCO64] Step=860 Loss=3.9708 Samples=27492 Elapsed=32.8s Speed=26.23 steps/s
+[DILOCO64] Step=880 Loss=4.0475 Samples=28132 Elapsed=33.0s Speed=26.63 steps/s
+[E3] batch_outer_000000832 DRAIN K=2
+[E3] batch_outer_000000832 DONE drain_s=0.113 overrun=0
+[DILOCO64] Step=900 Loss=3.6827 Samples=28772 Elapsed=34.5s Speed=26.06 steps/s
+[DILOCO64] Step=920 Loss=3.9249 Samples=29412 Elapsed=34.8s Speed=26.45 steps/s
+[DILOCO64] Step=940 Loss=3.4424 Samples=30052 Elapsed=35.1s Speed=26.81 steps/s
+[E3] batch_outer_000000960 WAIT_READY 
+[E3] batch_outer_000000960 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000000960 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=960 Loss=4.0316 Samples=30692 Elapsed=36.4s Speed=26.37 steps/s
+[DILOCO64] Step=980 Loss=3.5888 Samples=31332 Elapsed=36.7s Speed=26.73 steps/s
+[DILOCO64] Step=1000 Loss=3.8014 Samples=31972 Elapsed=36.9s Speed=27.09 steps/s
+[DILOCO64] Step=1020 Loss=3.7235 Samples=32612 Elapsed=37.2s Speed=27.44 steps/s
+[E3] batch_outer_000000960 DRAIN K=2
+[E3] batch_outer_000000960 DONE drain_s=0.059 overrun=0
+[DILOCO64] Step=1040 Loss=4.1232 Samples=33252 Elapsed=38.5s Speed=27.01 steps/s
+[DILOCO64] Step=1060 Loss=3.9288 Samples=33878 Elapsed=38.8s Speed=27.34 steps/s
+[DILOCO64] Step=1080 Loss=3.3674 Samples=34518 Elapsed=39.2s Speed=27.53 steps/s
+[E3] batch_outer_000001088 WAIT_READY 
+[E3] batch_outer_000001088 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000001088 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=1100 Loss=3.4931 Samples=35158 Elapsed=40.5s Speed=27.13 steps/s
+[DILOCO64] Step=1120 Loss=3.5115 Samples=35798 Elapsed=40.8s Speed=27.45 steps/s
+[DILOCO64] Step=1140 Loss=4.2096 Samples=36438 Elapsed=41.1s Speed=27.77 steps/s
+[E3] batch_outer_000001088 DRAIN K=2
+[E3] batch_outer_000001088 DONE drain_s=0.109 overrun=0
+[DILOCO64] Step=1160 Loss=3.8606 Samples=37078 Elapsed=42.4s Speed=27.39 steps/s
+[DILOCO64] Step=1180 Loss=4.3500 Samples=37718 Elapsed=42.6s Speed=27.70 steps/s
+[DILOCO64] Step=1200 Loss=3.8558 Samples=38358 Elapsed=42.9s Speed=28.00 steps/s
+[E3] batch_outer_000001216 WAIT_READY 
+[E3] batch_outer_000001216 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000001216 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=1220 Loss=3.9447 Samples=38998 Elapsed=44.3s Speed=27.53 steps/s
+[DILOCO64] Step=1240 Loss=3.7232 Samples=39638 Elapsed=44.6s Speed=27.82 steps/s
+[DILOCO64] Step=1260 Loss=3.6067 Samples=40278 Elapsed=44.8s Speed=28.10 steps/s
+[E3] batch_outer_000001216 DRAIN K=2
+[E3] batch_outer_000001216 DONE drain_s=0.06 overrun=0
+[DILOCO64] Step=1280 Loss=4.0729 Samples=40918 Elapsed=46.0s Speed=27.81 steps/s
+[DILOCO64] Step=1300 Loss=4.0564 Samples=41558 Elapsed=46.3s Speed=28.07 steps/s
+[DILOCO64] Step=1320 Loss=3.9764 Samples=42198 Elapsed=46.6s Speed=28.34 steps/s
+[DILOCO64] Step=1340 Loss=3.4781 Samples=42838 Elapsed=46.9s Speed=28.60 steps/s
+[E3] batch_outer_000001344 WAIT_READY 
+[E3] batch_outer_000001344 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000001344 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=1360 Loss=3.7614 Samples=43478 Elapsed=47.7s Speed=28.49 steps/s
+[DILOCO64] Step=1380 Loss=3.7384 Samples=44118 Elapsed=48.0s Speed=28.75 steps/s
+[DILOCO64] Step=1400 Loss=3.2972 Samples=44758 Elapsed=48.3s Speed=29.00 steps/s
+[E3] batch_outer_000001344 DRAIN K=2
+[E3] batch_outer_000001344 DONE drain_s=0.056 overrun=0
+[DILOCO64] Step=1420 Loss=3.3276 Samples=45384 Elapsed=49.4s Speed=28.76 steps/s
+[DILOCO64] Step=1440 Loss=3.3825 Samples=46024 Elapsed=49.6s Speed=29.01 steps/s
+[DILOCO64] Step=1460 Loss=3.7528 Samples=46664 Elapsed=49.9s Speed=29.26 steps/s
+[E3] batch_outer_000001472 WAIT_READY 
+[E3] batch_outer_000001472 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000001472 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=1480 Loss=3.6687 Samples=47304 Elapsed=50.9s Speed=29.07 steps/s
+[DILOCO64] Step=1500 Loss=3.0947 Samples=47944 Elapsed=51.2s Speed=29.32 steps/s
+[DILOCO64] Step=1520 Loss=3.6927 Samples=48584 Elapsed=51.4s Speed=29.56 steps/s
+[E3] batch_outer_000001472 DRAIN K=2
+[E3] batch_outer_000001472 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=1540 Loss=3.1985 Samples=49224 Elapsed=52.8s Speed=29.18 steps/s
+[DILOCO64] Step=1560 Loss=3.4270 Samples=49864 Elapsed=53.0s Speed=29.41 steps/s
+[DILOCO64] Step=1580 Loss=3.7671 Samples=50504 Elapsed=53.3s Speed=29.65 steps/s
+[E3] batch_outer_000001600 WAIT_READY 
+[E3] batch_outer_000001600 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000001600 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=1600 Loss=3.1706 Samples=51144 Elapsed=54.2s Speed=29.52 steps/s
+[DILOCO64] Step=1620 Loss=3.9890 Samples=51784 Elapsed=54.4s Speed=29.75 steps/s
+[DILOCO64] Step=1640 Loss=3.3174 Samples=52424 Elapsed=54.7s Speed=29.98 steps/s
+[DILOCO64] Step=1660 Loss=3.2948 Samples=53064 Elapsed=55.0s Speed=30.21 steps/s
+[E3] batch_outer_000001600 DRAIN K=2
+[E3] batch_outer_000001600 DONE drain_s=0.062 overrun=0
+[DILOCO64] Step=1680 Loss=3.1382 Samples=53704 Elapsed=56.0s Speed=29.98 steps/s
+[DILOCO64] Step=1700 Loss=3.6326 Samples=54344 Elapsed=56.3s Speed=30.19 steps/s
+[DILOCO64] Step=1720 Loss=3.5474 Samples=54984 Elapsed=56.6s Speed=30.40 steps/s
+[E3] batch_outer_000001728 WAIT_READY 
+[E3] batch_outer_000001728 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000001728 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=1740 Loss=3.5813 Samples=55624 Elapsed=58.4s Speed=29.79 steps/s
+[DILOCO64] Step=1760 Loss=3.7201 Samples=56250 Elapsed=58.7s Speed=30.00 steps/s
+[DILOCO64] Step=1780 Loss=3.4949 Samples=56890 Elapsed=59.0s Speed=30.19 steps/s
+[E3] batch_outer_000001728 DRAIN K=2
+[E3] batch_outer_000001728 DONE drain_s=0.06 overrun=0
+[DILOCO64] Step=1800 Loss=3.2746 Samples=57530 Elapsed=60.3s Speed=29.84 steps/s
+[DILOCO64] Step=1820 Loss=3.3144 Samples=58170 Elapsed=60.6s Speed=30.04 steps/s
+[DILOCO64] Step=1840 Loss=3.5079 Samples=58810 Elapsed=60.8s Speed=30.25 steps/s
+[E3] batch_outer_000001856 WAIT_READY 
+[E3] batch_outer_000001856 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000001856 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=1860 Loss=2.8569 Samples=59450 Elapsed=61.9s Speed=30.05 steps/s
+[DILOCO64] Step=1880 Loss=2.9650 Samples=60090 Elapsed=62.1s Speed=30.25 steps/s
+[DILOCO64] Step=1900 Loss=3.7129 Samples=60730 Elapsed=62.4s Speed=30.45 steps/s
+[E3] batch_outer_000001856 DRAIN K=2
+[E3] batch_outer_000001856 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=1920 Loss=3.6239 Samples=61370 Elapsed=63.5s Speed=30.24 steps/s
+[DILOCO64] Step=1940 Loss=3.2672 Samples=62010 Elapsed=63.7s Speed=30.44 steps/s
+[DILOCO64] Step=1960 Loss=2.5830 Samples=62650 Elapsed=64.0s Speed=30.63 steps/s
+[DILOCO64] Step=1980 Loss=3.6828 Samples=63290 Elapsed=64.2s Speed=30.82 steps/s
+[E3] batch_outer_000001984 WAIT_READY 
+[E3] batch_outer_000001984 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000001984 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=2000 Loss=3.4179 Samples=63930 Elapsed=65.5s Speed=30.52 steps/s
+[DILOCO64] Step=2020 Loss=3.1275 Samples=64570 Elapsed=65.8s Speed=30.71 steps/s
+[DILOCO64] Step=2040 Loss=3.6955 Samples=65210 Elapsed=66.0s Speed=30.89 steps/s
+[E3] batch_outer_000001984 DRAIN K=2
+[E3] batch_outer_000001984 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=2060 Loss=3.8459 Samples=65850 Elapsed=67.2s Speed=30.67 steps/s
+[DILOCO64] Step=2080 Loss=2.8424 Samples=66490 Elapsed=67.4s Speed=30.85 steps/s
+[DILOCO64] Step=2100 Loss=3.7496 Samples=67130 Elapsed=67.7s Speed=31.03 steps/s
+[E3] batch_outer_000002112 WAIT_READY 
+[E3] batch_outer_000002112 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000002112 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=2120 Loss=3.3721 Samples=67756 Elapsed=68.6s Speed=30.90 steps/s
+[DILOCO64] Step=2140 Loss=3.4370 Samples=68396 Elapsed=68.9s Speed=31.08 steps/s
+[DILOCO64] Step=2160 Loss=3.3986 Samples=69036 Elapsed=69.1s Speed=31.25 steps/s
+[E3] batch_outer_000002112 DRAIN K=2
+[E3] batch_outer_000002112 DONE drain_s=0.061 overrun=0
+[DILOCO64] Step=2180 Loss=3.1952 Samples=69676 Elapsed=70.1s Speed=31.08 steps/s
+[DILOCO64] Step=2200 Loss=3.2481 Samples=70316 Elapsed=70.4s Speed=31.26 steps/s
+[DILOCO64] Step=2220 Loss=3.0580 Samples=70956 Elapsed=70.6s Speed=31.43 steps/s
+[E3] batch_outer_000002240 WAIT_READY 
+[E3] batch_outer_000002240 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000002240 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=2240 Loss=3.3359 Samples=71596 Elapsed=72.1s Speed=31.07 steps/s
+[DILOCO64] Step=2260 Loss=3.3466 Samples=72236 Elapsed=72.3s Speed=31.24 steps/s
+[DILOCO64] Step=2280 Loss=3.3842 Samples=72876 Elapsed=72.6s Speed=31.41 steps/s
+[DILOCO64] Step=2300 Loss=3.3309 Samples=73516 Elapsed=72.9s Speed=31.57 steps/s
+[E3] batch_outer_000002240 DRAIN K=2
+[E3] batch_outer_000002240 DONE drain_s=0.062 overrun=0
+[DILOCO64] Step=2320 Loss=3.2732 Samples=74156 Elapsed=74.0s Speed=31.33 steps/s
+[DILOCO64] Step=2340 Loss=3.8351 Samples=74796 Elapsed=74.3s Speed=31.49 steps/s
+[DILOCO64] Step=2360 Loss=3.6390 Samples=75436 Elapsed=74.6s Speed=31.64 steps/s
+[E3] batch_outer_000002368 WAIT_READY 
+[E3] batch_outer_000002368 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000002368 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=2380 Loss=3.0566 Samples=76076 Elapsed=75.7s Speed=31.45 steps/s
+[DILOCO64] Step=2400 Loss=3.2776 Samples=76716 Elapsed=76.0s Speed=31.60 steps/s
+[DILOCO64] Step=2420 Loss=3.1861 Samples=77356 Elapsed=76.2s Speed=31.75 steps/s
+[E3] batch_outer_000002368 DRAIN K=2
+[E3] batch_outer_000002368 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=2440 Loss=3.0144 Samples=77996 Elapsed=77.2s Speed=31.60 steps/s
+[DILOCO64] Step=2460 Loss=2.6177 Samples=78636 Elapsed=77.5s Speed=31.75 steps/s
+[DILOCO64] Step=2480 Loss=2.8002 Samples=79262 Elapsed=77.8s Speed=31.89 steps/s
+[E3] batch_outer_000002496 WAIT_READY 
+[E3] batch_outer_000002496 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000002496 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=2500 Loss=3.0312 Samples=79902 Elapsed=79.2s Speed=31.57 steps/s
+[DILOCO64] Step=2520 Loss=3.0327 Samples=80542 Elapsed=79.4s Speed=31.72 steps/s
+[DILOCO64] Step=2540 Loss=3.5664 Samples=81182 Elapsed=79.7s Speed=31.86 steps/s
+[E3] batch_outer_000002496 DRAIN K=2
+[E3] batch_outer_000002496 DONE drain_s=0.061 overrun=0
+[DILOCO64] Step=2560 Loss=2.9116 Samples=81822 Elapsed=80.7s Speed=31.74 steps/s
+[DILOCO64] Step=2580 Loss=2.8206 Samples=82462 Elapsed=80.9s Speed=31.88 steps/s
+[DILOCO64] Step=2600 Loss=3.3479 Samples=83102 Elapsed=81.2s Speed=32.02 steps/s
+[DILOCO64] Step=2620 Loss=3.2347 Samples=83742 Elapsed=81.5s Speed=32.16 steps/s
+[E3] batch_outer_000002624 WAIT_READY 
+[E3] batch_outer_000002624 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000002624 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=2640 Loss=3.3455 Samples=84382 Elapsed=82.6s Speed=31.95 steps/s
+[DILOCO64] Step=2660 Loss=3.0591 Samples=85022 Elapsed=82.9s Speed=32.08 steps/s
+[DILOCO64] Step=2680 Loss=2.9078 Samples=85662 Elapsed=83.2s Speed=32.22 steps/s
+[E3] batch_outer_000002624 DRAIN K=2
+[E3] batch_outer_000002624 DONE drain_s=0.059 overrun=0
+[DILOCO64] Step=2700 Loss=3.1975 Samples=86302 Elapsed=84.4s Speed=31.99 steps/s
+[DILOCO64] Step=2720 Loss=3.0305 Samples=86942 Elapsed=84.7s Speed=32.13 steps/s
+[DILOCO64] Step=2740 Loss=3.2282 Samples=87582 Elapsed=84.9s Speed=32.26 steps/s
+[E3] batch_outer_000002752 WAIT_READY 
+[E3] batch_outer_000002752 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000002752 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=2760 Loss=2.4356 Samples=88222 Elapsed=85.9s Speed=32.12 steps/s
+[DILOCO64] Step=2780 Loss=3.0505 Samples=88862 Elapsed=86.2s Speed=32.25 steps/s
+[DILOCO64] Step=2800 Loss=3.1223 Samples=89502 Elapsed=86.5s Speed=32.38 steps/s
+[E3] batch_outer_000002752 DRAIN K=2
+[E3] batch_outer_000002752 DONE drain_s=0.06 overrun=0
+[DILOCO64] Step=2820 Loss=2.7698 Samples=90128 Elapsed=87.6s Speed=32.18 steps/s
+[DILOCO64] Step=2840 Loss=3.0718 Samples=90768 Elapsed=87.9s Speed=32.31 steps/s
+[DILOCO64] Step=2860 Loss=2.9025 Samples=91408 Elapsed=88.2s Speed=32.44 steps/s
+[E3] batch_outer_000002880 WAIT_READY 
+[E3] batch_outer_000002880 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000002880 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=2880 Loss=3.3974 Samples=92048 Elapsed=89.2s Speed=32.30 steps/s
+[DILOCO64] Step=2900 Loss=2.4092 Samples=92688 Elapsed=89.4s Speed=32.43 steps/s
+[DILOCO64] Step=2920 Loss=2.6349 Samples=93328 Elapsed=89.7s Speed=32.56 steps/s
+[DILOCO64] Step=2940 Loss=3.1813 Samples=93968 Elapsed=89.9s Speed=32.69 steps/s
+[E3] batch_outer_000002880 DRAIN K=2
+[E3] batch_outer_000002880 DONE drain_s=0.062 overrun=0
+[DILOCO64] Step=2960 Loss=2.7631 Samples=94608 Elapsed=91.1s Speed=32.49 steps/s
+[DILOCO64] Step=2980 Loss=3.0273 Samples=95248 Elapsed=91.4s Speed=32.62 steps/s
+[DILOCO64] Step=3000 Loss=2.3821 Samples=95888 Elapsed=91.6s Speed=32.75 steps/s
+[E3] batch_outer_000003008 WAIT_READY 
+[E3] batch_outer_000003008 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000003008 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=3020 Loss=2.8724 Samples=96528 Elapsed=93.0s Speed=32.48 steps/s
+[DILOCO64] Step=3040 Loss=2.9302 Samples=97168 Elapsed=93.2s Speed=32.60 steps/s
+[DILOCO64] Step=3060 Loss=2.8511 Samples=97808 Elapsed=93.5s Speed=32.72 steps/s
+[E3] batch_outer_000003008 DRAIN K=2
+[E3] batch_outer_000003008 DONE drain_s=0.062 overrun=0
+[DILOCO64] Step=3080 Loss=2.6222 Samples=98448 Elapsed=94.5s Speed=32.61 steps/s
+[DILOCO64] Step=3100 Loss=2.9090 Samples=99088 Elapsed=94.7s Speed=32.72 steps/s
+[DILOCO64] Step=3120 Loss=2.5074 Samples=99728 Elapsed=95.0s Speed=32.84 steps/s
+[E3] batch_outer_000003136 WAIT_READY 
+[E3] batch_outer_000003136 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000003136 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=3140 Loss=2.6222 Samples=100368 Elapsed=96.4s Speed=32.57 steps/s
+[DILOCO64] Step=3160 Loss=3.2067 Samples=101008 Elapsed=96.7s Speed=32.68 steps/s
+[DILOCO64] Step=3180 Loss=2.9409 Samples=101634 Elapsed=97.0s Speed=32.79 steps/s
+[E3] batch_outer_000003136 DRAIN K=2
+[E3] batch_outer_000003136 DONE drain_s=0.062 overrun=0
+[DILOCO64] Step=3200 Loss=2.5231 Samples=102274 Elapsed=98.0s Speed=32.66 steps/s
+[DILOCO64] Step=3220 Loss=2.9441 Samples=102914 Elapsed=98.3s Speed=32.76 steps/s
+[DILOCO64] Step=3240 Loss=2.3358 Samples=103554 Elapsed=98.6s Speed=32.87 steps/s
+[DILOCO64] Step=3260 Loss=2.7754 Samples=104194 Elapsed=98.9s Speed=32.98 steps/s
+[E3] batch_outer_000003264 WAIT_READY 
+[E3] batch_outer_000003264 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000003264 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=3280 Loss=2.3390 Samples=104834 Elapsed=100.6s Speed=32.62 steps/s
+[DILOCO64] Step=3300 Loss=2.5187 Samples=105474 Elapsed=100.9s Speed=32.72 steps/s
+[DILOCO64] Step=3320 Loss=2.4850 Samples=106114 Elapsed=101.1s Speed=32.83 steps/s
+[E3] batch_outer_000003264 DRAIN K=2
+[E3] batch_outer_000003264 DONE drain_s=0.06 overrun=0
+[DILOCO64] Step=3340 Loss=2.4536 Samples=106754 Elapsed=102.1s Speed=32.71 steps/s
+[DILOCO64] Step=3360 Loss=2.7549 Samples=107394 Elapsed=102.4s Speed=32.82 steps/s
+[DILOCO64] Step=3380 Loss=2.6841 Samples=108034 Elapsed=102.6s Speed=32.93 steps/s
+[E3] batch_outer_000003392 WAIT_READY 
+[E3] batch_outer_000003392 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000003392 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=3400 Loss=2.9164 Samples=108674 Elapsed=103.6s Speed=32.81 steps/s
+[DILOCO64] Step=3420 Loss=2.6136 Samples=109314 Elapsed=103.9s Speed=32.92 steps/s
+[DILOCO64] Step=3440 Loss=2.8147 Samples=109954 Elapsed=104.2s Speed=33.02 steps/s
+[E3] batch_outer_000003392 DRAIN K=2
+[E3] batch_outer_000003392 DONE drain_s=0.059 overrun=0
+[DILOCO64] Step=3460 Loss=2.6648 Samples=110594 Elapsed=105.1s Speed=32.92 steps/s
+[DILOCO64] Step=3480 Loss=3.1873 Samples=111234 Elapsed=105.4s Speed=33.03 steps/s
+[DILOCO64] Step=3500 Loss=2.7257 Samples=111874 Elapsed=105.7s Speed=33.13 steps/s
+[E3] batch_outer_000003520 WAIT_READY 
+[E3] batch_outer_000003520 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000003520 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=3520 Loss=2.3937 Samples=112500 Elapsed=106.7s Speed=33.00 steps/s
+[DILOCO64] Step=3540 Loss=2.8834 Samples=113140 Elapsed=107.0s Speed=33.09 steps/s
+[DILOCO64] Step=3560 Loss=2.4653 Samples=113780 Elapsed=107.2s Speed=33.19 steps/s
+[DILOCO64] Step=3580 Loss=2.4450 Samples=114420 Elapsed=107.5s Speed=33.29 steps/s
+[E3] batch_outer_000003520 DRAIN K=2
+[E3] batch_outer_000003520 DONE drain_s=0.058 overrun=0
+[DILOCO64] Step=3600 Loss=2.1888 Samples=115060 Elapsed=109.3s Speed=32.95 steps/s
+[DILOCO64] Step=3620 Loss=2.5522 Samples=115700 Elapsed=109.5s Speed=33.04 steps/s
+[DILOCO64] Step=3640 Loss=2.8759 Samples=116340 Elapsed=109.8s Speed=33.14 steps/s
+[E3] batch_outer_000003648 WAIT_READY 
+[E3] batch_outer_000003648 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000003648 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=3660 Loss=2.4562 Samples=116980 Elapsed=110.9s Speed=32.99 steps/s
+[DILOCO64] Step=3680 Loss=2.5601 Samples=117620 Elapsed=111.2s Speed=33.08 steps/s
+[DILOCO64] Step=3700 Loss=2.6126 Samples=118260 Elapsed=111.5s Speed=33.18 steps/s
+[E3] batch_outer_000003648 DRAIN K=2
+[E3] batch_outer_000003648 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=3720 Loss=2.3752 Samples=118900 Elapsed=112.6s Speed=33.05 steps/s
+[DILOCO64] Step=3740 Loss=2.6226 Samples=119540 Elapsed=112.8s Speed=33.15 steps/s
+[DILOCO64] Step=3760 Loss=3.2078 Samples=120180 Elapsed=113.1s Speed=33.24 steps/s
+[E3] batch_outer_000003776 WAIT_READY 
+[E3] batch_outer_000003776 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000003776 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=3780 Loss=2.5576 Samples=120820 Elapsed=114.5s Speed=33.02 steps/s
+[DILOCO64] Step=3800 Loss=2.4629 Samples=121460 Elapsed=114.7s Speed=33.12 steps/s
+[DILOCO64] Step=3820 Loss=2.0748 Samples=122100 Elapsed=115.0s Speed=33.23 steps/s
+[E3] batch_outer_000003776 DRAIN K=2
+[E3] batch_outer_000003776 DONE drain_s=0.058 overrun=0
+[DILOCO64] Step=3840 Loss=2.9924 Samples=122740 Elapsed=116.2s Speed=33.06 steps/s
+[DILOCO64] Step=3860 Loss=2.0859 Samples=123380 Elapsed=116.4s Speed=33.16 steps/s
+[DILOCO64] Step=3880 Loss=2.7327 Samples=124006 Elapsed=116.7s Speed=33.25 steps/s
+[DILOCO64] Step=3900 Loss=2.9727 Samples=124646 Elapsed=117.0s Speed=33.33 steps/s
+[E3] batch_outer_000003904 WAIT_READY 
+[E3] batch_outer_000003904 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000003904 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=3920 Loss=2.5635 Samples=125286 Elapsed=118.0s Speed=33.23 steps/s
+[DILOCO64] Step=3940 Loss=2.5305 Samples=125926 Elapsed=118.2s Speed=33.32 steps/s
+[DILOCO64] Step=3960 Loss=2.2376 Samples=126566 Elapsed=118.5s Speed=33.42 steps/s
+[E3] batch_outer_000003904 DRAIN K=2
+[E3] batch_outer_000003904 DONE drain_s=0.061 overrun=0
+[DILOCO64] Step=3980 Loss=2.3516 Samples=127206 Elapsed=119.4s Speed=33.32 steps/s
+[DILOCO64] Step=4000 Loss=2.0524 Samples=127846 Elapsed=119.7s Speed=33.42 steps/s
+[DILOCO64] Step=4020 Loss=2.7538 Samples=128486 Elapsed=119.9s Speed=33.52 steps/s
+[E3] batch_outer_000004032 WAIT_READY 
+[E3] batch_outer_000004032 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000004032 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=4040 Loss=1.8590 Samples=129126 Elapsed=121.2s Speed=33.34 steps/s
+[DILOCO64] Step=4060 Loss=2.3674 Samples=129766 Elapsed=121.4s Speed=33.43 steps/s
+[DILOCO64] Step=4080 Loss=2.8205 Samples=130406 Elapsed=121.7s Speed=33.52 steps/s
+[E3] batch_outer_000004032 DRAIN K=2
+[E3] batch_outer_000004032 DONE drain_s=0.064 overrun=0
+[DILOCO64] Step=4100 Loss=2.2501 Samples=131046 Elapsed=122.7s Speed=33.40 steps/s
+[DILOCO64] Step=4120 Loss=2.4043 Samples=131686 Elapsed=123.0s Speed=33.50 steps/s
+[DILOCO64] Step=4140 Loss=2.1563 Samples=132326 Elapsed=123.2s Speed=33.59 steps/s
+[E3] batch_outer_000004160 WAIT_READY 
+[E3] batch_outer_000004160 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000004160 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=4160 Loss=2.6985 Samples=132966 Elapsed=124.6s Speed=33.38 steps/s
+[DILOCO64] Step=4180 Loss=2.0547 Samples=133606 Elapsed=124.9s Speed=33.48 steps/s
+[DILOCO64] Step=4200 Loss=3.0598 Samples=134246 Elapsed=125.1s Speed=33.57 steps/s
+[DILOCO64] Step=4220 Loss=2.6855 Samples=134886 Elapsed=125.4s Speed=33.66 steps/s
+[E3] batch_outer_000004160 DRAIN K=2
+[E3] batch_outer_000004160 DONE drain_s=0.06 overrun=0
+[DILOCO64] Step=4240 Loss=2.0783 Samples=135512 Elapsed=126.4s Speed=33.54 steps/s
+[DILOCO64] Step=4260 Loss=2.4518 Samples=136152 Elapsed=126.7s Speed=33.63 steps/s
+[DILOCO64] Step=4280 Loss=2.4239 Samples=136792 Elapsed=126.9s Speed=33.72 steps/s
+[E3] batch_outer_000004288 WAIT_READY 
+[E3] batch_outer_000004288 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000004288 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=4300 Loss=2.3789 Samples=137432 Elapsed=127.8s Speed=33.64 steps/s
+[DILOCO64] Step=4320 Loss=2.7534 Samples=138072 Elapsed=128.1s Speed=33.72 steps/s
+[DILOCO64] Step=4340 Loss=2.2829 Samples=138712 Elapsed=128.3s Speed=33.82 steps/s
+[E3] batch_outer_000004288 DRAIN K=2
+[E3] batch_outer_000004288 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=4360 Loss=1.8880 Samples=139352 Elapsed=129.4s Speed=33.70 steps/s
+[DILOCO64] Step=4380 Loss=2.3066 Samples=139992 Elapsed=129.6s Speed=33.79 steps/s
+[DILOCO64] Step=4400 Loss=2.7142 Samples=140632 Elapsed=129.9s Speed=33.88 steps/s
+[E3] batch_outer_000004416 WAIT_READY 
+[E3] batch_outer_000004416 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000004416 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=4420 Loss=2.4042 Samples=141272 Elapsed=130.9s Speed=33.76 steps/s
+[DILOCO64] Step=4440 Loss=1.9620 Samples=141912 Elapsed=131.2s Speed=33.85 steps/s
+[DILOCO64] Step=4460 Loss=2.0957 Samples=142552 Elapsed=131.4s Speed=33.94 steps/s
+[E3] batch_outer_000004416 DRAIN K=2
+[E3] batch_outer_000004416 DONE drain_s=0.061 overrun=0
+[DILOCO64] Step=4480 Loss=2.2092 Samples=143192 Elapsed=132.5s Speed=33.80 steps/s
+[DILOCO64] Step=4500 Loss=2.1657 Samples=143832 Elapsed=132.8s Speed=33.89 steps/s
+[DILOCO64] Step=4520 Loss=1.7505 Samples=144472 Elapsed=133.0s Speed=33.98 steps/s
+[DILOCO64] Step=4540 Loss=2.2042 Samples=145112 Elapsed=133.3s Speed=34.06 steps/s
+[E3] batch_outer_000004544 WAIT_READY 
+[E3] batch_outer_000004544 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000004544 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=4560 Loss=2.1906 Samples=145752 Elapsed=134.3s Speed=33.95 steps/s
+[DILOCO64] Step=4580 Loss=2.3243 Samples=146378 Elapsed=134.6s Speed=34.03 steps/s
+[DILOCO64] Step=4600 Loss=1.8346 Samples=147018 Elapsed=134.9s Speed=34.11 steps/s
+[E3] batch_outer_000004544 DRAIN K=2
+[E3] batch_outer_000004544 DONE drain_s=0.06 overrun=0
+[DILOCO64] Step=4620 Loss=1.9670 Samples=147658 Elapsed=136.0s Speed=33.96 steps/s
+[DILOCO64] Step=4640 Loss=1.7378 Samples=148298 Elapsed=136.3s Speed=34.05 steps/s
+[DILOCO64] Step=4660 Loss=2.1308 Samples=148938 Elapsed=136.5s Speed=34.13 steps/s
+[E3] batch_outer_000004672 WAIT_READY 
+[E3] batch_outer_000004672 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000004672 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=4680 Loss=2.1091 Samples=149578 Elapsed=137.4s Speed=34.06 steps/s
+[DILOCO64] Step=4700 Loss=1.6937 Samples=150218 Elapsed=137.7s Speed=34.14 steps/s
+[DILOCO64] Step=4720 Loss=2.9357 Samples=150858 Elapsed=137.9s Speed=34.22 steps/s
+[E3] batch_outer_000004672 DRAIN K=2
+[E3] batch_outer_000004672 DONE drain_s=0.06 overrun=0
+[DILOCO64] Step=4740 Loss=1.5917 Samples=151498 Elapsed=138.9s Speed=34.12 steps/s
+[DILOCO64] Step=4760 Loss=1.8616 Samples=152138 Elapsed=139.2s Speed=34.20 steps/s
+[DILOCO64] Step=4780 Loss=1.9818 Samples=152778 Elapsed=139.5s Speed=34.27 steps/s
+[E3] batch_outer_000004800 WAIT_READY 
+[E3] batch_outer_000004800 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000004800 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=4800 Loss=2.3114 Samples=153418 Elapsed=140.6s Speed=34.13 steps/s
+[DILOCO64] Step=4820 Loss=1.9773 Samples=154058 Elapsed=140.9s Speed=34.21 steps/s
+[DILOCO64] Step=4840 Loss=2.4047 Samples=154698 Elapsed=141.1s Speed=34.29 steps/s
+[DILOCO64] Step=4860 Loss=2.2020 Samples=155338 Elapsed=141.4s Speed=34.37 steps/s
+[E3] batch_outer_000004800 DRAIN K=2
+[E3] batch_outer_000004800 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=4880 Loss=2.0259 Samples=155978 Elapsed=142.5s Speed=34.26 steps/s
+[DILOCO64] Step=4900 Loss=2.3388 Samples=156618 Elapsed=142.7s Speed=34.33 steps/s
+[DILOCO64] Step=4920 Loss=1.7671 Samples=157258 Elapsed=143.0s Speed=34.41 steps/s
+[E3] batch_outer_000004928 WAIT_READY 
+[E3] batch_outer_000004928 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000004928 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=4940 Loss=2.3447 Samples=157884 Elapsed=144.3s Speed=34.25 steps/s
+[DILOCO64] Step=4960 Loss=2.1549 Samples=158524 Elapsed=144.5s Speed=34.32 steps/s
+[DILOCO64] Step=4980 Loss=2.2337 Samples=159164 Elapsed=144.8s Speed=34.39 steps/s
+[E3] batch_outer_000004928 DRAIN K=2
+[E3] batch_outer_000004928 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=5000 Loss=2.0349 Samples=159804 Elapsed=145.8s Speed=34.30 steps/s
+[DILOCO64] Step=5020 Loss=2.4410 Samples=160444 Elapsed=146.1s Speed=34.37 steps/s
+[DILOCO64] Step=5040 Loss=2.0943 Samples=161084 Elapsed=146.3s Speed=34.44 steps/s
+[E3] batch_outer_000005056 WAIT_READY 
+[E3] batch_outer_000005056 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000005056 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=5060 Loss=2.5071 Samples=161724 Elapsed=147.5s Speed=34.31 steps/s
+[DILOCO64] Step=5080 Loss=2.1177 Samples=162364 Elapsed=147.7s Speed=34.39 steps/s
+[DILOCO64] Step=5100 Loss=2.4599 Samples=163004 Elapsed=148.0s Speed=34.47 steps/s
+[E3] batch_outer_000005056 DRAIN K=2
+[E3] batch_outer_000005056 DONE drain_s=0.007 overrun=0
+[DILOCO64] Step=5120 Loss=1.8982 Samples=163644 Elapsed=148.9s Speed=34.39 steps/s
+[DILOCO64] Step=5140 Loss=2.7338 Samples=164284 Elapsed=149.1s Speed=34.46 steps/s
+[DILOCO64] Step=5160 Loss=2.9504 Samples=164924 Elapsed=149.4s Speed=34.54 steps/s
+[DILOCO64] Step=5180 Loss=2.4254 Samples=165564 Elapsed=149.6s Speed=34.62 steps/s
+[E3] batch_outer_000005184 WAIT_READY 
+[E3] batch_outer_000005184 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000005184 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=5200 Loss=2.0967 Samples=166204 Elapsed=150.4s Speed=34.57 steps/s
+[DILOCO64] Step=5220 Loss=2.7227 Samples=166844 Elapsed=150.7s Speed=34.64 steps/s
+[DILOCO64] Step=5240 Loss=2.2875 Samples=167484 Elapsed=151.0s Speed=34.71 steps/s
+[E3] batch_outer_000005184 DRAIN K=2
+[E3] batch_outer_000005184 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=5260 Loss=2.1045 Samples=168124 Elapsed=152.2s Speed=34.55 steps/s
+[DILOCO64] Step=5280 Loss=2.4041 Samples=168750 Elapsed=152.5s Speed=34.63 steps/s
+[DILOCO64] Step=5300 Loss=2.0204 Samples=169390 Elapsed=152.8s Speed=34.69 steps/s
+[E3] batch_outer_000005312 WAIT_READY 
+[E3] batch_outer_000005312 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000005312 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=5320 Loss=1.8469 Samples=170030 Elapsed=153.6s Speed=34.64 steps/s
+[DILOCO64] Step=5340 Loss=1.9661 Samples=170670 Elapsed=153.9s Speed=34.70 steps/s
+[DILOCO64] Step=5360 Loss=2.1944 Samples=171310 Elapsed=154.2s Speed=34.77 steps/s
+[E3] batch_outer_000005312 DRAIN K=2
+[E3] batch_outer_000005312 DONE drain_s=0.059 overrun=0
+[DILOCO64] Step=5380 Loss=1.8881 Samples=171950 Elapsed=155.2s Speed=34.66 steps/s
+[DILOCO64] Step=5400 Loss=1.7801 Samples=172590 Elapsed=155.5s Speed=34.73 steps/s
+[DILOCO64] Step=5420 Loss=2.3429 Samples=173230 Elapsed=155.8s Speed=34.79 steps/s
+[E3] batch_outer_000005440 WAIT_READY 
+[E3] batch_outer_000005440 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000005440 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=5440 Loss=2.2085 Samples=173870 Elapsed=156.8s Speed=34.69 steps/s
+[DILOCO64] Step=5460 Loss=1.8393 Samples=174510 Elapsed=157.1s Speed=34.75 steps/s
+[DILOCO64] Step=5480 Loss=2.3355 Samples=175150 Elapsed=157.4s Speed=34.82 steps/s
+[DILOCO64] Step=5500 Loss=2.4223 Samples=175790 Elapsed=157.7s Speed=34.88 steps/s
+[E3] batch_outer_000005440 DRAIN K=2
+[E3] batch_outer_000005440 DONE drain_s=0.056 overrun=0
+[DILOCO64] Step=5520 Loss=2.7092 Samples=176430 Elapsed=158.7s Speed=34.77 steps/s
+[DILOCO64] Step=5540 Loss=2.1566 Samples=177070 Elapsed=159.0s Speed=34.84 steps/s
+[DILOCO64] Step=5560 Loss=2.0192 Samples=177710 Elapsed=159.3s Speed=34.90 steps/s
+[E3] batch_outer_000005568 WAIT_READY 
+[E3] batch_outer_000005568 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000005568 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=5580 Loss=2.0575 Samples=178350 Elapsed=160.6s Speed=34.75 steps/s
+[DILOCO64] Step=5600 Loss=2.5002 Samples=178990 Elapsed=160.9s Speed=34.81 steps/s
+[DILOCO64] Step=5620 Loss=2.1644 Samples=179630 Elapsed=161.1s Speed=34.88 steps/s
+[E3] batch_outer_000005568 DRAIN K=2
+[E3] batch_outer_000005568 DONE drain_s=0.025 overrun=0
+[DILOCO64] Step=5640 Loss=2.2801 Samples=180256 Elapsed=162.6s Speed=34.69 steps/s
+[DILOCO64] Step=5660 Loss=2.0323 Samples=180896 Elapsed=162.9s Speed=34.75 steps/s
+[DILOCO64] Step=5680 Loss=2.0205 Samples=181536 Elapsed=163.1s Speed=34.81 steps/s
+[E3] batch_outer_000005696 WAIT_READY 
+[E3] batch_outer_000005696 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000005696 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=5700 Loss=1.5988 Samples=182176 Elapsed=164.3s Speed=34.68 steps/s
+[DILOCO64] Step=5720 Loss=1.7235 Samples=182816 Elapsed=164.6s Speed=34.75 steps/s
+[DILOCO64] Step=5740 Loss=1.9385 Samples=183456 Elapsed=164.9s Speed=34.81 steps/s
+[E3] batch_outer_000005696 DRAIN K=2
+[E3] batch_outer_000005696 DONE drain_s=0.013 overrun=0
+[DILOCO64] Step=5760 Loss=2.5678 Samples=184096 Elapsed=166.5s Speed=34.59 steps/s
+[DILOCO64] Step=5780 Loss=2.1028 Samples=184736 Elapsed=166.8s Speed=34.65 steps/s
+[DILOCO64] Step=5800 Loss=2.1554 Samples=185376 Elapsed=167.1s Speed=34.72 steps/s
+[DILOCO64] Step=5820 Loss=2.4466 Samples=186016 Elapsed=167.3s Speed=34.78 steps/s
+[E3] batch_outer_000005824 WAIT_READY 
+[E3] batch_outer_000005824 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000005824 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=5840 Loss=1.9386 Samples=186656 Elapsed=168.3s Speed=34.69 steps/s
+[DILOCO64] Step=5860 Loss=1.6116 Samples=187296 Elapsed=168.6s Speed=34.76 steps/s
+[DILOCO64] Step=5880 Loss=1.9807 Samples=187936 Elapsed=168.9s Speed=34.82 steps/s
+[E3] batch_outer_000005824 DRAIN K=2
+[E3] batch_outer_000005824 DONE drain_s=0.056 overrun=0
+[DILOCO64] Step=5900 Loss=1.6844 Samples=188576 Elapsed=170.0s Speed=34.70 steps/s
+[DILOCO64] Step=5920 Loss=1.9943 Samples=189216 Elapsed=170.3s Speed=34.76 steps/s
+[DILOCO64] Step=5940 Loss=2.6249 Samples=189856 Elapsed=170.6s Speed=34.82 steps/s
+[E3] batch_outer_000005952 WAIT_READY 
+[E3] batch_outer_000005952 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000005952 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=5960 Loss=1.6767 Samples=190496 Elapsed=171.8s Speed=34.69 steps/s
+[DILOCO64] Step=5980 Loss=1.9379 Samples=191136 Elapsed=172.1s Speed=34.76 steps/s
+[DILOCO64] Step=6000 Loss=1.9234 Samples=191762 Elapsed=172.3s Speed=34.82 steps/s
+[E3] batch_outer_000005952 DRAIN K=2
+[E3] batch_outer_000005952 DONE drain_s=0.058 overrun=0
+[DILOCO64] Step=6020 Loss=1.8199 Samples=192402 Elapsed=173.9s Speed=34.61 steps/s
+[DILOCO64] Step=6040 Loss=2.4741 Samples=193042 Elapsed=174.2s Speed=34.67 steps/s
+[DILOCO64] Step=6060 Loss=2.5199 Samples=193682 Elapsed=174.5s Speed=34.73 steps/s
+[E3] batch_outer_000006080 WAIT_READY 
+[E3] batch_outer_000006080 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000006080 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=6080 Loss=1.9648 Samples=194322 Elapsed=175.6s Speed=34.62 steps/s
+[DILOCO64] Step=6100 Loss=2.6023 Samples=194962 Elapsed=175.9s Speed=34.68 steps/s
+[DILOCO64] Step=6120 Loss=2.1178 Samples=195602 Elapsed=176.1s Speed=34.74 steps/s
+[DILOCO64] Step=6140 Loss=2.0277 Samples=196242 Elapsed=176.4s Speed=34.80 steps/s
+[E3] batch_outer_000006080 DRAIN K=2
+[E3] batch_outer_000006080 DONE drain_s=0.011 overrun=0
+[DILOCO64] Step=6160 Loss=2.0538 Samples=196882 Elapsed=178.3s Speed=34.55 steps/s
+[DILOCO64] Step=6180 Loss=1.9191 Samples=197522 Elapsed=178.6s Speed=34.61 steps/s
+[DILOCO64] Step=6200 Loss=2.3309 Samples=198162 Elapsed=178.9s Speed=34.66 steps/s
+[E3] batch_outer_000006208 WAIT_READY 
+[E3] batch_outer_000006208 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000006208 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=6220 Loss=1.9713 Samples=198802 Elapsed=179.8s Speed=34.60 steps/s
+[DILOCO64] Step=6240 Loss=2.1278 Samples=199442 Elapsed=180.1s Speed=34.66 steps/s
+[DILOCO64] Step=6260 Loss=2.5235 Samples=200082 Elapsed=180.4s Speed=34.71 steps/s
+[E3] batch_outer_000006208 DRAIN K=2
+[E3] batch_outer_000006208 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=6280 Loss=1.1141 Samples=200722 Elapsed=181.3s Speed=34.64 steps/s
+[DILOCO64] Step=6300 Loss=2.4389 Samples=201362 Elapsed=181.6s Speed=34.69 steps/s
+[DILOCO64] Step=6320 Loss=2.1035 Samples=202002 Elapsed=181.9s Speed=34.75 steps/s
+[E3] batch_outer_000006336 WAIT_READY 
+[E3] batch_outer_000006336 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000006336 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=6340 Loss=1.8243 Samples=202628 Elapsed=182.9s Speed=34.67 steps/s
+[DILOCO64] Step=6360 Loss=1.5058 Samples=203268 Elapsed=183.1s Speed=34.73 steps/s
+[DILOCO64] Step=6380 Loss=1.8179 Samples=203908 Elapsed=183.4s Speed=34.78 steps/s
+[E3] batch_outer_000006336 DRAIN K=2
+[E3] batch_outer_000006336 DONE drain_s=0.06 overrun=0
+[DILOCO64] Step=6400 Loss=1.7489 Samples=204548 Elapsed=184.9s Speed=34.61 steps/s
+[DILOCO64] Step=6420 Loss=1.6531 Samples=205188 Elapsed=185.2s Speed=34.67 steps/s
+[DILOCO64] Step=6440 Loss=1.7670 Samples=205828 Elapsed=185.5s Speed=34.73 steps/s
+[DILOCO64] Step=6460 Loss=2.5366 Samples=206468 Elapsed=185.7s Speed=34.78 steps/s
+[E3] batch_outer_000006464 WAIT_READY 
+[E3] batch_outer_000006464 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000006464 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=6480 Loss=1.7050 Samples=207108 Elapsed=187.0s Speed=34.66 steps/s
+[DILOCO64] Step=6500 Loss=1.9806 Samples=207748 Elapsed=187.2s Speed=34.72 steps/s
+[DILOCO64] Step=6520 Loss=1.9854 Samples=208388 Elapsed=187.5s Speed=34.77 steps/s
+[E3] batch_outer_000006464 DRAIN K=2
+[E3] batch_outer_000006464 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=6540 Loss=1.7031 Samples=209028 Elapsed=188.4s Speed=34.71 steps/s
+[DILOCO64] Step=6560 Loss=1.8941 Samples=209668 Elapsed=188.7s Speed=34.77 steps/s
+[DILOCO64] Step=6580 Loss=2.4331 Samples=210308 Elapsed=188.9s Speed=34.83 steps/s
+[E3] batch_outer_000006592 WAIT_READY 
+[E3] batch_outer_000006592 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000006592 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=6600 Loss=1.4354 Samples=210948 Elapsed=190.5s Speed=34.65 steps/s
+[DILOCO64] Step=6620 Loss=2.1172 Samples=211588 Elapsed=190.7s Speed=34.71 steps/s
+[DILOCO64] Step=6640 Loss=1.6748 Samples=212228 Elapsed=191.0s Speed=34.77 steps/s
+[E3] batch_outer_000006592 DRAIN K=2
+[E3] batch_outer_000006592 DONE drain_s=0.012 overrun=0
+[DILOCO64] Step=6660 Loss=1.8014 Samples=212868 Elapsed=192.3s Speed=34.63 steps/s
+[DILOCO64] Step=6680 Loss=1.5151 Samples=213508 Elapsed=192.6s Speed=34.69 steps/s
+[DILOCO64] Step=6700 Loss=1.9973 Samples=214134 Elapsed=192.9s Speed=34.74 steps/s
+[E3] batch_outer_000006720 WAIT_READY 
+[E3] batch_outer_000006720 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000006720 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=6720 Loss=2.1683 Samples=214774 Elapsed=194.2s Speed=34.61 steps/s
+[DILOCO64] Step=6740 Loss=1.6973 Samples=215414 Elapsed=194.4s Speed=34.66 steps/s
+[DILOCO64] Step=6760 Loss=1.8723 Samples=216054 Elapsed=194.7s Speed=34.72 steps/s
+[DILOCO64] Step=6780 Loss=1.7284 Samples=216694 Elapsed=195.0s Speed=34.77 steps/s
+[E3] batch_outer_000006720 DRAIN K=2
+[E3] batch_outer_000006720 DONE drain_s=0.012 overrun=0
+[DILOCO64] Step=6800 Loss=2.0381 Samples=217334 Elapsed=196.2s Speed=34.66 steps/s
+[DILOCO64] Step=6820 Loss=2.1198 Samples=217974 Elapsed=196.4s Speed=34.72 steps/s
+[DILOCO64] Step=6840 Loss=2.0609 Samples=218614 Elapsed=196.7s Speed=34.77 steps/s
+[E3] batch_outer_000006848 WAIT_READY 
+[E3] batch_outer_000006848 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000006848 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=6860 Loss=1.5062 Samples=219254 Elapsed=197.8s Speed=34.68 steps/s
+[DILOCO64] Step=6880 Loss=1.8478 Samples=219894 Elapsed=198.1s Speed=34.73 steps/s
+[DILOCO64] Step=6900 Loss=2.0556 Samples=220534 Elapsed=198.4s Speed=34.79 steps/s
+[E3] batch_outer_000006848 DRAIN K=2
+[E3] batch_outer_000006848 DONE drain_s=0.005 overrun=0
+[DILOCO64] Step=6920 Loss=1.2928 Samples=221174 Elapsed=199.4s Speed=34.70 steps/s
+[DILOCO64] Step=6940 Loss=1.7069 Samples=221814 Elapsed=199.7s Speed=34.75 steps/s
+[DILOCO64] Step=6960 Loss=1.9268 Samples=222454 Elapsed=200.0s Speed=34.81 steps/s
+[E3] batch_outer_000006976 WAIT_READY 
+[E3] batch_outer_000006976 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000006976 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=6980 Loss=1.6569 Samples=223094 Elapsed=201.0s Speed=34.73 steps/s
+[DILOCO64] Step=7000 Loss=1.9837 Samples=223734 Elapsed=201.2s Speed=34.79 steps/s
+[DILOCO64] Step=7020 Loss=1.5448 Samples=224374 Elapsed=201.5s Speed=34.85 steps/s
+[E3] batch_outer_000006976 DRAIN K=2
+[E3] batch_outer_000006976 DONE drain_s=0.024 overrun=0
+[DILOCO64] Step=7040 Loss=2.3813 Samples=225000 Elapsed=202.5s Speed=34.76 steps/s
+[DILOCO64] Step=7060 Loss=2.0379 Samples=225640 Elapsed=202.8s Speed=34.81 steps/s
+[DILOCO64] Step=7080 Loss=1.7105 Samples=226280 Elapsed=203.1s Speed=34.86 steps/s
+[DILOCO64] Step=7100 Loss=1.9497 Samples=226920 Elapsed=203.3s Speed=34.92 steps/s
+[E3] batch_outer_000007104 WAIT_READY 
+[E3] batch_outer_000007104 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000007104 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=7120 Loss=2.0662 Samples=227560 Elapsed=204.5s Speed=34.81 steps/s
+[DILOCO64] Step=7140 Loss=1.4487 Samples=228200 Elapsed=204.8s Speed=34.86 steps/s
+[DILOCO64] Step=7160 Loss=1.7967 Samples=228840 Elapsed=205.0s Speed=34.92 steps/s
+[E3] batch_outer_000007104 DRAIN K=2
+[E3] batch_outer_000007104 DONE drain_s=0.009 overrun=0
+[DILOCO64] Step=7180 Loss=1.8183 Samples=229480 Elapsed=206.0s Speed=34.85 steps/s
+[DILOCO64] Step=7200 Loss=1.5702 Samples=230120 Elapsed=206.3s Speed=34.90 steps/s
+[DILOCO64] Step=7220 Loss=2.5813 Samples=230760 Elapsed=206.6s Speed=34.95 steps/s
+[E3] batch_outer_000007232 WAIT_READY 
+[E3] batch_outer_000007232 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000007232 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=7240 Loss=0.9460 Samples=231400 Elapsed=207.4s Speed=34.90 steps/s
+[DILOCO64] Step=7260 Loss=1.8953 Samples=232040 Elapsed=207.7s Speed=34.96 steps/s
+[DILOCO64] Step=7280 Loss=1.9847 Samples=232680 Elapsed=207.9s Speed=35.01 steps/s
+[E3] batch_outer_000007232 DRAIN K=2
+[E3] batch_outer_000007232 DONE drain_s=0.013 overrun=0
+[DILOCO64] Step=7300 Loss=1.8817 Samples=233320 Elapsed=208.8s Speed=34.96 steps/s
+[DILOCO64] Step=7320 Loss=1.8685 Samples=233960 Elapsed=209.0s Speed=35.02 steps/s
+[DILOCO64] Step=7340 Loss=2.4221 Samples=234600 Elapsed=209.3s Speed=35.07 steps/s
+[E3] batch_outer_000007360 WAIT_READY 
+[E3] batch_outer_000007360 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000007360 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=7360 Loss=1.9640 Samples=235240 Elapsed=210.2s Speed=35.01 steps/s
+[DILOCO64] Step=7380 Loss=2.6372 Samples=235880 Elapsed=210.5s Speed=35.06 steps/s
+[DILOCO64] Step=7400 Loss=1.7494 Samples=236506 Elapsed=210.7s Speed=35.11 steps/s
+[DILOCO64] Step=7420 Loss=1.6157 Samples=237146 Elapsed=211.0s Speed=35.16 steps/s
+[E3] batch_outer_000007360 DRAIN K=2
+[E3] batch_outer_000007360 DONE drain_s=0.01 overrun=0
+[DILOCO64] Step=7440 Loss=1.2956 Samples=237786 Elapsed=212.0s Speed=35.10 steps/s
+[DILOCO64] Step=7460 Loss=2.0255 Samples=238426 Elapsed=212.2s Speed=35.15 steps/s
+[DILOCO64] Step=7480 Loss=2.0209 Samples=239066 Elapsed=212.5s Speed=35.20 steps/s
+[E3] batch_outer_000007488 WAIT_READY 
+[E3] batch_outer_000007488 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000007488 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=7500 Loss=1.6511 Samples=239706 Elapsed=213.5s Speed=35.14 steps/s
+[DILOCO64] Step=7520 Loss=1.7168 Samples=240346 Elapsed=213.7s Speed=35.19 steps/s
+[DILOCO64] Step=7540 Loss=2.4623 Samples=240986 Elapsed=214.0s Speed=35.24 steps/s
+[E3] batch_outer_000007488 DRAIN K=2
+[E3] batch_outer_000007488 DONE drain_s=0.028 overrun=0
+[DILOCO64] Step=7560 Loss=1.5912 Samples=241626 Elapsed=214.8s Speed=35.20 steps/s
+[DILOCO64] Step=7580 Loss=2.0086 Samples=242266 Elapsed=215.0s Speed=35.25 steps/s
+[DILOCO64] Step=7600 Loss=1.7157 Samples=242906 Elapsed=215.3s Speed=35.30 steps/s
+[E3] batch_outer_000007616 WAIT_READY 
+[E3] batch_outer_000007616 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000007616 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=7620 Loss=1.2797 Samples=243546 Elapsed=216.3s Speed=35.23 steps/s
+[DILOCO64] Step=7640 Loss=2.2612 Samples=244186 Elapsed=216.6s Speed=35.28 steps/s
+[DILOCO64] Step=7660 Loss=2.1896 Samples=244826 Elapsed=216.8s Speed=35.33 steps/s
+[E3] batch_outer_000007616 DRAIN K=2
+[E3] batch_outer_000007616 DONE drain_s=0.007 overrun=0
+[DILOCO64] Step=7680 Loss=1.9366 Samples=245466 Elapsed=217.6s Speed=35.29 steps/s
+[DILOCO64] Step=7700 Loss=1.7110 Samples=246106 Elapsed=217.9s Speed=35.34 steps/s
+[DILOCO64] Step=7720 Loss=2.2851 Samples=246746 Elapsed=218.2s Speed=35.39 steps/s
+[DILOCO64] Step=7740 Loss=2.2619 Samples=247386 Elapsed=218.4s Speed=35.44 steps/s
+[E3] batch_outer_000007744 WAIT_READY 
+[E3] batch_outer_000007744 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000007744 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=7760 Loss=2.0668 Samples=248012 Elapsed=219.3s Speed=35.39 steps/s
+[DILOCO64] Step=7780 Loss=1.8623 Samples=248652 Elapsed=219.6s Speed=35.44 steps/s
+[DILOCO64] Step=7800 Loss=2.2887 Samples=249292 Elapsed=219.8s Speed=35.48 steps/s
+[E3] batch_outer_000007744 DRAIN K=2
+[E3] batch_outer_000007744 DONE drain_s=0.005 overrun=0
+[DILOCO64] Step=7820 Loss=2.3832 Samples=249932 Elapsed=221.0s Speed=35.39 steps/s
+[DILOCO64] Step=7840 Loss=1.5551 Samples=250572 Elapsed=221.2s Speed=35.44 steps/s
+[DILOCO64] Step=7860 Loss=1.7918 Samples=251212 Elapsed=221.5s Speed=35.49 steps/s
+[E3] batch_outer_000007872 WAIT_READY 
+[E3] batch_outer_000007872 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000007872 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=7880 Loss=1.6062 Samples=251852 Elapsed=222.4s Speed=35.43 steps/s
+[DILOCO64] Step=7900 Loss=1.9788 Samples=252492 Elapsed=222.7s Speed=35.48 steps/s
+[DILOCO64] Step=7920 Loss=2.0019 Samples=253132 Elapsed=222.9s Speed=35.52 steps/s
+[E3] batch_outer_000007872 DRAIN K=2
+[E3] batch_outer_000007872 DONE drain_s=0.011 overrun=0
+[DILOCO64] Step=7940 Loss=1.8272 Samples=253772 Elapsed=223.8s Speed=35.47 steps/s
+[DILOCO64] Step=7960 Loss=1.7583 Samples=254412 Elapsed=224.1s Speed=35.52 steps/s
+[DILOCO64] Step=7980 Loss=1.7074 Samples=255052 Elapsed=224.4s Speed=35.57 steps/s
+[E3] batch_outer_000008000 WAIT_READY 
+[E3] batch_outer_000008000 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000008000 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=8000 Loss=1.4503 Samples=255692 Elapsed=225.3s Speed=35.51 steps/s
+[DILOCO64] Step=8020 Loss=1.5705 Samples=256332 Elapsed=225.6s Speed=35.55 steps/s
+[DILOCO64] Step=8040 Loss=1.8122 Samples=256972 Elapsed=225.8s Speed=35.60 steps/s
+[DILOCO64] Step=8060 Loss=2.0148 Samples=257612 Elapsed=226.1s Speed=35.64 steps/s
+[E3] batch_outer_000008000 DRAIN K=2
+[E3] batch_outer_000008000 DONE drain_s=0.009 overrun=0
+[DILOCO64] Step=8080 Loss=1.6326 Samples=258252 Elapsed=227.1s Speed=35.58 steps/s
+[DILOCO64] Step=8100 Loss=1.8162 Samples=258878 Elapsed=227.4s Speed=35.63 steps/s
+[DILOCO64] Step=8120 Loss=1.6891 Samples=259518 Elapsed=227.6s Speed=35.67 steps/s
+[E3] batch_outer_000008128 WAIT_READY 
+[E3] batch_outer_000008128 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000008128 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=8140 Loss=1.1037 Samples=260158 Elapsed=228.6s Speed=35.62 steps/s
+[DILOCO64] Step=8160 Loss=1.7874 Samples=260798 Elapsed=228.8s Speed=35.66 steps/s
+[DILOCO64] Step=8180 Loss=1.7435 Samples=261438 Elapsed=229.1s Speed=35.71 steps/s
+[E3] batch_outer_000008128 DRAIN K=2
+[E3] batch_outer_000008128 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=8200 Loss=1.3139 Samples=262078 Elapsed=230.1s Speed=35.64 steps/s
+[DILOCO64] Step=8220 Loss=1.9786 Samples=262718 Elapsed=230.4s Speed=35.68 steps/s
+[DILOCO64] Step=8240 Loss=2.0051 Samples=263358 Elapsed=230.6s Speed=35.73 steps/s
+[E3] batch_outer_000008256 WAIT_READY 
+[E3] batch_outer_000008256 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000008256 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=8260 Loss=1.3046 Samples=263998 Elapsed=231.6s Speed=35.67 steps/s
+[DILOCO64] Step=8280 Loss=1.9608 Samples=264638 Elapsed=231.8s Speed=35.72 steps/s
+[DILOCO64] Step=8300 Loss=1.8163 Samples=265278 Elapsed=232.1s Speed=35.76 steps/s
+[E3] batch_outer_000008256 DRAIN K=2
+[E3] batch_outer_000008256 DONE drain_s=0.009 overrun=0
+[DILOCO64] Step=8320 Loss=2.0897 Samples=265918 Elapsed=233.8s Speed=35.58 steps/s
+[DILOCO64] Step=8340 Loss=1.6793 Samples=266558 Elapsed=234.1s Speed=35.63 steps/s
+[DILOCO64] Step=8360 Loss=1.9194 Samples=267198 Elapsed=234.3s Speed=35.68 steps/s
+[DILOCO64] Step=8380 Loss=1.7777 Samples=267838 Elapsed=234.6s Speed=35.72 steps/s
+[E3] batch_outer_000008384 WAIT_READY 
+[E3] batch_outer_000008384 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000008384 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=8400 Loss=1.8352 Samples=268478 Elapsed=235.6s Speed=35.65 steps/s
+[DILOCO64] Step=8420 Loss=2.3940 Samples=269118 Elapsed=235.9s Speed=35.70 steps/s
+[DILOCO64] Step=8440 Loss=2.1304 Samples=269758 Elapsed=236.1s Speed=35.74 steps/s
+[E3] batch_outer_000008384 DRAIN K=2
+[E3] batch_outer_000008384 DONE drain_s=0.187 overrun=0
+[DILOCO64] Step=8460 Loss=1.6439 Samples=270384 Elapsed=237.1s Speed=35.68 steps/s
+[DILOCO64] Step=8480 Loss=1.6614 Samples=271024 Elapsed=237.4s Speed=35.72 steps/s
+[DILOCO64] Step=8500 Loss=2.1260 Samples=271664 Elapsed=237.6s Speed=35.77 steps/s
+[E3] batch_outer_000008512 WAIT_READY 
+[E3] batch_outer_000008512 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000008512 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=8520 Loss=1.2637 Samples=272304 Elapsed=238.8s Speed=35.68 steps/s
+[DILOCO64] Step=8540 Loss=1.8472 Samples=272944 Elapsed=239.1s Speed=35.72 steps/s
+[DILOCO64] Step=8560 Loss=1.8646 Samples=273584 Elapsed=239.3s Speed=35.77 steps/s
+[E3] batch_outer_000008512 DRAIN K=2
+[E3] batch_outer_000008512 DONE drain_s=0.087 overrun=0
+[DILOCO64] Step=8580 Loss=1.3524 Samples=274224 Elapsed=240.3s Speed=35.71 steps/s
+[DILOCO64] Step=8600 Loss=1.9317 Samples=274864 Elapsed=240.5s Speed=35.75 steps/s
+[DILOCO64] Step=8620 Loss=2.1431 Samples=275504 Elapsed=240.8s Speed=35.80 steps/s
+[E3] batch_outer_000008640 WAIT_READY 
+[E3] batch_outer_000008640 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000008640 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=8640 Loss=1.3787 Samples=276144 Elapsed=242.0s Speed=35.70 steps/s
+[DILOCO64] Step=8660 Loss=2.3482 Samples=276784 Elapsed=242.3s Speed=35.74 steps/s
+[DILOCO64] Step=8680 Loss=1.9341 Samples=277424 Elapsed=242.5s Speed=35.79 steps/s
+[DILOCO64] Step=8700 Loss=2.5894 Samples=278064 Elapsed=242.8s Speed=35.83 steps/s
+[E3] batch_outer_000008640 DRAIN K=2
+[E3] batch_outer_000008640 DONE drain_s=0.022 overrun=0
+[DILOCO64] Step=8720 Loss=1.8216 Samples=278704 Elapsed=243.7s Speed=35.78 steps/s
+[DILOCO64] Step=8740 Loss=1.6911 Samples=279344 Elapsed=243.9s Speed=35.83 steps/s
+[DILOCO64] Step=8760 Loss=2.4225 Samples=279984 Elapsed=244.2s Speed=35.87 steps/s
+[E3] batch_outer_000008768 WAIT_READY 
+[E3] batch_outer_000008768 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000008768 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=8780 Loss=1.2592 Samples=280624 Elapsed=245.5s Speed=35.76 steps/s
+[DILOCO64] Step=8800 Loss=1.5060 Samples=281250 Elapsed=245.8s Speed=35.80 steps/s
+[DILOCO64] Step=8820 Loss=2.0857 Samples=281890 Elapsed=246.1s Speed=35.84 steps/s
+[E3] batch_outer_000008768 DRAIN K=2
+[E3] batch_outer_000008768 DONE drain_s=0.11 overrun=0
+[DILOCO64] Step=8840 Loss=1.2718 Samples=282530 Elapsed=247.2s Speed=35.76 steps/s
+[DILOCO64] Step=8860 Loss=2.2376 Samples=283170 Elapsed=247.5s Speed=35.80 steps/s
+[DILOCO64] Step=8880 Loss=1.7869 Samples=283810 Elapsed=247.8s Speed=35.84 steps/s
+[E3] batch_outer_000008896 WAIT_READY 
+[E3] batch_outer_000008896 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000008896 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=8900 Loss=1.4501 Samples=284450 Elapsed=248.7s Speed=35.78 steps/s
+[DILOCO64] Step=8920 Loss=1.1369 Samples=285090 Elapsed=249.0s Speed=35.83 steps/s
+[DILOCO64] Step=8940 Loss=1.6214 Samples=285730 Elapsed=249.2s Speed=35.87 steps/s
+[E3] batch_outer_000008896 DRAIN K=2
+[E3] batch_outer_000008896 DONE drain_s=0.113 overrun=0
+[DILOCO64] Step=8960 Loss=2.2767 Samples=286370 Elapsed=250.2s Speed=35.81 steps/s
+[DILOCO64] Step=8980 Loss=1.6320 Samples=287010 Elapsed=250.5s Speed=35.85 steps/s
+[DILOCO64] Step=9000 Loss=1.7220 Samples=287650 Elapsed=250.8s Speed=35.89 steps/s
+[DILOCO64] Step=9020 Loss=1.8296 Samples=288290 Elapsed=251.0s Speed=35.93 steps/s
+[E3] batch_outer_000009024 WAIT_READY 
+[E3] batch_outer_000009024 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000009024 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=9040 Loss=1.5811 Samples=288930 Elapsed=252.4s Speed=35.81 steps/s
+[DILOCO64] Step=9060 Loss=1.5059 Samples=289570 Elapsed=252.7s Speed=35.86 steps/s
+[DILOCO64] Step=9080 Loss=1.5233 Samples=290210 Elapsed=252.9s Speed=35.90 steps/s
+[E3] batch_outer_000009024 DRAIN K=2
+[E3] batch_outer_000009024 DONE drain_s=0.159 overrun=0
+[DILOCO64] Step=9100 Loss=1.4806 Samples=290850 Elapsed=253.9s Speed=35.84 steps/s
+[DILOCO64] Step=9120 Loss=1.8833 Samples=291490 Elapsed=254.1s Speed=35.89 steps/s
+[DILOCO64] Step=9140 Loss=1.3532 Samples=292130 Elapsed=254.4s Speed=35.93 steps/s
+[E3] batch_outer_000009152 WAIT_READY 
+[E3] batch_outer_000009152 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000009152 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=9160 Loss=1.6280 Samples=292756 Elapsed=255.7s Speed=35.83 steps/s
+[DILOCO64] Step=9180 Loss=1.2241 Samples=293396 Elapsed=255.9s Speed=35.87 steps/s
+[DILOCO64] Step=9200 Loss=1.9799 Samples=294036 Elapsed=256.2s Speed=35.91 steps/s
+[E3] batch_outer_000009152 DRAIN K=2
+[E3] batch_outer_000009152 DONE drain_s=0.283 overrun=0
+[DILOCO64] Step=9220 Loss=1.2709 Samples=294676 Elapsed=257.3s Speed=35.83 steps/s
+[DILOCO64] Step=9240 Loss=1.3545 Samples=295316 Elapsed=257.6s Speed=35.87 steps/s
+[DILOCO64] Step=9260 Loss=2.3493 Samples=295956 Elapsed=257.9s Speed=35.90 steps/s
+[E3] batch_outer_000009280 WAIT_READY 
+[E3] batch_outer_000009280 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000009280 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=9280 Loss=1.7030 Samples=296596 Elapsed=259.5s Speed=35.76 steps/s
+[DILOCO64] Step=9300 Loss=1.7112 Samples=297236 Elapsed=259.8s Speed=35.79 steps/s
+[DILOCO64] Step=9320 Loss=1.5982 Samples=297876 Elapsed=260.2s Speed=35.82 steps/s
+[DILOCO64] Step=9340 Loss=2.1963 Samples=298516 Elapsed=260.5s Speed=35.86 steps/s
+[E3] batch_outer_000009280 DRAIN K=2
+[E3] batch_outer_000009280 DONE drain_s=0.157 overrun=0
+[DILOCO64] Step=9360 Loss=1.4756 Samples=299156 Elapsed=261.6s Speed=35.78 steps/s
+[DILOCO64] Step=9380 Loss=1.9020 Samples=299796 Elapsed=261.9s Speed=35.82 steps/s
+[DILOCO64] Step=9400 Loss=2.2844 Samples=300436 Elapsed=262.2s Speed=35.85 steps/s
+[E3] batch_outer_000009408 WAIT_READY 
+[E3] batch_outer_000009408 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000009408 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=9420 Loss=2.1644 Samples=301076 Elapsed=263.8s Speed=35.71 steps/s
+[DILOCO64] Step=9440 Loss=2.1900 Samples=301716 Elapsed=264.1s Speed=35.74 steps/s
+[DILOCO64] Step=9460 Loss=1.8084 Samples=302356 Elapsed=264.4s Speed=35.78 steps/s
+[E3] batch_outer_000009408 DRAIN K=2
+[E3] batch_outer_000009408 DONE drain_s=0.235 overrun=0
+[DILOCO64] Step=9480 Loss=2.1889 Samples=302996 Elapsed=265.5s Speed=35.71 steps/s
+[DILOCO64] Step=9500 Loss=1.8155 Samples=303636 Elapsed=265.7s Speed=35.75 steps/s
+[DILOCO64] Step=9520 Loss=1.9714 Samples=304262 Elapsed=266.0s Speed=35.79 steps/s
+[E3] batch_outer_000009536 WAIT_READY 
+[E3] batch_outer_000009536 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000009536 GRANT K=2 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[DILOCO64] Step=9540 Loss=1.1253 Samples=304902 Elapsed=267.2s Speed=35.70 steps/s
+[DILOCO64] Step=9560 Loss=2.0597 Samples=305542 Elapsed=267.5s Speed=35.74 steps/s
+[DILOCO64] Step=9580 Loss=1.7126 Samples=306182 Elapsed=267.8s Speed=35.78 steps/s
+[E3] batch_outer_000009536 DRAIN K=2
+[E3] batch_outer_000009536 DONE drain_s=0.333 overrun=0
+[DILOCO64] Step=9600 Loss=2.2527 Samples=306822 Elapsed=269.0s Speed=35.69 steps/s
+[DILOCO64] Step=9620 Loss=1.0496 Samples=307462 Elapsed=269.2s Speed=35.73 steps/s
+[DILOCO64] Step=9640 Loss=1.6606 Samples=308102 Elapsed=269.5s Speed=35.77 steps/s
+[DILOCO64] Step=9660 Loss=2.1994 Samples=308742 Elapsed=269.8s Speed=35.81 steps/s
+[E3] batch_outer_000009664 WAIT_READY 
+[E3] batch_outer_000009664 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000009664 GRANT K=1 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[E3] batch_outer_000009664 DRAIN K=1
+[E3] batch_outer_000009664 DONE drain_s=0.579 overrun=0
+[DILOCO64] Step=9680 Loss=1.1334 Samples=309382 Elapsed=271.5s Speed=35.65 steps/s
+[DILOCO64] Step=9700 Loss=1.9750 Samples=310022 Elapsed=271.8s Speed=35.69 steps/s
+[DILOCO64] Step=9720 Loss=1.8298 Samples=310662 Elapsed=272.1s Speed=35.73 steps/s
+[E3] batch_outer_000009728 WAIT_READY 
+[E3] batch_outer_000009728 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000009728 GRANT K=1 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[E3] batch_outer_000009728 DRAIN K=1
+[E3] batch_outer_000009728 DONE drain_s=0.377 overrun=0
+[DILOCO64] Step=9740 Loss=1.4048 Samples=311302 Elapsed=273.9s Speed=35.56 steps/s
+[DILOCO64] Step=9760 Loss=2.0401 Samples=311942 Elapsed=274.1s Speed=35.60 steps/s
+[DILOCO64] Step=9780 Loss=2.2751 Samples=312582 Elapsed=274.4s Speed=35.64 steps/s
+[E3] batch_outer_000009792 WAIT_READY 
+[E3] batch_outer_000009792 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000009792 GRANT K=1 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[E3] batch_outer_000009792 DRAIN K=1
+[E3] batch_outer_000009792 DONE drain_s=0.093 overrun=0
+[DILOCO64] Step=9800 Loss=1.4447 Samples=313222 Elapsed=276.1s Speed=35.49 steps/s
+[DILOCO64] Step=9820 Loss=1.9392 Samples=313862 Elapsed=276.5s Speed=35.52 steps/s
+[DILOCO64] Step=9840 Loss=2.6371 Samples=314502 Elapsed=276.8s Speed=35.55 steps/s
+[E3] batch_outer_000009856 WAIT_READY 
+[E3] batch_outer_000009856 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000009856 GRANT K=1 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[E3] batch_outer_000009856 DRAIN K=1
+[E3] batch_outer_000009856 DONE drain_s=0.116 overrun=0
+[DILOCO64] Step=9860 Loss=1.8304 Samples=315128 Elapsed=278.4s Speed=35.41 steps/s
+[DILOCO64] Step=9880 Loss=1.9996 Samples=315768 Elapsed=278.7s Speed=35.45 steps/s
+[DILOCO64] Step=9900 Loss=1.5571 Samples=316408 Elapsed=279.0s Speed=35.49 steps/s
+[E3] batch_outer_000009920 WAIT_READY 
+[E3] batch_outer_000009920 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000009920 GRANT K=1 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[E3] batch_outer_000009920 DRAIN K=1
+[E3] batch_outer_000009920 DONE drain_s=0.07 overrun=0
+[DILOCO64] Step=9920 Loss=1.5852 Samples=317048 Elapsed=280.0s Speed=35.43 steps/s
+[DILOCO64] Step=9940 Loss=1.8271 Samples=317688 Elapsed=280.3s Speed=35.47 steps/s
+[DILOCO64] Step=9960 Loss=1.8511 Samples=318328 Elapsed=280.5s Speed=35.50 steps/s
+[DILOCO64] Step=9980 Loss=1.9035 Samples=318968 Elapsed=280.8s Speed=35.54 steps/s
+[E3] batch_outer_000009984 WAIT_READY 
+[E3] batch_outer_000009984 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000009984 GRANT K=1 estimate=16.5 rate_mbps=5716.7 contact_end=300.0
+[E3] batch_outer_000009984 DRAIN K=1
+[E3] batch_outer_000009984 DONE drain_s=0.129 overrun=0
+[DILOCO64] Step=10000 Loss=1.4847 Samples=319608 Elapsed=282.4s Speed=35.42 steps/s
+[DILOCO64] Step=10020 Loss=1.8562 Samples=320248 Elapsed=282.6s Speed=35.45 steps/s
+[DILOCO64] Step=10040 Loss=1.2768 Samples=320888 Elapsed=282.9s Speed=35.49 steps/s
+[E3] batch_outer_000010048 WAIT_READY 
+[E3] batch_outer_000010048 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=284.06 next_start=660.25 wait_s=376.19 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=314.09 next_start=660.25 wait_s=346.16 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=344.14 next_start=660.25 wait_s=316.11 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=374.22 next_start=660.25 wait_s=286.03 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=404.27 next_start=660.25 wait_s=255.98 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=434.32 next_start=660.25 wait_s=225.93 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=464.36 next_start=660.25 wait_s=195.89 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=494.4 next_start=660.25 wait_s=165.85 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=524.43 next_start=660.25 wait_s=135.82 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=554.49 next_start=660.25 wait_s=105.76 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=584.58 next_start=660.25 wait_s=75.67 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=614.61 next_start=660.25 wait_s=45.64 estimate=16.5
+[E3] batch_outer_000010048 WAIT_CONTACT elapsed=644.66 next_start=660.25 wait_s=15.59 estimate=16.5
+[E3] batch_outer_000010048 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000010048 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=10060 Loss=1.7720 Samples=321528 Elapsed=660.8s Speed=15.22 steps/s
+[DILOCO64] Step=10080 Loss=1.9690 Samples=322168 Elapsed=661.1s Speed=15.25 steps/s
+[DILOCO64] Step=10100 Loss=1.5044 Samples=322808 Elapsed=661.4s Speed=15.27 steps/s
+[E3] batch_outer_000010048 DRAIN K=2
+[E3] batch_outer_000010048 DONE drain_s=0.01 overrun=0
+[DILOCO64] Step=10120 Loss=1.8215 Samples=323448 Elapsed=662.8s Speed=15.27 steps/s
+[DILOCO64] Step=10140 Loss=2.0331 Samples=324088 Elapsed=663.1s Speed=15.29 steps/s
+[DILOCO64] Step=10160 Loss=1.9703 Samples=324728 Elapsed=663.4s Speed=15.32 steps/s
+[E3] batch_outer_000010176 WAIT_READY 
+[E3] batch_outer_000010176 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000010176 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=10180 Loss=1.2249 Samples=325368 Elapsed=664.8s Speed=15.31 steps/s
+[DILOCO64] Step=10200 Loss=1.8276 Samples=326008 Elapsed=665.1s Speed=15.34 steps/s
+[DILOCO64] Step=10220 Loss=1.7089 Samples=326634 Elapsed=665.4s Speed=15.36 steps/s
+[E3] batch_outer_000010176 DRAIN K=2
+[E3] batch_outer_000010176 DONE drain_s=0.01 overrun=0
+[DILOCO64] Step=10240 Loss=1.8410 Samples=327274 Elapsed=666.6s Speed=15.36 steps/s
+[DILOCO64] Step=10260 Loss=1.5401 Samples=327914 Elapsed=666.9s Speed=15.39 steps/s
+[DILOCO64] Step=10280 Loss=1.9721 Samples=328554 Elapsed=667.1s Speed=15.41 steps/s
+[DILOCO64] Step=10300 Loss=2.1148 Samples=329194 Elapsed=667.4s Speed=15.43 steps/s
+[E3] batch_outer_000010304 WAIT_READY 
+[E3] batch_outer_000010304 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000010304 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=10320 Loss=1.6777 Samples=329834 Elapsed=668.2s Speed=15.44 steps/s
+[DILOCO64] Step=10340 Loss=1.1712 Samples=330474 Elapsed=668.5s Speed=15.47 steps/s
+[DILOCO64] Step=10360 Loss=1.8402 Samples=331114 Elapsed=668.7s Speed=15.49 steps/s
+[E3] batch_outer_000010304 DRAIN K=2
+[E3] batch_outer_000010304 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=10380 Loss=1.6574 Samples=331754 Elapsed=669.6s Speed=15.50 steps/s
+[DILOCO64] Step=10400 Loss=1.6090 Samples=332394 Elapsed=669.9s Speed=15.52 steps/s
+[DILOCO64] Step=10420 Loss=2.1013 Samples=333034 Elapsed=670.2s Speed=15.55 steps/s
+[E3] batch_outer_000010432 WAIT_READY 
+[E3] batch_outer_000010432 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000010432 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=10440 Loss=1.6628 Samples=333674 Elapsed=671.3s Speed=15.55 steps/s
+[DILOCO64] Step=10460 Loss=1.4803 Samples=334314 Elapsed=671.5s Speed=15.58 steps/s
+[DILOCO64] Step=10480 Loss=1.7373 Samples=334954 Elapsed=671.8s Speed=15.60 steps/s
+[E3] batch_outer_000010432 DRAIN K=2
+[E3] batch_outer_000010432 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=10500 Loss=1.6804 Samples=335594 Elapsed=672.8s Speed=15.61 steps/s
+[DILOCO64] Step=10520 Loss=1.5264 Samples=336234 Elapsed=673.1s Speed=15.63 steps/s
+[DILOCO64] Step=10540 Loss=2.5556 Samples=336874 Elapsed=673.4s Speed=15.65 steps/s
+[E3] batch_outer_000010560 WAIT_READY 
+[E3] batch_outer_000010560 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000010560 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=10560 Loss=1.6093 Samples=337500 Elapsed=674.2s Speed=15.66 steps/s
+[DILOCO64] Step=10580 Loss=1.5504 Samples=338140 Elapsed=674.5s Speed=15.69 steps/s
+[DILOCO64] Step=10600 Loss=1.5790 Samples=338780 Elapsed=674.8s Speed=15.71 steps/s
+[DILOCO64] Step=10620 Loss=1.8048 Samples=339420 Elapsed=675.0s Speed=15.73 steps/s
+[E3] batch_outer_000010560 DRAIN K=2
+[E3] batch_outer_000010560 DONE drain_s=0.006 overrun=0
+[DILOCO64] Step=10640 Loss=1.8519 Samples=340060 Elapsed=675.8s Speed=15.74 steps/s
+[DILOCO64] Step=10660 Loss=1.7597 Samples=340700 Elapsed=676.1s Speed=15.77 steps/s
+[DILOCO64] Step=10680 Loss=2.9992 Samples=341340 Elapsed=676.4s Speed=15.79 steps/s
+[E3] batch_outer_000010688 WAIT_READY 
+[E3] batch_outer_000010688 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000010688 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=10700 Loss=1.2863 Samples=341980 Elapsed=677.2s Speed=15.80 steps/s
+[DILOCO64] Step=10720 Loss=1.5138 Samples=342620 Elapsed=677.5s Speed=15.82 steps/s
+[DILOCO64] Step=10740 Loss=1.7705 Samples=343260 Elapsed=677.8s Speed=15.85 steps/s
+[E3] batch_outer_000010688 DRAIN K=2
+[E3] batch_outer_000010688 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=10760 Loss=1.3072 Samples=343900 Elapsed=678.7s Speed=15.85 steps/s
+[DILOCO64] Step=10780 Loss=1.4497 Samples=344540 Elapsed=679.0s Speed=15.88 steps/s
+[DILOCO64] Step=10800 Loss=2.2082 Samples=345180 Elapsed=679.3s Speed=15.90 steps/s
+[E3] batch_outer_000010816 WAIT_READY 
+[E3] batch_outer_000010816 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000010816 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=10820 Loss=1.1915 Samples=345820 Elapsed=680.3s Speed=15.90 steps/s
+[DILOCO64] Step=10840 Loss=1.7879 Samples=346460 Elapsed=680.6s Speed=15.93 steps/s
+[DILOCO64] Step=10860 Loss=1.6529 Samples=347100 Elapsed=680.8s Speed=15.95 steps/s
+[E3] batch_outer_000010816 DRAIN K=2
+[E3] batch_outer_000010816 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=10880 Loss=1.7788 Samples=347740 Elapsed=681.8s Speed=15.96 steps/s
+[DILOCO64] Step=10900 Loss=1.8046 Samples=348380 Elapsed=682.1s Speed=15.98 steps/s
+[DILOCO64] Step=10920 Loss=1.2566 Samples=349006 Elapsed=682.3s Speed=16.00 steps/s
+[DILOCO64] Step=10940 Loss=1.5376 Samples=349646 Elapsed=682.6s Speed=16.03 steps/s
+[E3] batch_outer_000010944 WAIT_READY 
+[E3] batch_outer_000010944 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000010944 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=10960 Loss=1.4385 Samples=350286 Elapsed=683.9s Speed=16.03 steps/s
+[DILOCO64] Step=10980 Loss=1.3866 Samples=350926 Elapsed=684.1s Speed=16.05 steps/s
+[DILOCO64] Step=11000 Loss=1.6998 Samples=351566 Elapsed=684.4s Speed=16.07 steps/s
+[E3] batch_outer_000010944 DRAIN K=2
+[E3] batch_outer_000010944 DONE drain_s=0.007 overrun=0
+[DILOCO64] Step=11020 Loss=1.6797 Samples=352206 Elapsed=685.2s Speed=16.08 steps/s
+[DILOCO64] Step=11040 Loss=2.0057 Samples=352846 Elapsed=685.4s Speed=16.11 steps/s
+[DILOCO64] Step=11060 Loss=1.5419 Samples=353486 Elapsed=685.7s Speed=16.13 steps/s
+[E3] batch_outer_000011072 WAIT_READY 
+[E3] batch_outer_000011072 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000011072 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=11080 Loss=1.1446 Samples=354126 Elapsed=686.7s Speed=16.14 steps/s
+[DILOCO64] Step=11100 Loss=1.7925 Samples=354766 Elapsed=687.0s Speed=16.16 steps/s
+[DILOCO64] Step=11120 Loss=1.7267 Samples=355406 Elapsed=687.2s Speed=16.18 steps/s
+[E3] batch_outer_000011072 DRAIN K=2
+[E3] batch_outer_000011072 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=11140 Loss=0.8749 Samples=356046 Elapsed=688.1s Speed=16.19 steps/s
+[DILOCO64] Step=11160 Loss=1.9356 Samples=356686 Elapsed=688.4s Speed=16.21 steps/s
+[DILOCO64] Step=11180 Loss=1.1439 Samples=357326 Elapsed=688.6s Speed=16.23 steps/s
+[E3] batch_outer_000011200 WAIT_READY 
+[E3] batch_outer_000011200 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000011200 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=11200 Loss=1.9626 Samples=357966 Elapsed=689.4s Speed=16.25 steps/s
+[DILOCO64] Step=11220 Loss=1.9800 Samples=358606 Elapsed=689.7s Speed=16.27 steps/s
+[DILOCO64] Step=11240 Loss=1.9539 Samples=359246 Elapsed=689.9s Speed=16.29 steps/s
+[DILOCO64] Step=11260 Loss=2.7547 Samples=359886 Elapsed=690.2s Speed=16.31 steps/s
+[E3] batch_outer_000011200 DRAIN K=2
+[E3] batch_outer_000011200 DONE drain_s=0.011 overrun=0
+[DILOCO64] Step=11280 Loss=1.4464 Samples=360512 Elapsed=691.0s Speed=16.32 steps/s
+[DILOCO64] Step=11300 Loss=1.9178 Samples=361152 Elapsed=691.3s Speed=16.35 steps/s
+[DILOCO64] Step=11320 Loss=2.0866 Samples=361792 Elapsed=691.5s Speed=16.37 steps/s
+[E3] batch_outer_000011328 WAIT_READY 
+[E3] batch_outer_000011328 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000011328 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=11340 Loss=1.4340 Samples=362432 Elapsed=692.5s Speed=16.38 steps/s
+[DILOCO64] Step=11360 Loss=1.8767 Samples=363072 Elapsed=692.7s Speed=16.40 steps/s
+[DILOCO64] Step=11380 Loss=2.3149 Samples=363712 Elapsed=693.0s Speed=16.42 steps/s
+[E3] batch_outer_000011328 DRAIN K=2
+[E3] batch_outer_000011328 DONE drain_s=0.055 overrun=0
+[DILOCO64] Step=11400 Loss=1.2782 Samples=364352 Elapsed=693.9s Speed=16.43 steps/s
+[DILOCO64] Step=11420 Loss=1.6400 Samples=364992 Elapsed=694.1s Speed=16.45 steps/s
+[DILOCO64] Step=11440 Loss=2.1314 Samples=365632 Elapsed=694.4s Speed=16.47 steps/s
+[E3] batch_outer_000011456 WAIT_READY 
+[E3] batch_outer_000011456 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000011456 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=11460 Loss=1.1698 Samples=366272 Elapsed=695.2s Speed=16.48 steps/s
+[DILOCO64] Step=11480 Loss=1.7140 Samples=366912 Elapsed=695.5s Speed=16.51 steps/s
+[DILOCO64] Step=11500 Loss=1.6552 Samples=367552 Elapsed=695.8s Speed=16.53 steps/s
+[E3] batch_outer_000011456 DRAIN K=2
+[E3] batch_outer_000011456 DONE drain_s=0.003 overrun=0
+[DILOCO64] Step=11520 Loss=1.6762 Samples=368192 Elapsed=696.7s Speed=16.53 steps/s
+[DILOCO64] Step=11540 Loss=1.6575 Samples=368832 Elapsed=697.0s Speed=16.56 steps/s
+[DILOCO64] Step=11560 Loss=2.2941 Samples=369472 Elapsed=697.3s Speed=16.58 steps/s
+[DILOCO64] Step=11580 Loss=1.9186 Samples=370112 Elapsed=697.5s Speed=16.60 steps/s
+[E3] batch_outer_000011584 WAIT_READY 
+[E3] batch_outer_000011584 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000011584 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=11600 Loss=1.7429 Samples=370752 Elapsed=698.4s Speed=16.61 steps/s
+[DILOCO64] Step=11620 Loss=1.2103 Samples=371378 Elapsed=698.7s Speed=16.63 steps/s
+[DILOCO64] Step=11640 Loss=1.5887 Samples=372018 Elapsed=698.9s Speed=16.65 steps/s
+[E3] batch_outer_000011584 DRAIN K=2
+[E3] batch_outer_000011584 DONE drain_s=0.058 overrun=0
+[DILOCO64] Step=11660 Loss=1.5992 Samples=372658 Elapsed=699.8s Speed=16.66 steps/s
+[DILOCO64] Step=11680 Loss=1.8065 Samples=373298 Elapsed=700.0s Speed=16.68 steps/s
+[DILOCO64] Step=11700 Loss=1.8123 Samples=373938 Elapsed=700.3s Speed=16.71 steps/s
+[E3] batch_outer_000011712 WAIT_READY 
+[E3] batch_outer_000011712 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000011712 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=11720 Loss=0.9746 Samples=374578 Elapsed=701.3s Speed=16.71 steps/s
+[DILOCO64] Step=11740 Loss=1.6585 Samples=375218 Elapsed=701.5s Speed=16.73 steps/s
+[DILOCO64] Step=11760 Loss=2.2996 Samples=375858 Elapsed=701.8s Speed=16.76 steps/s
+[E3] batch_outer_000011712 DRAIN K=2
+[E3] batch_outer_000011712 DONE drain_s=0.006 overrun=0
+[DILOCO64] Step=11780 Loss=1.3747 Samples=376498 Elapsed=702.6s Speed=16.77 steps/s
+[DILOCO64] Step=11800 Loss=1.6529 Samples=377138 Elapsed=702.8s Speed=16.79 steps/s
+[DILOCO64] Step=11820 Loss=1.5912 Samples=377778 Elapsed=703.1s Speed=16.81 steps/s
+[E3] batch_outer_000011840 WAIT_READY 
+[E3] batch_outer_000011840 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000011840 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=11840 Loss=1.4470 Samples=378418 Elapsed=704.3s Speed=16.81 steps/s
+[DILOCO64] Step=11860 Loss=1.4007 Samples=379058 Elapsed=704.6s Speed=16.83 steps/s
+[DILOCO64] Step=11880 Loss=1.7339 Samples=379698 Elapsed=704.8s Speed=16.86 steps/s
+[DILOCO64] Step=11900 Loss=1.5697 Samples=380338 Elapsed=705.1s Speed=16.88 steps/s
+[E3] batch_outer_000011840 DRAIN K=2
+[E3] batch_outer_000011840 DONE drain_s=0.011 overrun=0
+[DILOCO64] Step=11920 Loss=1.1329 Samples=380978 Elapsed=705.9s Speed=16.89 steps/s
+[DILOCO64] Step=11940 Loss=1.9196 Samples=381618 Elapsed=706.1s Speed=16.91 steps/s
+[DILOCO64] Step=11960 Loss=2.0434 Samples=382258 Elapsed=706.4s Speed=16.93 steps/s
+[E3] batch_outer_000011968 WAIT_READY 
+[E3] batch_outer_000011968 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000011968 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=11980 Loss=1.5897 Samples=382884 Elapsed=707.3s Speed=16.94 steps/s
+[DILOCO64] Step=12000 Loss=1.6781 Samples=383524 Elapsed=707.5s Speed=16.96 steps/s
+[DILOCO64] Step=12020 Loss=1.6819 Samples=384164 Elapsed=707.8s Speed=16.98 steps/s
+[E3] batch_outer_000011968 DRAIN K=2
+[E3] batch_outer_000011968 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=12040 Loss=1.4718 Samples=384804 Elapsed=708.9s Speed=16.98 steps/s
+[DILOCO64] Step=12060 Loss=2.0508 Samples=385444 Elapsed=709.2s Speed=17.01 steps/s
+[DILOCO64] Step=12080 Loss=2.0130 Samples=386084 Elapsed=709.4s Speed=17.03 steps/s
+[E3] batch_outer_000012096 WAIT_READY 
+[E3] batch_outer_000012096 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000012096 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=12100 Loss=0.9201 Samples=386724 Elapsed=711.2s Speed=17.01 steps/s
+[DILOCO64] Step=12120 Loss=1.4610 Samples=387364 Elapsed=711.5s Speed=17.03 steps/s
+[DILOCO64] Step=12140 Loss=2.1755 Samples=388004 Elapsed=711.7s Speed=17.06 steps/s
+[E3] batch_outer_000012096 DRAIN K=2
+[E3] batch_outer_000012096 DONE drain_s=0.01 overrun=0
+[DILOCO64] Step=12160 Loss=1.9980 Samples=388644 Elapsed=712.6s Speed=17.06 steps/s
+[DILOCO64] Step=12180 Loss=1.3824 Samples=389284 Elapsed=712.8s Speed=17.09 steps/s
+[DILOCO64] Step=12200 Loss=1.5058 Samples=389924 Elapsed=713.1s Speed=17.11 steps/s
+[DILOCO64] Step=12220 Loss=1.9166 Samples=390564 Elapsed=713.3s Speed=17.13 steps/s
+[E3] batch_outer_000012224 WAIT_READY 
+[E3] batch_outer_000012224 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000012224 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=12240 Loss=1.3025 Samples=391204 Elapsed=714.6s Speed=17.13 steps/s
+[DILOCO64] Step=12260 Loss=1.9690 Samples=391844 Elapsed=714.8s Speed=17.15 steps/s
+[DILOCO64] Step=12280 Loss=1.8273 Samples=392484 Elapsed=715.1s Speed=17.17 steps/s
+[E3] batch_outer_000012224 DRAIN K=2
+[E3] batch_outer_000012224 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=12300 Loss=1.4916 Samples=393124 Elapsed=716.0s Speed=17.18 steps/s
+[DILOCO64] Step=12320 Loss=1.3260 Samples=393750 Elapsed=716.2s Speed=17.20 steps/s
+[DILOCO64] Step=12340 Loss=1.3530 Samples=394390 Elapsed=716.5s Speed=17.22 steps/s
+[E3] batch_outer_000012352 WAIT_READY 
+[E3] batch_outer_000012352 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000012352 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=12360 Loss=1.3712 Samples=395030 Elapsed=717.3s Speed=17.23 steps/s
+[DILOCO64] Step=12380 Loss=1.3155 Samples=395670 Elapsed=717.6s Speed=17.25 steps/s
+[DILOCO64] Step=12400 Loss=1.7645 Samples=396310 Elapsed=717.8s Speed=17.27 steps/s
+[E3] batch_outer_000012352 DRAIN K=2
+[E3] batch_outer_000012352 DONE drain_s=0.007 overrun=0
+[DILOCO64] Step=12420 Loss=1.4477 Samples=396950 Elapsed=719.4s Speed=17.26 steps/s
+[DILOCO64] Step=12440 Loss=1.6263 Samples=397590 Elapsed=719.7s Speed=17.29 steps/s
+[DILOCO64] Step=12460 Loss=1.5526 Samples=398230 Elapsed=719.9s Speed=17.31 steps/s
+[E3] batch_outer_000012480 WAIT_READY 
+[E3] batch_outer_000012480 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000012480 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=12480 Loss=1.9641 Samples=398870 Elapsed=721.4s Speed=17.30 steps/s
+[DILOCO64] Step=12500 Loss=1.3362 Samples=399510 Elapsed=721.7s Speed=17.32 steps/s
+[DILOCO64] Step=12520 Loss=1.4525 Samples=400150 Elapsed=721.9s Speed=17.34 steps/s
+[DILOCO64] Step=12540 Loss=1.6586 Samples=400790 Elapsed=722.2s Speed=17.36 steps/s
+[E3] batch_outer_000012480 DRAIN K=2
+[E3] batch_outer_000012480 DONE drain_s=0.005 overrun=0
+[DILOCO64] Step=12560 Loss=1.2593 Samples=401430 Elapsed=723.1s Speed=17.37 steps/s
+[DILOCO64] Step=12580 Loss=1.7241 Samples=402070 Elapsed=723.4s Speed=17.39 steps/s
+[DILOCO64] Step=12600 Loss=1.6098 Samples=402710 Elapsed=723.6s Speed=17.41 steps/s
+[E3] batch_outer_000012608 WAIT_READY 
+[E3] batch_outer_000012608 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000012608 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=12620 Loss=1.4733 Samples=403350 Elapsed=724.6s Speed=17.42 steps/s
+[DILOCO64] Step=12640 Loss=1.3292 Samples=403990 Elapsed=724.9s Speed=17.44 steps/s
+[DILOCO64] Step=12660 Loss=2.2356 Samples=404630 Elapsed=725.2s Speed=17.46 steps/s
+[E3] batch_outer_000012608 DRAIN K=2
+[E3] batch_outer_000012608 DONE drain_s=0.01 overrun=0
+[DILOCO64] Step=12680 Loss=1.6288 Samples=405256 Elapsed=726.1s Speed=17.46 steps/s
+[DILOCO64] Step=12700 Loss=1.4331 Samples=405896 Elapsed=726.4s Speed=17.48 steps/s
+[DILOCO64] Step=12720 Loss=1.3927 Samples=406536 Elapsed=726.6s Speed=17.51 steps/s
+[E3] batch_outer_000012736 WAIT_READY 
+[E3] batch_outer_000012736 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000012736 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=12740 Loss=1.0270 Samples=407176 Elapsed=727.5s Speed=17.51 steps/s
+[DILOCO64] Step=12760 Loss=1.2395 Samples=407816 Elapsed=727.8s Speed=17.53 steps/s
+[DILOCO64] Step=12780 Loss=1.5853 Samples=408456 Elapsed=728.1s Speed=17.55 steps/s
+[E3] batch_outer_000012736 DRAIN K=2
+[E3] batch_outer_000012736 DONE drain_s=0.011 overrun=0
+[DILOCO64] Step=12800 Loss=1.7074 Samples=409096 Elapsed=728.9s Speed=17.56 steps/s
+[DILOCO64] Step=12820 Loss=1.4430 Samples=409736 Elapsed=729.2s Speed=17.58 steps/s
+[DILOCO64] Step=12840 Loss=1.7121 Samples=410376 Elapsed=729.4s Speed=17.60 steps/s
+[DILOCO64] Step=12860 Loss=2.8229 Samples=411016 Elapsed=729.7s Speed=17.62 steps/s
+[E3] batch_outer_000012864 WAIT_READY 
+[E3] batch_outer_000012864 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000012864 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=12880 Loss=1.4386 Samples=411656 Elapsed=730.4s Speed=17.63 steps/s
+[DILOCO64] Step=12900 Loss=1.4681 Samples=412296 Elapsed=730.6s Speed=17.66 steps/s
+[DILOCO64] Step=12920 Loss=1.5385 Samples=412936 Elapsed=730.9s Speed=17.68 steps/s
+[E3] batch_outer_000012864 DRAIN K=2
+[E3] batch_outer_000012864 DONE drain_s=0.007 overrun=0
+[DILOCO64] Step=12940 Loss=1.3657 Samples=413576 Elapsed=731.9s Speed=17.68 steps/s
+[DILOCO64] Step=12960 Loss=1.7303 Samples=414216 Elapsed=732.2s Speed=17.70 steps/s
+[DILOCO64] Step=12980 Loss=2.1069 Samples=414856 Elapsed=732.4s Speed=17.72 steps/s
+[E3] batch_outer_000012992 WAIT_READY 
+[E3] batch_outer_000012992 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000012992 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=13000 Loss=1.2842 Samples=415496 Elapsed=733.4s Speed=17.73 steps/s
+[DILOCO64] Step=13020 Loss=1.7604 Samples=416136 Elapsed=733.7s Speed=17.75 steps/s
+[DILOCO64] Step=13040 Loss=1.7968 Samples=416762 Elapsed=733.9s Speed=17.77 steps/s
+[E3] batch_outer_000012992 DRAIN K=2
+[E3] batch_outer_000012992 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=13060 Loss=1.2335 Samples=417402 Elapsed=734.8s Speed=17.77 steps/s
+[DILOCO64] Step=13080 Loss=1.8438 Samples=418042 Elapsed=735.0s Speed=17.80 steps/s
+[DILOCO64] Step=13100 Loss=2.0033 Samples=418682 Elapsed=735.3s Speed=17.82 steps/s
+[E3] batch_outer_000013120 WAIT_READY 
+[E3] batch_outer_000013120 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000013120 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=13120 Loss=1.2821 Samples=419322 Elapsed=736.3s Speed=17.82 steps/s
+[DILOCO64] Step=13140 Loss=1.4021 Samples=419962 Elapsed=736.6s Speed=17.84 steps/s
+[DILOCO64] Step=13160 Loss=1.3375 Samples=420602 Elapsed=736.9s Speed=17.86 steps/s
+[DILOCO64] Step=13180 Loss=2.1406 Samples=421242 Elapsed=737.1s Speed=17.88 steps/s
+[E3] batch_outer_000013120 DRAIN K=2
+[E3] batch_outer_000013120 DONE drain_s=0.009 overrun=0
+[DILOCO64] Step=13200 Loss=1.1428 Samples=421882 Elapsed=737.9s Speed=17.89 steps/s
+[DILOCO64] Step=13220 Loss=1.3415 Samples=422522 Elapsed=738.2s Speed=17.91 steps/s
+[DILOCO64] Step=13240 Loss=1.2819 Samples=423162 Elapsed=738.4s Speed=17.93 steps/s
+[E3] batch_outer_000013248 WAIT_READY 
+[E3] batch_outer_000013248 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000013248 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=13260 Loss=1.3531 Samples=423802 Elapsed=739.4s Speed=17.93 steps/s
+[DILOCO64] Step=13280 Loss=1.9127 Samples=424442 Elapsed=739.6s Speed=17.95 steps/s
+[DILOCO64] Step=13300 Loss=1.7648 Samples=425082 Elapsed=739.9s Speed=17.98 steps/s
+[E3] batch_outer_000013248 DRAIN K=2
+[E3] batch_outer_000013248 DONE drain_s=0.009 overrun=0
+[DILOCO64] Step=13320 Loss=1.4156 Samples=425722 Elapsed=740.7s Speed=17.98 steps/s
+[DILOCO64] Step=13340 Loss=1.4419 Samples=426362 Elapsed=740.9s Speed=18.00 steps/s
+[DILOCO64] Step=13360 Loss=1.5827 Samples=427002 Elapsed=741.2s Speed=18.02 steps/s
+[E3] batch_outer_000013376 WAIT_READY 
+[E3] batch_outer_000013376 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000013376 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=13380 Loss=1.4623 Samples=427628 Elapsed=742.1s Speed=18.03 steps/s
+[DILOCO64] Step=13400 Loss=0.8598 Samples=428268 Elapsed=742.4s Speed=18.05 steps/s
+[DILOCO64] Step=13420 Loss=1.1958 Samples=428908 Elapsed=742.6s Speed=18.07 steps/s
+[E3] batch_outer_000013376 DRAIN K=2
+[E3] batch_outer_000013376 DONE drain_s=0.058 overrun=0
+[DILOCO64] Step=13440 Loss=1.6344 Samples=429548 Elapsed=743.5s Speed=18.08 steps/s
+[DILOCO64] Step=13460 Loss=1.4739 Samples=430188 Elapsed=743.8s Speed=18.10 steps/s
+[DILOCO64] Step=13480 Loss=0.9398 Samples=430828 Elapsed=744.0s Speed=18.12 steps/s
+[DILOCO64] Step=13500 Loss=1.9791 Samples=431468 Elapsed=744.3s Speed=18.14 steps/s
+[E3] batch_outer_000013504 WAIT_READY 
+[E3] batch_outer_000013504 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000013504 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=13520 Loss=1.3241 Samples=432108 Elapsed=745.0s Speed=18.15 steps/s
+[DILOCO64] Step=13540 Loss=1.3998 Samples=432748 Elapsed=745.3s Speed=18.17 steps/s
+[DILOCO64] Step=13560 Loss=1.7905 Samples=433388 Elapsed=745.5s Speed=18.19 steps/s
+[E3] batch_outer_000013504 DRAIN K=2
+[E3] batch_outer_000013504 DONE drain_s=0.012 overrun=0
+[DILOCO64] Step=13580 Loss=1.0582 Samples=434028 Elapsed=746.4s Speed=18.19 steps/s
+[DILOCO64] Step=13600 Loss=1.5982 Samples=434668 Elapsed=746.6s Speed=18.22 steps/s
+[DILOCO64] Step=13620 Loss=1.8994 Samples=435308 Elapsed=746.9s Speed=18.24 steps/s
+[E3] batch_outer_000013632 WAIT_READY 
+[E3] batch_outer_000013632 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000013632 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=13640 Loss=0.9942 Samples=435948 Elapsed=748.8s Speed=18.22 steps/s
+[DILOCO64] Step=13660 Loss=1.1866 Samples=436588 Elapsed=749.1s Speed=18.24 steps/s
+[DILOCO64] Step=13680 Loss=1.8099 Samples=437228 Elapsed=749.4s Speed=18.26 steps/s
+[E3] batch_outer_000013632 DRAIN K=2
+[E3] batch_outer_000013632 DONE drain_s=0.056 overrun=0
+[DILOCO64] Step=13700 Loss=1.2807 Samples=437868 Elapsed=750.3s Speed=18.26 steps/s
+[DILOCO64] Step=13720 Loss=1.8363 Samples=438508 Elapsed=750.5s Speed=18.28 steps/s
+[DILOCO64] Step=13740 Loss=1.3585 Samples=439134 Elapsed=750.8s Speed=18.30 steps/s
+[E3] batch_outer_000013760 WAIT_READY 
+[E3] batch_outer_000013760 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000013760 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=13760 Loss=2.0512 Samples=439774 Elapsed=751.7s Speed=18.31 steps/s
+[DILOCO64] Step=13780 Loss=1.6082 Samples=440414 Elapsed=751.9s Speed=18.33 steps/s
+[DILOCO64] Step=13800 Loss=1.5175 Samples=441054 Elapsed=752.2s Speed=18.35 steps/s
+[DILOCO64] Step=13820 Loss=1.4182 Samples=441694 Elapsed=752.5s Speed=18.37 steps/s
+[E3] batch_outer_000013760 DRAIN K=2
+[E3] batch_outer_000013760 DONE drain_s=0.01 overrun=0
+[DILOCO64] Step=13840 Loss=1.6100 Samples=442334 Elapsed=753.6s Speed=18.36 steps/s
+[DILOCO64] Step=13860 Loss=1.3685 Samples=442974 Elapsed=753.9s Speed=18.38 steps/s
+[DILOCO64] Step=13880 Loss=2.6195 Samples=443614 Elapsed=754.2s Speed=18.40 steps/s
+[E3] batch_outer_000013888 WAIT_READY 
+[E3] batch_outer_000013888 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000013888 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=13900 Loss=1.0958 Samples=444254 Elapsed=755.1s Speed=18.41 steps/s
+[DILOCO64] Step=13920 Loss=1.7884 Samples=444894 Elapsed=755.4s Speed=18.43 steps/s
+[DILOCO64] Step=13940 Loss=1.5134 Samples=445534 Elapsed=755.6s Speed=18.45 steps/s
+[E3] batch_outer_000013888 DRAIN K=2
+[E3] batch_outer_000013888 DONE drain_s=0.058 overrun=0
+[DILOCO64] Step=13960 Loss=1.2500 Samples=446174 Elapsed=756.6s Speed=18.45 steps/s
+[DILOCO64] Step=13980 Loss=2.3456 Samples=446814 Elapsed=756.9s Speed=18.47 steps/s
+[DILOCO64] Step=14000 Loss=1.7133 Samples=447454 Elapsed=757.1s Speed=18.49 steps/s
+[E3] batch_outer_000014016 WAIT_READY 
+[E3] batch_outer_000014016 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000014016 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=14020 Loss=1.4517 Samples=448094 Elapsed=757.9s Speed=18.50 steps/s
+[DILOCO64] Step=14040 Loss=1.2453 Samples=448734 Elapsed=758.1s Speed=18.52 steps/s
+[DILOCO64] Step=14060 Loss=2.1130 Samples=449374 Elapsed=758.4s Speed=18.54 steps/s
+[E3] batch_outer_000014016 DRAIN K=2
+[E3] batch_outer_000014016 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=14080 Loss=1.5030 Samples=450000 Elapsed=759.3s Speed=18.54 steps/s
+[DILOCO64] Step=14100 Loss=1.2937 Samples=450640 Elapsed=759.5s Speed=18.56 steps/s
+[DILOCO64] Step=14120 Loss=1.2732 Samples=451280 Elapsed=759.8s Speed=18.58 steps/s
+[DILOCO64] Step=14140 Loss=1.5847 Samples=451920 Elapsed=760.0s Speed=18.60 steps/s
+[E3] batch_outer_000014144 WAIT_READY 
+[E3] batch_outer_000014144 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000014144 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=14160 Loss=1.1676 Samples=452560 Elapsed=760.8s Speed=18.61 steps/s
+[DILOCO64] Step=14180 Loss=1.4564 Samples=453200 Elapsed=761.1s Speed=18.63 steps/s
+[DILOCO64] Step=14200 Loss=1.7788 Samples=453840 Elapsed=761.3s Speed=18.65 steps/s
+[E3] batch_outer_000014144 DRAIN K=2
+[E3] batch_outer_000014144 DONE drain_s=0.009 overrun=0
+[DILOCO64] Step=14220 Loss=1.6198 Samples=454480 Elapsed=762.2s Speed=18.66 steps/s
+[DILOCO64] Step=14240 Loss=1.7639 Samples=455120 Elapsed=762.4s Speed=18.68 steps/s
+[DILOCO64] Step=14260 Loss=2.0255 Samples=455760 Elapsed=762.7s Speed=18.70 steps/s
+[E3] batch_outer_000014272 WAIT_READY 
+[E3] batch_outer_000014272 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000014272 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=14280 Loss=1.1743 Samples=456400 Elapsed=764.9s Speed=18.67 steps/s
+[DILOCO64] Step=14300 Loss=1.3875 Samples=457040 Elapsed=765.1s Speed=18.69 steps/s
+[DILOCO64] Step=14320 Loss=2.1479 Samples=457680 Elapsed=765.4s Speed=18.71 steps/s
+[E3] batch_outer_000014272 DRAIN K=2
+[E3] batch_outer_000014272 DONE drain_s=0.059 overrun=0
+[DILOCO64] Step=14340 Loss=1.2625 Samples=458320 Elapsed=766.6s Speed=18.71 steps/s
+[DILOCO64] Step=14360 Loss=1.3158 Samples=458960 Elapsed=766.8s Speed=18.73 steps/s
+[DILOCO64] Step=14380 Loss=1.9751 Samples=459600 Elapsed=767.1s Speed=18.75 steps/s
+[E3] batch_outer_000014400 WAIT_READY 
+[E3] batch_outer_000014400 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000014400 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=14400 Loss=1.6778 Samples=460240 Elapsed=768.4s Speed=18.74 steps/s
+[DILOCO64] Step=14420 Loss=1.9265 Samples=460880 Elapsed=768.7s Speed=18.76 steps/s
+[DILOCO64] Step=14440 Loss=1.4258 Samples=461506 Elapsed=768.9s Speed=18.78 steps/s
+[DILOCO64] Step=14460 Loss=1.2887 Samples=462146 Elapsed=769.2s Speed=18.80 steps/s
+[E3] batch_outer_000014400 DRAIN K=2
+[E3] batch_outer_000014400 DONE drain_s=0.004 overrun=0
+[DILOCO64] Step=14480 Loss=1.4246 Samples=462786 Elapsed=770.2s Speed=18.80 steps/s
+[DILOCO64] Step=14500 Loss=1.2738 Samples=463426 Elapsed=770.5s Speed=18.82 steps/s
+[DILOCO64] Step=14520 Loss=1.7466 Samples=464066 Elapsed=770.7s Speed=18.84 steps/s
+[E3] batch_outer_000014528 WAIT_READY 
+[E3] batch_outer_000014528 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000014528 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=14540 Loss=1.3005 Samples=464706 Elapsed=772.1s Speed=18.83 steps/s
+[DILOCO64] Step=14560 Loss=1.6756 Samples=465346 Elapsed=772.3s Speed=18.85 steps/s
+[DILOCO64] Step=14580 Loss=1.6444 Samples=465986 Elapsed=772.6s Speed=18.87 steps/s
+[E3] batch_outer_000014528 DRAIN K=2
+[E3] batch_outer_000014528 DONE drain_s=0.04 overrun=0
+[DILOCO64] Step=14600 Loss=1.1116 Samples=466626 Elapsed=773.8s Speed=18.87 steps/s
+[DILOCO64] Step=14620 Loss=1.1404 Samples=467266 Elapsed=774.1s Speed=18.89 steps/s
+[DILOCO64] Step=14640 Loss=1.9874 Samples=467906 Elapsed=774.3s Speed=18.91 steps/s
+[E3] batch_outer_000014656 WAIT_READY 
+[E3] batch_outer_000014656 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000014656 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=14660 Loss=1.1304 Samples=468546 Elapsed=775.6s Speed=18.90 steps/s
+[DILOCO64] Step=14680 Loss=1.3728 Samples=469186 Elapsed=775.8s Speed=18.92 steps/s
+[DILOCO64] Step=14700 Loss=1.2005 Samples=469826 Elapsed=776.0s Speed=18.94 steps/s
+[E3] batch_outer_000014656 DRAIN K=2
+[E3] batch_outer_000014656 DONE drain_s=0.027 overrun=0
+[DILOCO64] Step=14720 Loss=1.6410 Samples=470466 Elapsed=777.2s Speed=18.94 steps/s
+[DILOCO64] Step=14740 Loss=1.8722 Samples=471106 Elapsed=777.4s Speed=18.96 steps/s
+[DILOCO64] Step=14760 Loss=2.1326 Samples=471746 Elapsed=777.7s Speed=18.98 steps/s
+[DILOCO64] Step=14780 Loss=1.7223 Samples=472386 Elapsed=777.9s Speed=19.00 steps/s
+[E3] batch_outer_000014784 WAIT_READY 
+[E3] batch_outer_000014784 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000014784 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=14800 Loss=1.2162 Samples=473012 Elapsed=778.7s Speed=19.00 steps/s
+[DILOCO64] Step=14820 Loss=2.0811 Samples=473652 Elapsed=779.0s Speed=19.02 steps/s
+[DILOCO64] Step=14840 Loss=1.2941 Samples=474292 Elapsed=779.3s Speed=19.04 steps/s
+[E3] batch_outer_000014784 DRAIN K=2
+[E3] batch_outer_000014784 DONE drain_s=0.073 overrun=0
+[DILOCO64] Step=14860 Loss=1.3409 Samples=474932 Elapsed=780.6s Speed=19.04 steps/s
+[DILOCO64] Step=14880 Loss=1.6717 Samples=475572 Elapsed=780.8s Speed=19.06 steps/s
+[DILOCO64] Step=14900 Loss=1.0236 Samples=476212 Elapsed=781.1s Speed=19.08 steps/s
+[E3] batch_outer_000014912 WAIT_READY 
+[E3] batch_outer_000014912 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000014912 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=14920 Loss=1.3269 Samples=476852 Elapsed=782.3s Speed=19.07 steps/s
+[DILOCO64] Step=14940 Loss=1.1757 Samples=477492 Elapsed=782.6s Speed=19.09 steps/s
+[DILOCO64] Step=14960 Loss=1.2730 Samples=478132 Elapsed=782.9s Speed=19.11 steps/s
+[E3] batch_outer_000014912 DRAIN K=2
+[E3] batch_outer_000014912 DONE drain_s=0.104 overrun=0
+[DILOCO64] Step=14980 Loss=0.8951 Samples=478772 Elapsed=784.2s Speed=19.10 steps/s
+[DILOCO64] Step=15000 Loss=0.9094 Samples=479412 Elapsed=784.4s Speed=19.12 steps/s
+[DILOCO64] Step=15020 Loss=1.4841 Samples=480052 Elapsed=784.7s Speed=19.14 steps/s
+[E3] batch_outer_000015040 WAIT_READY 
+[E3] batch_outer_000015040 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000015040 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=15040 Loss=1.9492 Samples=480692 Elapsed=786.8s Speed=19.12 steps/s
+[DILOCO64] Step=15060 Loss=1.4794 Samples=481332 Elapsed=787.0s Speed=19.13 steps/s
+[DILOCO64] Step=15080 Loss=1.3914 Samples=481972 Elapsed=787.3s Speed=19.15 steps/s
+[DILOCO64] Step=15100 Loss=1.5752 Samples=482612 Elapsed=787.6s Speed=19.17 steps/s
+[E3] batch_outer_000015040 DRAIN K=2
+[E3] batch_outer_000015040 DONE drain_s=0.083 overrun=0
+[DILOCO64] Step=15120 Loss=1.1487 Samples=483252 Elapsed=788.7s Speed=19.17 steps/s
+[DILOCO64] Step=15140 Loss=1.6013 Samples=483878 Elapsed=789.0s Speed=19.19 steps/s
+[DILOCO64] Step=15160 Loss=1.8399 Samples=484518 Elapsed=789.2s Speed=19.21 steps/s
+[E3] batch_outer_000015168 WAIT_READY 
+[E3] batch_outer_000015168 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000015168 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=15180 Loss=1.5012 Samples=485158 Elapsed=790.0s Speed=19.21 steps/s
+[DILOCO64] Step=15200 Loss=1.7506 Samples=485798 Elapsed=790.3s Speed=19.23 steps/s
+[DILOCO64] Step=15220 Loss=1.3155 Samples=486438 Elapsed=790.5s Speed=19.25 steps/s
+[E3] batch_outer_000015168 DRAIN K=2
+[E3] batch_outer_000015168 DONE drain_s=0.055 overrun=0
+[DILOCO64] Step=15240 Loss=2.0597 Samples=487078 Elapsed=791.5s Speed=19.25 steps/s
+[DILOCO64] Step=15260 Loss=1.5663 Samples=487718 Elapsed=791.8s Speed=19.27 steps/s
+[DILOCO64] Step=15280 Loss=1.6008 Samples=488358 Elapsed=792.1s Speed=19.29 steps/s
+[E3] batch_outer_000015296 WAIT_READY 
+[E3] batch_outer_000015296 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000015296 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=15300 Loss=1.5522 Samples=488998 Elapsed=793.1s Speed=19.29 steps/s
+[DILOCO64] Step=15320 Loss=1.5673 Samples=489638 Elapsed=793.4s Speed=19.31 steps/s
+[DILOCO64] Step=15340 Loss=1.6778 Samples=490278 Elapsed=793.6s Speed=19.33 steps/s
+[E3] batch_outer_000015296 DRAIN K=2
+[E3] batch_outer_000015296 DONE drain_s=0.059 overrun=0
+[DILOCO64] Step=15360 Loss=1.4658 Samples=490918 Elapsed=794.5s Speed=19.33 steps/s
+[DILOCO64] Step=15380 Loss=1.6213 Samples=491558 Elapsed=794.8s Speed=19.35 steps/s
+[DILOCO64] Step=15400 Loss=1.1982 Samples=492198 Elapsed=795.1s Speed=19.37 steps/s
+[DILOCO64] Step=15420 Loss=1.9955 Samples=492838 Elapsed=795.4s Speed=19.39 steps/s
+[E3] batch_outer_000015424 WAIT_READY 
+[E3] batch_outer_000015424 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000015424 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=15440 Loss=1.5018 Samples=493478 Elapsed=796.1s Speed=19.39 steps/s
+[DILOCO64] Step=15460 Loss=1.8256 Samples=494118 Elapsed=796.4s Speed=19.41 steps/s
+[DILOCO64] Step=15480 Loss=1.5198 Samples=494758 Elapsed=796.7s Speed=19.43 steps/s
+[E3] batch_outer_000015424 DRAIN K=2
+[E3] batch_outer_000015424 DONE drain_s=0.058 overrun=0
+[DILOCO64] Step=15500 Loss=1.6783 Samples=495384 Elapsed=797.7s Speed=19.43 steps/s
+[DILOCO64] Step=15520 Loss=1.5849 Samples=496024 Elapsed=797.9s Speed=19.45 steps/s
+[DILOCO64] Step=15540 Loss=1.8851 Samples=496664 Elapsed=798.2s Speed=19.47 steps/s
+[E3] batch_outer_000015552 WAIT_READY 
+[E3] batch_outer_000015552 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000015552 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=15560 Loss=1.0780 Samples=497304 Elapsed=799.0s Speed=19.47 steps/s
+[DILOCO64] Step=15580 Loss=1.3296 Samples=497944 Elapsed=799.2s Speed=19.49 steps/s
+[DILOCO64] Step=15600 Loss=1.3480 Samples=498584 Elapsed=799.5s Speed=19.51 steps/s
+[E3] batch_outer_000015552 DRAIN K=2
+[E3] batch_outer_000015552 DONE drain_s=0.06 overrun=0
+[DILOCO64] Step=15620 Loss=1.1191 Samples=499224 Elapsed=800.6s Speed=19.51 steps/s
+[DILOCO64] Step=15640 Loss=1.3180 Samples=499864 Elapsed=800.9s Speed=19.53 steps/s
+[DILOCO64] Step=15660 Loss=1.5408 Samples=500504 Elapsed=801.1s Speed=19.55 steps/s
+[E3] batch_outer_000015680 WAIT_READY 
+[E3] batch_outer_000015680 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000015680 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=15680 Loss=1.4845 Samples=501144 Elapsed=802.5s Speed=19.54 steps/s
+[DILOCO64] Step=15700 Loss=1.3858 Samples=501784 Elapsed=802.8s Speed=19.56 steps/s
+[DILOCO64] Step=15720 Loss=1.3776 Samples=502424 Elapsed=803.1s Speed=19.57 steps/s
+[DILOCO64] Step=15740 Loss=1.7120 Samples=503064 Elapsed=803.3s Speed=19.59 steps/s
+[E3] batch_outer_000015680 DRAIN K=2
+[E3] batch_outer_000015680 DONE drain_s=0.06 overrun=0
+[DILOCO64] Step=15760 Loss=1.3951 Samples=503704 Elapsed=804.5s Speed=19.59 steps/s
+[DILOCO64] Step=15780 Loss=1.8990 Samples=504344 Elapsed=804.8s Speed=19.61 steps/s
+[DILOCO64] Step=15800 Loss=1.2792 Samples=504984 Elapsed=805.0s Speed=19.63 steps/s
+[E3] batch_outer_000015808 WAIT_READY 
+[E3] batch_outer_000015808 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000015808 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=15820 Loss=1.5575 Samples=505624 Elapsed=806.1s Speed=19.63 steps/s
+[DILOCO64] Step=15840 Loss=1.4645 Samples=506250 Elapsed=806.3s Speed=19.65 steps/s
+[DILOCO64] Step=15860 Loss=1.8700 Samples=506890 Elapsed=806.6s Speed=19.66 steps/s
+[E3] batch_outer_000015808 DRAIN K=2
+[E3] batch_outer_000015808 DONE drain_s=0.057 overrun=0
+[DILOCO64] Step=15880 Loss=1.8114 Samples=507530 Elapsed=807.8s Speed=19.66 steps/s
+[DILOCO64] Step=15900 Loss=1.0431 Samples=508170 Elapsed=808.0s Speed=19.68 steps/s
+[DILOCO64] Step=15920 Loss=1.4374 Samples=508810 Elapsed=808.3s Speed=19.70 steps/s
+[E3] batch_outer_000015936 WAIT_READY 
+[E3] batch_outer_000015936 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000015936 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=15940 Loss=0.8646 Samples=509450 Elapsed=809.2s Speed=19.70 steps/s
+[DILOCO64] Step=15960 Loss=1.0331 Samples=510090 Elapsed=809.5s Speed=19.72 steps/s
+[DILOCO64] Step=15980 Loss=1.4630 Samples=510730 Elapsed=809.7s Speed=19.74 steps/s
+[E3] batch_outer_000015936 DRAIN K=2
+[E3] batch_outer_000015936 DONE drain_s=0.011 overrun=0
+[DILOCO64] Step=16000 Loss=1.2341 Samples=511370 Elapsed=810.6s Speed=19.74 steps/s
+[DILOCO64] Step=16020 Loss=1.3602 Samples=512010 Elapsed=810.8s Speed=19.76 steps/s
+[DILOCO64] Step=16040 Loss=1.2968 Samples=512650 Elapsed=811.1s Speed=19.78 steps/s
+[DILOCO64] Step=16060 Loss=1.9482 Samples=513290 Elapsed=811.4s Speed=19.79 steps/s
+[E3] batch_outer_000016064 WAIT_READY 
+[E3] batch_outer_000016064 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000016064 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=16080 Loss=1.4627 Samples=513930 Elapsed=812.2s Speed=19.80 steps/s
+[DILOCO64] Step=16100 Loss=1.0823 Samples=514570 Elapsed=812.5s Speed=19.82 steps/s
+[DILOCO64] Step=16120 Loss=2.0220 Samples=515210 Elapsed=812.7s Speed=19.83 steps/s
+[E3] batch_outer_000016064 DRAIN K=2
+[E3] batch_outer_000016064 DONE drain_s=0.018 overrun=0
+[DILOCO64] Step=16140 Loss=1.1623 Samples=515850 Elapsed=813.7s Speed=19.83 steps/s
+[DILOCO64] Step=16160 Loss=1.7197 Samples=516490 Elapsed=814.0s Speed=19.85 steps/s
+[DILOCO64] Step=16180 Loss=1.8345 Samples=517130 Elapsed=814.3s Speed=19.87 steps/s
+[E3] batch_outer_000016192 WAIT_READY 
+[E3] batch_outer_000016192 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000016192 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=16200 Loss=0.9341 Samples=517756 Elapsed=815.6s Speed=19.86 steps/s
+[DILOCO64] Step=16220 Loss=0.9724 Samples=518396 Elapsed=815.8s Speed=19.88 steps/s
+[DILOCO64] Step=16240 Loss=1.2547 Samples=519036 Elapsed=816.1s Speed=19.90 steps/s
+[E3] batch_outer_000016192 DRAIN K=2
+[E3] batch_outer_000016192 DONE drain_s=0.011 overrun=0
+[DILOCO64] Step=16260 Loss=1.4838 Samples=519676 Elapsed=817.0s Speed=19.90 steps/s
+[DILOCO64] Step=16280 Loss=1.3427 Samples=520316 Elapsed=817.3s Speed=19.92 steps/s
+[DILOCO64] Step=16300 Loss=1.3771 Samples=520956 Elapsed=817.6s Speed=19.94 steps/s
+[E3] batch_outer_000016320 WAIT_READY 
+[E3] batch_outer_000016320 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000016320 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=16320 Loss=1.4759 Samples=521596 Elapsed=818.4s Speed=19.94 steps/s
+[DILOCO64] Step=16340 Loss=1.3253 Samples=522236 Elapsed=818.7s Speed=19.96 steps/s
+[DILOCO64] Step=16360 Loss=1.2720 Samples=522876 Elapsed=819.0s Speed=19.98 steps/s
+[DILOCO64] Step=16380 Loss=1.5706 Samples=523516 Elapsed=819.3s Speed=19.99 steps/s
+[E3] batch_outer_000016320 DRAIN K=2
+[E3] batch_outer_000016320 DONE drain_s=0.064 overrun=0
+[DILOCO64] Step=16400 Loss=1.3678 Samples=524156 Elapsed=820.1s Speed=20.00 steps/s
+[DILOCO64] Step=16420 Loss=1.5039 Samples=524796 Elapsed=820.3s Speed=20.02 steps/s
+[DILOCO64] Step=16440 Loss=1.3599 Samples=525436 Elapsed=820.6s Speed=20.03 steps/s
+[E3] batch_outer_000016448 WAIT_READY 
+[E3] batch_outer_000016448 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000016448 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=16460 Loss=1.2494 Samples=526076 Elapsed=821.8s Speed=20.03 steps/s
+[DILOCO64] Step=16480 Loss=1.8117 Samples=526716 Elapsed=822.1s Speed=20.05 steps/s
+[DILOCO64] Step=16500 Loss=2.2721 Samples=527356 Elapsed=822.3s Speed=20.06 steps/s
+[E3] batch_outer_000016448 DRAIN K=2
+[E3] batch_outer_000016448 DONE drain_s=0.023 overrun=0
+[DILOCO64] Step=16520 Loss=1.1028 Samples=527996 Elapsed=823.6s Speed=20.06 steps/s
+[DILOCO64] Step=16540 Loss=1.5151 Samples=528636 Elapsed=823.9s Speed=20.08 steps/s
+[DILOCO64] Step=16560 Loss=1.0072 Samples=529262 Elapsed=824.1s Speed=20.09 steps/s
+[E3] batch_outer_000016576 WAIT_READY 
+[E3] batch_outer_000016576 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000016576 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=16580 Loss=1.1719 Samples=529902 Elapsed=825.0s Speed=20.10 steps/s
+[DILOCO64] Step=16600 Loss=1.5294 Samples=530542 Elapsed=825.2s Speed=20.12 steps/s
+[DILOCO64] Step=16620 Loss=1.6023 Samples=531182 Elapsed=825.5s Speed=20.13 steps/s
+[E3] batch_outer_000016576 DRAIN K=2
+[E3] batch_outer_000016576 DONE drain_s=0.01 overrun=0
+[DILOCO64] Step=16640 Loss=1.7103 Samples=531822 Elapsed=826.9s Speed=20.12 steps/s
+[DILOCO64] Step=16660 Loss=1.6100 Samples=532462 Elapsed=827.1s Speed=20.14 steps/s
+[DILOCO64] Step=16680 Loss=1.5244 Samples=533102 Elapsed=827.4s Speed=20.16 steps/s
+[DILOCO64] Step=16700 Loss=1.7990 Samples=533742 Elapsed=827.7s Speed=20.18 steps/s
+[E3] batch_outer_000016704 WAIT_READY 
+[E3] batch_outer_000016704 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000016704 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=16720 Loss=1.1031 Samples=534382 Elapsed=828.4s Speed=20.18 steps/s
+[DILOCO64] Step=16740 Loss=1.4152 Samples=535022 Elapsed=828.7s Speed=20.20 steps/s
+[DILOCO64] Step=16760 Loss=1.5735 Samples=535662 Elapsed=829.0s Speed=20.22 steps/s
+[E3] batch_outer_000016704 DRAIN K=2
+[E3] batch_outer_000016704 DONE drain_s=0.01 overrun=0
+[DILOCO64] Step=16780 Loss=1.4550 Samples=536302 Elapsed=829.9s Speed=20.22 steps/s
+[DILOCO64] Step=16800 Loss=1.2635 Samples=536942 Elapsed=830.2s Speed=20.24 steps/s
+[DILOCO64] Step=16820 Loss=1.6849 Samples=537582 Elapsed=830.4s Speed=20.25 steps/s
+[E3] batch_outer_000016832 WAIT_READY 
+[E3] batch_outer_000016832 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000016832 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=16840 Loss=1.3932 Samples=538222 Elapsed=831.5s Speed=20.25 steps/s
+[DILOCO64] Step=16860 Loss=1.6016 Samples=538862 Elapsed=831.8s Speed=20.27 steps/s
+[DILOCO64] Step=16880 Loss=1.4212 Samples=539502 Elapsed=832.0s Speed=20.29 steps/s
+[E3] batch_outer_000016832 DRAIN K=2
+[E3] batch_outer_000016832 DONE drain_s=0.059 overrun=0
+[DILOCO64] Step=16900 Loss=1.2098 Samples=540128 Elapsed=833.0s Speed=20.29 steps/s
+[DILOCO64] Step=16920 Loss=0.6752 Samples=540768 Elapsed=833.3s Speed=20.31 steps/s
+[DILOCO64] Step=16940 Loss=1.2464 Samples=541408 Elapsed=833.5s Speed=20.32 steps/s
+[E3] batch_outer_000016960 WAIT_READY 
+[E3] batch_outer_000016960 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000016960 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=16960 Loss=1.6980 Samples=542048 Elapsed=834.4s Speed=20.33 steps/s
+[DILOCO64] Step=16980 Loss=1.3200 Samples=542688 Elapsed=834.6s Speed=20.34 steps/s
+[DILOCO64] Step=17000 Loss=1.5827 Samples=543328 Elapsed=834.9s Speed=20.36 steps/s
+[DILOCO64] Step=17020 Loss=1.5283 Samples=543968 Elapsed=835.2s Speed=20.38 steps/s
+[E3] batch_outer_000016960 DRAIN K=2
+[E3] batch_outer_000016960 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=17040 Loss=1.1811 Samples=544608 Elapsed=836.0s Speed=20.38 steps/s
+[DILOCO64] Step=17060 Loss=1.6754 Samples=545248 Elapsed=836.3s Speed=20.40 steps/s
+[DILOCO64] Step=17080 Loss=1.8322 Samples=545888 Elapsed=836.5s Speed=20.42 steps/s
+[E3] batch_outer_000017088 WAIT_READY 
+[E3] batch_outer_000017088 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000017088 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=17100 Loss=1.2009 Samples=546528 Elapsed=837.4s Speed=20.42 steps/s
+[DILOCO64] Step=17120 Loss=1.0327 Samples=547168 Elapsed=837.6s Speed=20.44 steps/s
+[DILOCO64] Step=17140 Loss=1.0710 Samples=547808 Elapsed=837.9s Speed=20.46 steps/s
+[E3] batch_outer_000017088 DRAIN K=2
+[E3] batch_outer_000017088 DONE drain_s=0.009 overrun=0
+[DILOCO64] Step=17160 Loss=1.5350 Samples=548448 Elapsed=839.3s Speed=20.45 steps/s
+[DILOCO64] Step=17180 Loss=1.5899 Samples=549088 Elapsed=839.5s Speed=20.46 steps/s
+[DILOCO64] Step=17200 Loss=1.0174 Samples=549728 Elapsed=839.8s Speed=20.48 steps/s
+[E3] batch_outer_000017216 WAIT_READY 
+[E3] batch_outer_000017216 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000017216 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=17220 Loss=0.9639 Samples=550368 Elapsed=841.0s Speed=20.48 steps/s
+[DILOCO64] Step=17240 Loss=1.2720 Samples=551008 Elapsed=841.3s Speed=20.49 steps/s
+[DILOCO64] Step=17260 Loss=2.0346 Samples=551634 Elapsed=841.5s Speed=20.51 steps/s
+[E3] batch_outer_000017216 DRAIN K=2
+[E3] batch_outer_000017216 DONE drain_s=0.009 overrun=0
+[DILOCO64] Step=17280 Loss=1.3452 Samples=552274 Elapsed=842.6s Speed=20.51 steps/s
+[DILOCO64] Step=17300 Loss=1.2731 Samples=552914 Elapsed=842.9s Speed=20.53 steps/s
+[DILOCO64] Step=17320 Loss=1.5325 Samples=553554 Elapsed=843.1s Speed=20.54 steps/s
+[DILOCO64] Step=17340 Loss=1.4348 Samples=554194 Elapsed=843.4s Speed=20.56 steps/s
+[E3] batch_outer_000017344 WAIT_READY 
+[E3] batch_outer_000017344 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000017344 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=17360 Loss=1.1877 Samples=554834 Elapsed=844.2s Speed=20.56 steps/s
+[DILOCO64] Step=17380 Loss=1.4450 Samples=555474 Elapsed=844.5s Speed=20.58 steps/s
+[DILOCO64] Step=17400 Loss=2.0392 Samples=556114 Elapsed=844.7s Speed=20.60 steps/s
+[E3] batch_outer_000017344 DRAIN K=2
+[E3] batch_outer_000017344 DONE drain_s=0.058 overrun=0
+[DILOCO64] Step=17420 Loss=1.3510 Samples=556754 Elapsed=845.7s Speed=20.60 steps/s
+[DILOCO64] Step=17440 Loss=1.7858 Samples=557394 Elapsed=846.0s Speed=20.62 steps/s
+[DILOCO64] Step=17460 Loss=1.5727 Samples=558034 Elapsed=846.3s Speed=20.63 steps/s
+[E3] batch_outer_000017472 WAIT_READY 
+[E3] batch_outer_000017472 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000017472 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=17480 Loss=0.7807 Samples=558674 Elapsed=847.1s Speed=20.64 steps/s
+[DILOCO64] Step=17500 Loss=1.1025 Samples=559314 Elapsed=847.3s Speed=20.65 steps/s
+[DILOCO64] Step=17520 Loss=1.5244 Samples=559954 Elapsed=847.6s Speed=20.67 steps/s
+[E3] batch_outer_000017472 DRAIN K=2
+[E3] batch_outer_000017472 DONE drain_s=0.056 overrun=0
+[DILOCO64] Step=17540 Loss=0.7869 Samples=560594 Elapsed=848.4s Speed=20.67 steps/s
+[DILOCO64] Step=17560 Loss=1.1932 Samples=561234 Elapsed=848.7s Speed=20.69 steps/s
+[DILOCO64] Step=17580 Loss=1.5376 Samples=561874 Elapsed=849.0s Speed=20.71 steps/s
+[E3] batch_outer_000017600 WAIT_READY 
+[E3] batch_outer_000017600 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000017600 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=17600 Loss=1.2960 Samples=562500 Elapsed=849.6s Speed=20.71 steps/s
+[DILOCO64] Step=17620 Loss=1.0261 Samples=563140 Elapsed=849.9s Speed=20.73 steps/s
+[DILOCO64] Step=17640 Loss=1.5462 Samples=563780 Elapsed=850.2s Speed=20.75 steps/s
+[DILOCO64] Step=17660 Loss=1.7348 Samples=564420 Elapsed=850.5s Speed=20.77 steps/s
+[E3] batch_outer_000017600 DRAIN K=2
+[E3] batch_outer_000017600 DONE drain_s=0.058 overrun=0
+[DILOCO64] Step=17680 Loss=1.3108 Samples=565060 Elapsed=851.4s Speed=20.77 steps/s
+[DILOCO64] Step=17700 Loss=1.2759 Samples=565700 Elapsed=851.6s Speed=20.78 steps/s
+[DILOCO64] Step=17720 Loss=1.3360 Samples=566340 Elapsed=851.9s Speed=20.80 steps/s
+[E3] batch_outer_000017728 WAIT_READY 
+[E3] batch_outer_000017728 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000017728 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=17740 Loss=0.6675 Samples=566980 Elapsed=852.6s Speed=20.81 steps/s
+[DILOCO64] Step=17760 Loss=1.1852 Samples=567620 Elapsed=852.9s Speed=20.82 steps/s
+[DILOCO64] Step=17780 Loss=1.8334 Samples=568260 Elapsed=853.1s Speed=20.84 steps/s
+[E3] batch_outer_000017728 DRAIN K=2
+[E3] batch_outer_000017728 DONE drain_s=0.006 overrun=0
+[DILOCO64] Step=17800 Loss=0.8215 Samples=568900 Elapsed=853.9s Speed=20.85 steps/s
+[DILOCO64] Step=17820 Loss=1.5914 Samples=569540 Elapsed=854.2s Speed=20.86 steps/s
+[DILOCO64] Step=17840 Loss=1.0982 Samples=570180 Elapsed=854.4s Speed=20.88 steps/s
+[E3] batch_outer_000017856 WAIT_READY 
+[E3] batch_outer_000017856 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000017856 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=17860 Loss=1.0032 Samples=570820 Elapsed=856.3s Speed=20.86 steps/s
+[DILOCO64] Step=17880 Loss=0.9833 Samples=571460 Elapsed=856.5s Speed=20.87 steps/s
+[DILOCO64] Step=17900 Loss=1.8017 Samples=572100 Elapsed=856.8s Speed=20.89 steps/s
+[E3] batch_outer_000017856 DRAIN K=2
+[E3] batch_outer_000017856 DONE drain_s=0.008 overrun=0
+[DILOCO64] Step=17920 Loss=1.4110 Samples=572740 Elapsed=857.7s Speed=20.89 steps/s
+[DILOCO64] Step=17940 Loss=1.7640 Samples=573380 Elapsed=857.9s Speed=20.91 steps/s
+[DILOCO64] Step=17960 Loss=1.6192 Samples=574006 Elapsed=858.2s Speed=20.93 steps/s
+[DILOCO64] Step=17980 Loss=0.9915 Samples=574646 Elapsed=858.5s Speed=20.94 steps/s
+[E3] batch_outer_000017984 WAIT_READY 
+[E3] batch_outer_000017984 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000017984 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=18000 Loss=1.3462 Samples=575286 Elapsed=859.3s Speed=20.95 steps/s
+[DILOCO64] Step=18020 Loss=1.5883 Samples=575926 Elapsed=859.6s Speed=20.96 steps/s
+[DILOCO64] Step=18040 Loss=0.7988 Samples=576566 Elapsed=859.9s Speed=20.98 steps/s
+[E3] batch_outer_000017984 DRAIN K=2
+[E3] batch_outer_000017984 DONE drain_s=0.004 overrun=0
+[DILOCO64] Step=18060 Loss=0.8597 Samples=577206 Elapsed=861.2s Speed=20.97 steps/s
+[DILOCO64] Step=18080 Loss=1.0965 Samples=577846 Elapsed=861.5s Speed=20.99 steps/s
+[DILOCO64] Step=18100 Loss=1.5102 Samples=578486 Elapsed=861.8s Speed=21.00 steps/s
+[E3] batch_outer_000018112 WAIT_READY 
+[E3] batch_outer_000018112 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000018112 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=18120 Loss=1.1968 Samples=579126 Elapsed=862.6s Speed=21.01 steps/s
+[DILOCO64] Step=18140 Loss=1.3473 Samples=579766 Elapsed=862.9s Speed=21.02 steps/s
+[DILOCO64] Step=18160 Loss=1.6879 Samples=580406 Elapsed=863.2s Speed=21.04 steps/s
+[E3] batch_outer_000018112 DRAIN K=2
+[E3] batch_outer_000018112 DONE drain_s=0.004 overrun=0
+[DILOCO64] Step=18180 Loss=0.8940 Samples=581046 Elapsed=864.0s Speed=21.04 steps/s
+[DILOCO64] Step=18200 Loss=1.5501 Samples=581686 Elapsed=864.3s Speed=21.06 steps/s
+[DILOCO64] Step=18220 Loss=1.0615 Samples=582326 Elapsed=864.6s Speed=21.07 steps/s
+[E3] batch_outer_000018240 WAIT_READY 
+[E3] batch_outer_000018240 PREPARE K=2 estimate=16.5
+[E3] batch_outer_000018240 GRANT K=2 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[DILOCO64] Step=18240 Loss=1.3064 Samples=582966 Elapsed=865.5s Speed=21.07 steps/s
+[DILOCO64] Step=18260 Loss=1.4209 Samples=583606 Elapsed=865.8s Speed=21.09 steps/s
+[DILOCO64] Step=18280 Loss=1.2196 Samples=584246 Elapsed=866.0s Speed=21.11 steps/s
+[DILOCO64] Step=18300 Loss=0.9776 Samples=584886 Elapsed=866.3s Speed=21.12 steps/s
+[E3] batch_outer_000018240 DRAIN K=2
+[E3] batch_outer_000018240 DONE drain_s=0.058 overrun=0
+[DILOCO64] Step=18320 Loss=1.6416 Samples=585512 Elapsed=867.3s Speed=21.12 steps/s
+[DILOCO64] Step=18340 Loss=1.0241 Samples=586152 Elapsed=867.5s Speed=21.14 steps/s
+[DILOCO64] Step=18360 Loss=1.5525 Samples=586792 Elapsed=867.8s Speed=21.16 steps/s
+[E3] batch_outer_000018368 WAIT_READY 
+[E3] batch_outer_000018368 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000018368 GRANT K=1 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[E3] batch_outer_000018368 DRAIN K=1
+[E3] batch_outer_000018368 DONE drain_s=0.01 overrun=0
+[DILOCO64] Step=18380 Loss=1.3741 Samples=587432 Elapsed=868.7s Speed=21.16 steps/s
+[DILOCO64] Step=18400 Loss=1.3873 Samples=588072 Elapsed=868.9s Speed=21.18 steps/s
+[DILOCO64] Step=18420 Loss=1.1539 Samples=588712 Elapsed=869.2s Speed=21.19 steps/s
+[E3] batch_outer_000018432 WAIT_READY 
+[E3] batch_outer_000018432 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000018432 GRANT K=1 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[E3] batch_outer_000018432 DRAIN K=1
+[E3] batch_outer_000018432 DONE drain_s=0.056 overrun=0
+[DILOCO64] Step=18440 Loss=0.8701 Samples=589352 Elapsed=870.4s Speed=21.19 steps/s
+[DILOCO64] Step=18460 Loss=1.4617 Samples=589992 Elapsed=870.6s Speed=21.20 steps/s
+[DILOCO64] Step=18480 Loss=1.8146 Samples=590632 Elapsed=870.9s Speed=21.22 steps/s
+[E3] batch_outer_000018496 WAIT_READY 
+[E3] batch_outer_000018496 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000018496 GRANT K=1 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[E3] batch_outer_000018496 DRAIN K=1
+[E3] batch_outer_000018496 DONE drain_s=0.009 overrun=0
+[DILOCO64] Step=18500 Loss=0.9321 Samples=591272 Elapsed=871.9s Speed=21.22 steps/s
+[DILOCO64] Step=18520 Loss=0.9083 Samples=591912 Elapsed=872.1s Speed=21.24 steps/s
+[DILOCO64] Step=18540 Loss=1.7951 Samples=592552 Elapsed=872.4s Speed=21.25 steps/s
+[E3] batch_outer_000018560 WAIT_READY 
+[E3] batch_outer_000018560 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000018560 GRANT K=1 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[E3] batch_outer_000018560 DRAIN K=1
+[E3] batch_outer_000018560 DONE drain_s=0.015 overrun=0
+[DILOCO64] Step=18560 Loss=1.5565 Samples=593192 Elapsed=874.1s Speed=21.23 steps/s
+[DILOCO64] Step=18580 Loss=0.9140 Samples=593832 Elapsed=874.4s Speed=21.25 steps/s
+[DILOCO64] Step=18600 Loss=0.8395 Samples=594472 Elapsed=874.6s Speed=21.27 steps/s
+[DILOCO64] Step=18620 Loss=1.3130 Samples=595112 Elapsed=874.9s Speed=21.28 steps/s
+[E3] batch_outer_000018624 WAIT_READY 
+[E3] batch_outer_000018624 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000018624 GRANT K=1 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[E3] batch_outer_000018624 DRAIN K=1
+[E3] batch_outer_000018624 DONE drain_s=0.011 overrun=0
+[DILOCO64] Step=18640 Loss=1.2139 Samples=595752 Elapsed=875.9s Speed=21.28 steps/s
+[DILOCO64] Step=18660 Loss=1.2368 Samples=596378 Elapsed=876.1s Speed=21.30 steps/s
+[DILOCO64] Step=18680 Loss=1.4321 Samples=597018 Elapsed=876.4s Speed=21.31 steps/s
+[E3] batch_outer_000018688 WAIT_READY 
+[E3] batch_outer_000018688 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000018688 GRANT K=1 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[E3] batch_outer_000018688 DRAIN K=1
+[E3] batch_outer_000018688 DONE drain_s=0.012 overrun=0
+[DILOCO64] Step=18700 Loss=1.2704 Samples=597658 Elapsed=877.5s Speed=21.31 steps/s
+[DILOCO64] Step=18720 Loss=1.0775 Samples=598298 Elapsed=877.8s Speed=21.33 steps/s
+[DILOCO64] Step=18740 Loss=1.9157 Samples=598938 Elapsed=878.0s Speed=21.34 steps/s
+[E3] batch_outer_000018752 WAIT_READY 
+[E3] batch_outer_000018752 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000018752 GRANT K=1 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[E3] batch_outer_000018752 DRAIN K=1
+[E3] batch_outer_000018752 DONE drain_s=0.013 overrun=0
+[DILOCO64] Step=18760 Loss=0.7181 Samples=599578 Elapsed=878.9s Speed=21.35 steps/s
+[DILOCO64] Step=18780 Loss=1.5528 Samples=600218 Elapsed=879.1s Speed=21.36 steps/s
+[DILOCO64] Step=18800 Loss=1.1650 Samples=600858 Elapsed=879.4s Speed=21.38 steps/s
+[E3] batch_outer_000018816 WAIT_READY 
+[E3] batch_outer_000018816 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000018816 GRANT K=1 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[E3] batch_outer_000018816 DRAIN K=1
+[E3] batch_outer_000018816 DONE drain_s=0.014 overrun=0
+[DILOCO64] Step=18820 Loss=1.1518 Samples=601498 Elapsed=880.4s Speed=21.38 steps/s
+[DILOCO64] Step=18840 Loss=1.3525 Samples=602138 Elapsed=880.7s Speed=21.39 steps/s
+[DILOCO64] Step=18860 Loss=1.0759 Samples=602778 Elapsed=880.9s Speed=21.41 steps/s
+[E3] batch_outer_000018880 WAIT_READY 
+[E3] batch_outer_000018880 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000018880 GRANT K=1 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[E3] batch_outer_000018880 DRAIN K=1
+[E3] batch_outer_000018880 DONE drain_s=0.012 overrun=0
+[DILOCO64] Step=18880 Loss=1.8931 Samples=603418 Elapsed=881.8s Speed=21.41 steps/s
+[DILOCO64] Step=18900 Loss=1.6353 Samples=604058 Elapsed=882.0s Speed=21.43 steps/s
+[DILOCO64] Step=18920 Loss=1.3168 Samples=604698 Elapsed=882.3s Speed=21.44 steps/s
+[DILOCO64] Step=18940 Loss=1.8342 Samples=605338 Elapsed=882.5s Speed=21.46 steps/s
+[E3] batch_outer_000018944 WAIT_READY 
+[E3] batch_outer_000018944 PREPARE K=1 estimate=16.5
+[E3] batch_outer_000018944 GRANT K=1 estimate=16.5 rate_mbps=6533.3 contact_end=900.0
+[E3] batch_outer_000018944 DRAIN K=1
+[E3] batch_outer_000018944 DONE drain_s=0.014 overrun=0
+[DILOCO64] Step=18960 Loss=1.0735 Samples=605978 Elapsed=883.8s Speed=21.45 steps/s
+[DILOCO64] Step=18980 Loss=1.7181 Samples=606618 Elapsed=884.0s Speed=21.47 steps/s
+[DILOCO64] Step=19000 Loss=1.9125 Samples=607258 Elapsed=884.3s Speed=21.49 steps/s
+[E3] batch_outer_000019008 WAIT_READY 
+[E3] batch_outer_000019008 WAIT_CONTACT elapsed=884.55 next_start=1440.25 wait_s=555.7 estimate=16.5
+[E3] batch_outer_000019008 WAIT_CONTACT elapsed=914.63 next_start=1440.25 wait_s=525.62 estimate=16.5
+[E3] batch_outer_000019008 WAIT_CONTACT elapsed=944.69 next_start=1440.25 wait_s=495.56 estimate=16.5
+[E3] batch_outer_000019008 WAIT_CONTACT elapsed=974.75 next_start=1440.25 wait_s=465.5 estimate=16.5
+[E3] batch_outer_000019008 WAIT_CONTACT elapsed=1004.83 next_start=1440.25 wait_s=435.42 estimate=16.5
+[E3] batch_outer_000019008 WAIT_CONTACT elapsed=1034.88 next_start=1440.25 wait_s=405.37 estimate=16.5
+[E3] batch_outer_000019008 WAIT_CONTACT elapsed=1064.88 next_start=1440.25 wait_s=375.37 estimate=16.5
+[E3] batch_outer_000019008 WAIT_CONTACT elapsed=1094.98 next_start=1440.25 wait_s=345.27 estimate=16.5
+[E3] batch_outer_000019008 WAIT_CONTACT elapsed=1125.03 next_start=1440.25 wait_s=315.22 estimate=16.5

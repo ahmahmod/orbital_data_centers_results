@@ -1,0 +1,124 @@
+{
+  "method": "gossip64",
+  "schedule_mode": "aware",
+  "sync_transport": "tcp_ring",
+  "ring_transfer_metrics": {
+    "completed_tx_chunks_in_horizon": 1327,
+    "acknowledged_payload_bytes_in_horizon": 59556460656.0,
+    "contact_wait_worker_s": 1142.3810224520012,
+    "frames_launched_outside_bidirectional_contact": 0,
+    "acknowledged_after_admitted_window": 0,
+    "post_horizon_tx_frames": 0,
+    "failed_tx_chunks": 0,
+    "cancelled_tx_chunks": 0,
+    "measurement_note": "In-horizon observed application ACK payload per frame, including partial chunks. Excludes TCP overhead and retransmissions; not a wire-utilization measurement.",
+    "ack_payload_in_horizon": 59556460656.0,
+    "partial_ack_bytes": 10433254016.0,
+    "partial_contained_bytes": 10433254016.0,
+    "full_contained_bytes": 49123206640.0,
+    "crossing_bytes": 0,
+    "none_contained_bytes": 0,
+    "partial_contained_frames": 9996.0,
+    "partial_contained_fraction": 0.17518257299174989,
+    "max_outstanding_frames": 32.0,
+    "partial_metric_note": "Planned ring connectivity. Strict partial bytes have both frame launch and observed application ACK inside the same contiguous partial-connectivity interval; crossing bytes separate. ACK observation is not actual wire time. No retransmission bytes counted.",
+    "planned_connectivity_seconds": {
+      "full": 3330.0,
+      "partial": 5670.0,
+      "none": 1800.0
+    }
+  },
+  "measurement_horizon_censored": true,
+  "gossip_snapshot_metrics": {
+    "submitted_snapshots": 1327,
+    "skipped_busy_snapshots": 873,
+    "receiver_queue_drops": 96,
+    "applied_snapshots": 1227,
+    "completed_snapshot_sends": 1327,
+    "note": "Local asynchronous events; sends can complete after the receiver freezes its final model. Partial frame payload is not equivalent to applied model snapshots."
+  },
+  "run_success": true,
+  "failure_reasons": [],
+  "trace_sha256": "a7dbad1deea65af9fc379e39a30f664af4cd2eefc6cadb8f8cc5a03243e5d6ca",
+  "start_unix": 1796017835.28952,
+  "duration_s": 10800.0,
+  "operation_count": 1327,
+  "operation_started_count": 1327,
+  "training_communication_count": 1327,
+  "training_communication_completed": 1327,
+  "validation_barrier_operation_count": 0,
+  "operation_completed_count": 1327,
+  "scheduled_outage_exposed_count": 2,
+  "scheduled_outage_exposure_rate": 0.0015071590052750565,
+  "transport_outage_exposed_count": null,
+  "transport_outage_exposure_rate": null,
+  "transport_outage_attempted_count": null,
+  "transport_exposure_note": "Completed collective interval overlap on detected NCCL ring/ACK edges; null when topology is unverified; risk not failure.",
+  "observed_failures": 0,
+  "observed_timeout_events": 0,
+  "nccl_watchdog_timeout_rank_sequences": 0,
+  "timeout_count_note": "Lower bound: maximum of event-log timeout count and distinct NCCL watchdog rank/sequence reports; avoids counting duplicated logs twice.",
+  "training_process_success": true,
+  "completed_epochs_target": true,
+  "total_explicit_deferral_s": 1142.3810224520012,
+  "total_rendezvous_wait_s": 0,
+  "completed_logical_bytes": 59556460656.0,
+  "logical_bytes_to_target": {
+    "50": 29980192704.0,
+    "60": 53003903568.0,
+    "70": 54888885744.0
+  },
+  "actual_H_median": 64,
+  "actual_H_range": [
+    64,
+    17856
+  ],
+  "useful_contact_utilization": null,
+  "useful_contact_utilization_note": "Requires observed attributable on-wire bytes and per-link applied capacity; E2 logical collective sizes are not on-wire volume.",
+  "successful_transmission_count": 1327,
+  "observed_tcp_bytes": null,
+  "observed_tcp_bytes_note": "No validated per-flow TCP aggregation in this summary; see E2 socket monitoring",
+  "per_rank_nic_counters": [
+    {
+      "rank": 0,
+      "nic_tx_delta_bytes": 21115493458.0,
+      "nic_rx_delta_bytes": 15634993237.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 1,
+      "nic_tx_delta_bytes": 12889272632.0,
+      "nic_rx_delta_bytes": 21169405839.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 2,
+      "nic_tx_delta_bytes": 12810531897.0,
+      "nic_rx_delta_bytes": 12885149497.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 3,
+      "nic_tx_delta_bytes": 15629425936.0,
+      "nic_rx_delta_bytes": 12814658435.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    }
+  ],
+  "time_to_accuracy_s": {
+    "50": 202.97427463531494,
+    "60": 482.32230162620544,
+    "70": 611.52911901474
+  },
+  "validation_scope": "async_gossip_rank0_local_validation",
+  "final_observed_accuracy": 0.7036,
+  "final_validation_elapsed_s": 725.7803506851196,
+  "total_logged_optimizer_steps": 140800,
+  "local_steps_during_union_outages": 70967,
+  "message_staleness_s_median": 0.25886964797973633,
+  "message_staleness_s_p95": 0.602663516998291,
+  "communication_blocked_s_note": "E2 ready->complete is NOT pure communication idle; E3 deferral is separately recorded",
+  "interruption_note": "Exposed to scheduled outage is a timestamp overlap risk, NOT a confirmed failed collective.",
+  "recovery_note": "Post-outage first completed rank-level communication; missing observations are censored",
+  "scheduler_latency_note": "Local TX waits are logged; no per-step central grant or filesystem rendezvous",
+  "flower_caveat": "Flower server and rank0 client co-located; local traffic bypasses shaped link"
+}
