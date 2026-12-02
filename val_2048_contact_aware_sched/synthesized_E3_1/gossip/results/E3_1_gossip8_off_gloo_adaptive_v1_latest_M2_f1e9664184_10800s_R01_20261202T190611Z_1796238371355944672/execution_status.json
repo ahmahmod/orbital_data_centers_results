@@ -1,0 +1,27 @@
+{
+  "return_codes": {
+    "tc_rank0.log": -9,
+    "tc_rank1.log": -9,
+    "tc_rank2.log": 0,
+    "tc_rank3.log": -9,
+    "train_rank0.log": 0,
+    "train_rank1.log": -9,
+    "train_rank2.log": 0,
+    "train_rank3.log": 6
+  },
+  "failures": [
+    "One or more remote processes exited nonzero",
+    "Nonzero process exits: {'tc_rank0.log': -9, 'tc_rank1.log': -9, 'tc_rank3.log': -9, 'train_rank1.log': -9, 'train_rank3.log': 6}"
+  ],
+  "shutdown_warnings": [],
+  "training_process_success": false,
+  "completed_epochs_target": false,
+  "trainer_completion": {},
+  "remote_processes_verified_gone": true,
+  "shutdown_grace_s": 300,
+  "wall_end": 1796239925.6111352,
+  "run_id": "30119493ca0f",
+  "success": false,
+  "training_completed_early": false,
+  "completion_reason": "duration_or_failure"
+}

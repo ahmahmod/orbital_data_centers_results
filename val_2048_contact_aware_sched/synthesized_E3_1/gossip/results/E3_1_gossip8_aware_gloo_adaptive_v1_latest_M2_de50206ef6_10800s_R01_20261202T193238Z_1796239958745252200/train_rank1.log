@@ -1,0 +1,448 @@
+/home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[rank1]:[W1202 20:49:10.633776673 TCPStore.cpp:125] [c10d] recvValue failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): failed to recv, got 0 bytes
+Exception raised from recvBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:678 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baaf40 (0x7f2e7c2f6f40 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5bab84a (0x7f2e7c2f784a in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x2a9 (0x7f2e7c2f12a9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:10.642629535 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: failed to recv, got 0 bytes
+[rank1]:[W1202 20:49:11.642787427 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:11.649662161 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:12.649873229 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:12.655590896 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:13.655788280 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:13.661051183 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:14.661256815 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:14.666159476 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:15.666359337 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:15.671784963 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:16.671913464 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:16.677289006 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:17.677466884 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:17.685109944 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:18.685250656 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:18.691233603 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:19.691421117 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:19.696874206 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:20.697011377 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:20.702654383 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:21.702859094 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:21.708827210 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:22.708964574 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:22.715421528 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:23.715608448 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:23.721601950 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:24.721788496 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:24.727075084 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:25.727279894 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:25.732973297 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:26.733124696 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:26.738549374 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:27.738684273 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:27.744374360 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:28.744516568 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:28.750128333 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:29.750378622 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:29.756397713 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:30.756583472 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:30.763406440 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:31.763600497 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:31.769695442 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:32.769876831 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:32.775363469 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:33.775522367 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:33.782464274 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:34.782603983 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:34.788055968 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:35.788207366 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:35.793871456 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:36.794068146 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:36.798916118 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:37.799162203 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:37.804656323 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:38.804808908 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:38.810395472 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:39.810588949 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:39.816434300 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:40.816587040 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:40.822251260 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:41.822448161 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:41.828461530 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:42.828607257 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:42.834147055 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[rank1]:[W1202 20:49:43.834341865 TCPStore.cpp:106] [c10d] sendBytes failed on SocketImpl(fd=75, addr=[graffiti-2.nancy.grid5000.fr]:38890, remote=[graffiti-1.nancy.grid5000.fr]:29527): Broken pipe
+Exception raised from sendBytes at /pytorch/torch/csrc/distributed/c10d/Utils.hpp:653 (most recent call first):
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0x98 (0x7f2e92f785e8 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libc10.so)
+frame #1: <unknown function> + 0x5ba8bfe (0x7f2e7c2f4bfe in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #2: <unknown function> + 0x5baa458 (0x7f2e7c2f6458 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #3: <unknown function> + 0x5babc3e (0x7f2e7c2f7c3e in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #4: c10d::TCPStore::check(std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) + 0x298 (0x7f2e7c2f1298 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so)
+frame #5: c10d::ProcessGroupNCCL::heartbeatMonitor() + 0x379 (0x7f2e3d9f09f9 in /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/lib/libtorch_cuda.so)
+frame #6: <unknown function> + 0xe1224 (0x7f2e2d6e1224 in /lib/x86_64-linux-gnu/libstdc++.so.6)
+frame #7: <unknown function> + 0x928bb (0x7f2e93f7a8bb in /lib/x86_64-linux-gnu/libc.so.6)
+frame #8: <unknown function> + 0x110538 (0x7f2e93ff8538 in /lib/x86_64-linux-gnu/libc.so.6)
+
+[rank1]:[W1202 20:49:43.839426096 ProcessGroupNCCL.cpp:1662] [PG ID 0 PG GUID 0(default_pg) Rank 1] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[Rank 1] Training finished at step=35200; epochs_completed=100; reason=epochs_completed
+[Rank 1] Cleanup started; gossip sender active=True
+[Rank 1] Destroying process group
+[Rank 1] Process group destroyed

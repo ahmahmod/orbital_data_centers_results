@@ -1,0 +1,265 @@
+#!/usr/bin/env python3
+"""One resumable, native-only campaign driver for DDP, DiLoCo and Gossip."""
+import argparse
+import csv
+import datetime
+import fcntl
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import re
+import signal
+import subprocess
+import sys
+import time
+from native_config import (FAMILIES, NCCL_PROFILE, GLOO_PROFILE, BATCH_DEFAULTS,
+                           REACTIVE_DEFAULTS, GLOO_DEFAULTS, env_options, validate_options)
+
+ROOT = Path(__file__).resolve().parent
+
+
+def load(path):
+    try:
+        return json.loads(path.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def same(a, b):
+    if isinstance(a, bool) or isinstance(b, bool):
+        return type(a) is type(b) and a == b
+    if isinstance(b, dict):
+        return isinstance(a, dict) and all(k in a and same(a[k], v) for k,v in b.items())
+    try:
+        return float(a) == float(b)
+    except (TypeError, ValueError):
+        return a == b
+
+
+def checked_list(raw, valid, name):
+    result=raw.split()
+    if not result or len(set(result))!=len(result) or any(v not in valid for v in result):
+        raise ValueError(f'{name} must select distinct values from {valid}')
+    return result
+
+
+def check_trace(path, duration):
+    intervals={}
+    with path.open(newline='') as f:
+        for row in csv.DictReader(f):
+            key=(row['src'],row['dst'])
+            a,b=float(row['t_start_s']),float(row['t_end_s'])
+            if not math.isfinite(a) or not math.isfinite(b) or b<=a:
+                raise ValueError(f'Invalid trace interval {key}: {a},{b}')
+            intervals.setdefault(key,[]).append((a,b))
+    sats=[f'SAT-DEMO-{i+1:03d}' for i in range(4)]
+    expected={(a,b) for a in sats for b in sats if a!=b}
+    if set(intervals)!=expected:
+        raise ValueError('Trace must contain exactly the 12 directed worker edges')
+    for key,segments in intervals.items():
+        segments.sort()
+        if segments[0][0]>1e-6 or segments[-1][1]<duration-1e-6 or any(
+                abs(a[1]-b[0])>1e-5 for a,b in zip(segments,segments[1:])):
+            raise ValueError(f'Incomplete/discontinuous trace for {key}')
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def configuration(family, source=None, root=ROOT):
+    env=dict(os.environ if source is None else source)
+    defaults=dict(MAX_SECONDS='10800', DATASET='cifar100', TC_APPLY='1',
+        E2_CONFIRM_SHAPING='1', E2_CONFIRM_SHARED_TC='0', E2_REMOTE_MODE='deploy',
+        AUTO_DRY_RUN='0', AUTO_RETRY_FAILED='0', AUTO_REPETITION='R01', AUTO_START_BUFFER_S='2400',
+        AUTO_METHODS=' '.join(FAMILIES[family]), AUTO_MODES='off aware', AUTO_RATE_SCALE='1',
+        E2_COMM_TIMEOUT='1800', E2_SHUTDOWN_GRACE='300', E2_EVAL_INTERVAL_S='300',
+        E2_RESOURCE_INTERVAL_S='2', E2_LOG_EVERY='20', E2_OUTER_LR='0.3', E2_OUTER_MOMENTUM='0.9',
+        E3_EVAL_STEPS='1024' if family=='diloco' else '128', E3_MARGIN_S='15', E3_ESTIMATE_FACTOR='2',
+        E3_NCCL_TOPOLOGY='ring_strict', STARTUP_LEAD='150', E3_STARTUP_READY_TIMEOUT='1800')
+    defaults.update(BATCH_DEFAULTS, **REACTIVE_DEFAULTS, **GLOO_DEFAULTS)
+    env={**defaults,**env}
+    for key in ('AUTO_DRY_RUN','AUTO_RETRY_FAILED','TC_APPLY','E2_CONFIRM_SHAPING','E2_CONFIRM_SHARED_TC'):
+        if env[key] not in ('0','1'):raise ValueError(f'{key} must be 0 or 1')
+    if env['DATASET'] not in ('synthetic','cifar100'):raise ValueError('Invalid DATASET')
+    duration=int(env['MAX_SECONDS'])
+    if not 60<=duration<=18000:raise ValueError('MAX_SECONDS must be 60..18000')
+    if int(env['AUTO_START_BUFFER_S'])<0 or int(env['E2_SHUTDOWN_GRACE'])<60 or int(env['E2_COMM_TIMEOUT'])<=0:
+        raise ValueError('Invalid startup/cleanup/communication budget')
+    if not re.fullmatch(r'R[0-9]+',env['AUTO_REPETITION']):raise ValueError('AUTO_REPETITION must be R01, R02, ...')
+    methods=checked_list(env['AUTO_METHODS'],FAMILIES[family],'AUTO_METHODS')
+    modes=checked_list(env['AUTO_MODES'],('off','aware'),'AUTO_MODES')
+    backend='gloo' if family=='gossip' else 'nccl'
+    if env.get('AUTO_TRANSPORTS',backend).split()!=[backend]:
+        raise ValueError(f'This branch only supports {backend} for {family}')
+    for key,value in (('E3_SYNC_TRANSPORT','nccl'),('E3_GOSSIP_TRANSPORT','gloo')):
+        if env.get(key,value)!=value:raise ValueError(f'{key} must be {value} in the native-only branch')
+        env[key]=value
+    if family!='gossip' and any(int(env['E3_EVAL_STEPS'])<1 or int(env['E3_EVAL_STEPS'])%int(''.join(filter(str.isdigit,m)) or '1') for m in methods):
+        raise ValueError('E3_EVAL_STEPS must be a positive multiple of H')
+    if env['E3_NCCL_TOPOLOGY'] not in ('ring_strict','ring_auto','full_mesh'):raise ValueError('Invalid NCCL topology policy')
+    validate_options(env)
+    for key,minimum,strict in (('AUTO_RATE_SCALE',0,True),('E3_MARGIN_S',0,False),('E3_ESTIMATE_FACTOR',1,False),
+                               ('E2_EVAL_INTERVAL_S',0,False),('E2_RESOURCE_INTERVAL_S',0,True),
+                               ('E2_OUTER_LR',0,True),('E2_OUTER_MOMENTUM',0,False)):
+        v=float(env[key])
+        if not math.isfinite(v) or v<minimum or (strict and v==minimum):raise ValueError(f'Invalid {key}')
+    trace=Path(env.get('AUTO_TRACE',str(root/'traces/directed_trace_4workers.csv'))).resolve()
+    sha=check_trace(trace,duration)
+    return env,methods,modes,trace,sha
+
+
+def expected_config(method, mode, env, trace_sha):
+    gossip=method.startswith('gossip')
+    out=dict(method=method,schedule_mode=mode,training_profile=GLOO_PROFILE if gossip else NCCL_PROFILE,
+        duration_s=int(env['MAX_SECONDS']),dataset=env['DATASET'],trace_sha256=trace_sha,
+        tc_applied=env['TC_APPLY']=='1',rate_scale=float(env['AUTO_RATE_SCALE']),seed=2026,max_epochs=100,
+        model='ResNet18_CIFAR_stem',batch_size=32,num_workers=4,
+        comm_timeout_s=int(env['E2_COMM_TIMEOUT']),shutdown_grace_s=int(env['E2_SHUTDOWN_GRACE']),
+        eval_interval_s=float(env['E2_EVAL_INTERVAL_S']),resource_interval_s=float(env['E2_RESOURCE_INTERVAL_S']),
+        eval_steps=None if gossip else int(env['E3_EVAL_STEPS']),
+        validation_schedule='every_epoch' if gossip else 'every_step_checkpoint',
+        outer_lr=float(env['E2_OUTER_LR']),outer_momentum=float(env['E2_OUTER_MOMENTUM']),
+        e3_margin_s=float(env['E3_MARGIN_S']),e3_estimate_factor=float(env['E3_ESTIMATE_FACTOR']),
+        sync_transport='native_gloo' if gossip else 'native_nccl')
+    if gossip:
+        out['gloo_config']=env_options(GLOO_DEFAULTS,env)
+    else:
+        out.update(nccl_algorithm='Ring',nccl_topology_policy=env['E3_NCCL_TOPOLOGY'])
+        if mode=='aware':out['nccl_grant_config']=env_options(BATCH_DEFAULTS,env)
+        else:out['reactive_stop_config']=env_options(REACTIVE_DEFAULTS,env)
+    return out
+
+
+def case_label(method, mode, env, wanted):
+    if method.startswith('gossip'):
+        label=f"gloo_{env['E3_GLOO_POLICY']}_{env['E3_GLOO_QUEUE_POLICY']}_M{env['E3_GLOO_MARGIN_S']}"
+    else:
+        label=f"nccl_K{env['E3_GRANT_MAX_OPS']}_V{env['E3_EVAL_STEPS']}_{env['E3_NCCL_ESTIMATOR']}"
+    fingerprint=hashlib.sha256(json.dumps(wanted,sort_keys=True).encode()).hexdigest()[:10]
+    return f"{label}_{fingerprint}_{env['MAX_SECONDS']}s_{env['AUTO_REPETITION']}"
+
+
+def existing(root, method, mode, env, wanted):
+    label=case_label(method,mode,env,wanted)
+    for d in sorted(root.glob(f'E3_1_{method}_{mode}_*'),reverse=True):
+        if not d.is_dir():continue
+        match=re.search(r'(?:^|_)R([0-9]+)(?:_|$)',d.name)
+        if not match or 'R'+match[1]!=env['AUTO_REPETITION']:continue
+        c=load(d/'e2_run_config.json')
+        if c and not same(c,wanted):continue
+        if not c and f'_{label}_' not in d.name:continue
+        status,summary=load(d/'execution_status.json'),load(d/'e3_summary.json')
+        success=status.get('success') is True and summary.get('run_success') is True
+        if success or env['AUTO_RETRY_FAILED']=='0':
+            return str(d)+(' (success)' if success else ' (failed/incomplete; preserved)')
+    return None
+
+
+def remaining(env):
+    if env.get('AUTO_JOB_END_UNIX'):
+        return int(float(env['AUTO_JOB_END_UNIX'])-time.time())
+    job=env['OAR_JOB_ID']
+    raw=json.loads(subprocess.check_output(['oarstat','-fj',job,'-J'],text=True,timeout=20))
+    obj=raw.get(job,raw) if isinstance(raw,dict) else raw[0]
+    if obj.get('state')!='Running':raise RuntimeError('OAR job is not running')
+    start=obj.get('start_time') or obj.get('startTime')
+    wall=obj.get('walltime') or obj.get('wall_time')
+    if isinstance(wall,str) and ':' in wall:
+        h,m,s=map(int,wall.split(':'));wall=h*3600+m*60+s
+    return int(float(start)+float(wall)-time.time())
+
+
+def safe_nodes(env):
+    from remote import read_state, ssh
+    from deployment import guard_idle
+    state=read_state()
+    if env['TC_APPLY']=='1' and state.get('network_mode')=='selective_tc' and env['E2_CONFIRM_SHARED_TC']!='1':
+        raise RuntimeError('Shared NIC: verify recovery and set E2_CONFIRM_SHARED_TC=1')
+    nodes=[n['host'] for n in state['nodes']]
+    # Migrates pre-existing reservations without trusting changed key pins.
+    for node in nodes:
+        ssh(node,'hostname',timeout=25,enroll=True)
+    guard_idle(nodes)
+
+
+def main(argv=None):
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('family',choices=tuple(FAMILIES))
+    parser.add_argument('--dry-run',action='store_true')
+    args=parser.parse_args(argv)
+    try:
+        env,methods,modes,trace,sha=configuration(args.family)
+    except (ValueError,OSError) as exc:
+        parser.error(str(exc))
+    dry=args.dry_run or env['AUTO_DRY_RUN']=='1'
+    cases=[(m,s,expected_config(m,s,env,sha)) for m in methods for s in modes]
+    results=ROOT/args.family/'results'
+    def plan():
+        print(f"{args.family}: {len(cases)} cases; up to {len(cases)*int(env['MAX_SECONDS'])} training seconds; setup/cleanup extra")
+        print(f"trace={trace}; sha256={sha}; TC_APPLY={env['TC_APPLY']}; repetition={env['AUTO_REPETITION']}")
+        for m,s,wanted in cases:
+            prior=existing(results,m,s,env,wanted)
+            if prior:print(f'SKIP {m} {s}: {prior}')
+            else:print(f'NEXT {m} {s}; {case_label(m,s,env,wanted)}')
+    if dry:
+        plan();return 0
+    if not env.get('OAR_JOB_ID'):
+        raise SystemExit('Run inside a prepared OAR reservation; use AUTO_DRY_RUN=1 for planning')
+    # Common campaign lock across all three families. Never delete ownership markers.
+    logs=ROOT/'auto_logs';logs.mkdir(exist_ok=True)
+    with (logs/'campaign.lock').open('a') as lock:
+        try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        except BlockingIOError:raise SystemExit('Another campaign is active')
+        os.environ.update(env)
+        safe_nodes(env)
+        stamp=lambda:datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+        with (logs/f'{args.family}_{stamp()}_{os.getpid()}.log').open('x',buffering=1) as log:
+            def emit(line):
+                print(line,flush=True);log.write(line+'\n')
+            child=None;interrupted=0
+            def stop(sig,frame):
+                nonlocal interrupted
+                interrupted=sig
+                if child is not None and child.poll() is None:
+                    try:os.killpg(child.pid,sig)
+                    except ProcessLookupError:pass
+            previous={sig:signal.signal(sig,stop) for sig in (signal.SIGINT,signal.SIGTERM)}
+            launched=skipped=failed=0
+            try:
+                emit(f'{args.family}: {len(cases)} planned cases; MAX_SECONDS={env["MAX_SECONDS"]}')
+                for method,mode,wanted in cases:
+                    if interrupted:return 128+interrupted
+                    prior=existing(results,method,mode,env,wanted)
+                    if prior:
+                        emit(f'SKIP {method} {mode}: {prior}');skipped+=1;continue
+                    need=int(env['MAX_SECONDS'])+int(env['AUTO_START_BUFFER_S'])+int(env['E2_SHUTDOWN_GRACE'])
+                    left=remaining(env)
+                    if left<need:
+                        emit(f'PAUSE: reservation remaining {left}s; need {need}s. Resume in another prepared reservation.');return 3
+                    safe_nodes(env)
+                    if interrupted:return 128+interrupted
+                    pair=f'{case_label(method,mode,env,wanted)}_{stamp()}_{time.time_ns()}'
+                    cmd=[str(ROOT/args.family/'run.sh'),'--trace',str(trace),'--rate-scale',env['AUTO_RATE_SCALE']]
+                    child_env={**env,'METHOD':method,'CASE':mode,'E3_PAIR_ID':pair}
+                    emit(f'NEXT {method} {mode}; pair={pair}')
+                    launched+=1
+                    child=subprocess.Popen(cmd,cwd=ROOT,env=child_env,stdout=subprocess.PIPE,
+                        stderr=subprocess.STDOUT,text=True,bufsize=1,start_new_session=True)
+                    if interrupted:stop(interrupted,None)
+                    for line in child.stdout:emit(line.rstrip('\n'))
+                    child.stdout.close();rc=child.wait();child=None
+                    if rc:failed+=1;emit(f'FAILED ({rc}) {method} {mode}; raw results preserved')
+                    else:emit(f'FINISHED {method} {mode}')
+                    if interrupted:return 128+interrupted
+                    if rc<0 or rc>=128:return 1
+                    safe_nodes(env)
+                emit(f'Campaign finished: launched={launched} skipped={skipped} failed={failed}')
+                return int(bool(failed))
+            finally:
+                for sig,handler in previous.items():signal.signal(sig,handler)
+
+
+if __name__=='__main__':
+    try:raise SystemExit(main())
+    except (RuntimeError,OSError,ValueError,KeyError,subprocess.SubprocessError) as exc:
+        raise SystemExit(f'Campaign blocked: {exc}')
