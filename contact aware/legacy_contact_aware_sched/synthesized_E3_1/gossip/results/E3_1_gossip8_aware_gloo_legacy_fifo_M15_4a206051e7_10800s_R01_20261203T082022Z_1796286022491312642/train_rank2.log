@@ -1,0 +1,6 @@
+/home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[Rank 2] Training finished at step=35200; epochs_completed=100; reason=epochs_completed
+[Rank 2] Cleanup started; gossip sender active=True
+[Rank 2] Destroying process group
+[Rank 2] Process group destroyed
