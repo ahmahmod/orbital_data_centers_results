@@ -1,0 +1,71 @@
+{
+  "scope": "trainer-owned peer TCP candidates, excludes rendezvous port; not verified NCCL-only",
+  "rank_statuses": [
+    {
+      "rank": 0,
+      "samples": 71066,
+      "rows": 438613,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.5906163339986961,
+      "max_gap_s": 0.5981983379988378,
+      "complete": true,
+      "scope": "owned established peer sockets excluding master port; NCCL bootstrap/control candidates may remain",
+      "local_path": "/tmp/e3-tcp-5ssirnai"
+    },
+    {
+      "rank": 1,
+      "samples": 75519,
+      "rows": 465974,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.543043306999607,
+      "max_gap_s": 0.5462964639991696,
+      "complete": true,
+      "scope": "owned established peer sockets excluding master port; NCCL bootstrap/control candidates may remain",
+      "local_path": "/tmp/e3-tcp-eh3rqzvo"
+    },
+    {
+      "rank": 2,
+      "samples": 70172,
+      "rows": 429874,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.4903525310000987,
+      "max_gap_s": 0.49765329100046074,
+      "complete": true,
+      "scope": "owned established peer sockets excluding master port; NCCL bootstrap/control candidates may remain",
+      "local_path": "/tmp/e3-tcp-z71prsgg"
+    },
+    {
+      "rank": 3,
+      "samples": 75749,
+      "rows": 465552,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.3115203500001371,
+      "max_gap_s": 0.3144348820005689,
+      "complete": true,
+      "scope": "owned established peer sockets excluding master port; NCCL bootstrap/control candidates may remain",
+      "local_path": "/tmp/e3-tcp-hb6v7k5_"
+    }
+  ],
+  "monitor_complete": true,
+  "socket_count": 34,
+  "interval_count": 1748797,
+  "missing_sample_intervals": 0,
+  "counter_resets": 0,
+  "totals": {
+    "bytes_sent": 1184965410616,
+    "bytes_retrans": 113615848,
+    "bytes_acked": 1184851194696,
+    "bytes_received": 1184851194696,
+    "data_segs_out": 820557716,
+    "segs_out": 846100671,
+    "total_retrans": 82430
+  },
+  "retx_ratio_pct": 0.009588115145144804,
+  "recovery_count": 39,
+  "round_count": 17600,
+  "note": "Observed interval deltas only; boundary intervals, socket closure and failed samples can omit bytes. Round totals are conservative; no per-event timing. nstat is namespace-wide."
+}

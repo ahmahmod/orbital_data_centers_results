@@ -1,0 +1,31 @@
+diloco: 4 planned cases; MAX_SECONDS=10800
+NEXT diloco8 off; pair=nccl_K32_V128_adaptive_v1_E100_LR100_W5_cecde04036_10800s_R02_20261204T232858Z_1796426938669083770
+======= E3_1 METHOD=diloco8 SCHEDULE=off MAX_SECONDS=10800 =======
+Checking SSH keys and worker/traffic-control state...
+PASS: all allocated workers idle; strict SSH keys available
+Four allocated workers: [('granite-1.nancy.grid5000.fr', '172.16.67.1', 'enp1s0f0np0'), ('granite-11.nancy.grid5000.fr', '172.16.67.11', 'enp1s0f0np0'), ('granite-4.nancy.grid5000.fr', '172.16.67.4', 'enp1s0f0np0'), ('granite-6.nancy.grid5000.fr', '172.16.67.6', 'enp1s0f0np0')]
+granite-1.nancy.grid5000.fr 2.7.1+cu128 NVIDIA RTX PRO 6000 Blackwell Server Edition
+granite-11.nancy.grid5000.fr 2.7.1+cu128 NVIDIA RTX PRO 6000 Blackwell Server Edition
+Traceback (most recent call last):
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 711, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 266, in main
+    print(host, ssh(host, shlex.join([str(python), '-c', probe]), timeout=100), flush=True)
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 73, in ssh
+    return run(['ssh',*ssh_options(h,enroll=enroll),f'root@{h}',command],timeout)
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 6, in run
+    p=subprocess.run(argv, stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,timeout=timeout)
+  File "/usr/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 2128, in _communicate
+    ready = selector.select(timeout)
+  File "/usr/lib/python3.13/selectors.py", line 398, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt
+FAILED (-2) diloco8 off; raw results preserved

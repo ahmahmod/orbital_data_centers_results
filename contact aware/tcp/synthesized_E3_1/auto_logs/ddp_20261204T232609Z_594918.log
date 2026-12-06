@@ -1,0 +1,155 @@
+ddp: 2 planned cases; MAX_SECONDS=10800
+NEXT ddp off; pair=nccl_K32_V128_adaptive_v1_E100_LR100_W5_1e427c6baa_10800s_R02_20261204T232611Z_1796426771042303622
+======= E3_1 METHOD=ddp SCHEDULE=off MAX_SECONDS=10800 =======
+Checking SSH keys and worker/traffic-control state...
+PASS: all allocated workers idle; strict SSH keys available
+Four allocated workers: [('granite-1.nancy.grid5000.fr', '172.16.67.1', 'enp1s0f0np0'), ('granite-11.nancy.grid5000.fr', '172.16.67.11', 'enp1s0f0np0'), ('granite-4.nancy.grid5000.fr', '172.16.67.4', 'enp1s0f0np0'), ('granite-6.nancy.grid5000.fr', '172.16.67.6', 'enp1s0f0np0')]
+granite-1.nancy.grid5000.fr 2.7.1+cu128 NVIDIA RTX PRO 6000 Blackwell Server Edition
+granite-11.nancy.grid5000.fr 2.7.1+cu128 NVIDIA RTX PRO 6000 Blackwell Server Edition
+granite-4.nancy.grid5000.fr 2.7.1+cu128 NVIDIA RTX PRO 6000 Blackwell Server Edition
+granite-6.nancy.grid5000.fr 2.7.1+cu128 NVIDIA RTX PRO 6000 Blackwell Server Edition
+E3 control bind address: 172.16.79.101
+E3 frontend control ready on http://172.16.79.101:35193
+Coordinator received signal 2; stopping remote workers...
+Coordinator error: RuntimeError('Coordinator interrupted during startup')
+FINALIZATION: stopping remaining training workers before tc agents
+Log/output folder: /home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/ddp/results/E3_1_ddp_off_nccl_K32_V128_adaptive_v1_E100_LR100_W5_1e427c6baa_10800s_R02_20261204T232611Z_1796426771042303622
+{
+  "ranks_seen": [],
+  "training_step_events": 0,
+  "communications_completed": 0,
+  "mean_comm_ready_to_complete_s": null,
+  "scheduled_outage_intervals_per_direction": 0,
+  "outage_steps_note": "Per-link progress may count one optimizer step in multiple simultaneous outages.",
+  "ready_complete_note": "Ready-to-complete is application-level duration, not pure network blocking.",
+  "failure_note": "Missing or incomplete communications can indicate blocked or failed collectives; see training logs."
+}
+SKIP (no training steps): /home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/ddp/results/E3_1_ddp_off_nccl_K32_V128_adaptive_v1_E100_LR100_W5_1e427c6baa_10800s_R02_20261204T232611Z_1796426771042303622
+{
+  "method": "ddp",
+  "schedule_mode": "off",
+  "sync_transport": "native_nccl",
+  "measurement_horizon_censored": true,
+  "gossip_snapshot_metrics": null,
+  "run_success": false,
+  "failure_reasons": [
+    "RuntimeError('Coordinator interrupted during startup')",
+    "Coordinator interrupted",
+    "Missing clean completion markers for ranks [0, 1, 2, 3]",
+    "TCP monitor rank 0 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/ddp/results/E3_1_ddp_off_nccl_K32_V128_adaptive_v1_E100_LR100_W5_1e427c6baa_10800s_R02_20261204T232611Z_1796426771042303622/tcp_monitor/monitor_status_rank0.json'",
+    "TCP monitor rank 1 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/ddp/results/E3_1_ddp_off_nccl_K32_V128_adaptive_v1_E100_LR100_W5_1e427c6baa_10800s_R02_20261204T232611Z_1796426771042303622/tcp_monitor/monitor_status_rank1.json'",
+    "TCP monitor rank 2 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/ddp/results/E3_1_ddp_off_nccl_K32_V128_adaptive_v1_E100_LR100_W5_1e427c6baa_10800s_R02_20261204T232611Z_1796426771042303622/tcp_monitor/monitor_status_rank2.json'",
+    "TCP monitor rank 3 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/ddp/results/E3_1_ddp_off_nccl_K32_V128_adaptive_v1_E100_LR100_W5_1e427c6baa_10800s_R02_20261204T232611Z_1796426771042303622/tcp_monitor/monitor_status_rank3.json'",
+    "Nonzero process exits: {'train_rank0.log': -9, 'train_rank1.log': 15, 'train_rank2.log': -9, 'train_rank3.log': 15}"
+  ],
+  "trace_sha256": "a7dbad1deea65af9fc379e39a30f664af4cd2eefc6cadb8f8cc5a03243e5d6ca",
+  "start_unix": 1796426964.0156097,
+  "duration_s": 10800.0,
+  "operation_count": 0,
+  "operation_started_count": 0,
+  "training_communication_count": 0,
+  "training_communication_completed": 0,
+  "validation_barrier_operation_count": 0,
+  "operation_completed_count": 0,
+  "scheduled_outage_exposed_count": 0,
+  "scheduled_outage_exposure_rate": null,
+  "transport_outage_exposed_count": null,
+  "transport_outage_exposure_rate": null,
+  "transport_outage_attempted_count": null,
+  "transport_exposure_note": "Completed operation interval overlap on verified NCCL ring/ACK edges or Gloo peer data/ACK edges; risk not failure.",
+  "observed_failures": 0,
+  "observed_timeout_events": 0,
+  "nccl_watchdog_timeout_rank_sequences": 0,
+  "timeout_count_note": "Lower bound: maximum of event-log timeout count and distinct NCCL watchdog rank/sequence reports; avoids counting duplicated logs twice.",
+  "training_process_success": false,
+  "completed_epochs_target": false,
+  "total_explicit_deferral_s": 0,
+  "total_rendezvous_wait_s": 0,
+  "completed_logical_bytes": 0,
+  "logical_bytes_to_target": {
+    "50": null,
+    "60": null,
+    "70": null
+  },
+  "actual_H_median": null,
+  "actual_H_range": null,
+  "useful_contact_utilization": null,
+  "useful_contact_utilization_note": "Requires observed attributable on-wire bytes and per-link applied capacity; E2 logical collective sizes are not on-wire volume.",
+  "successful_transmission_count": 0,
+  "observed_tcp_bytes": null,
+  "observed_tcp_bytes_note": "No validated per-flow TCP aggregation in this summary; see E2 socket monitoring",
+  "per_rank_nic_counters": [
+    {
+      "rank": 0,
+      "nic_tx_delta_bytes": null,
+      "nic_rx_delta_bytes": null,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 1,
+      "nic_tx_delta_bytes": null,
+      "nic_rx_delta_bytes": null,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 2,
+      "nic_tx_delta_bytes": null,
+      "nic_rx_delta_bytes": null,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 3,
+      "nic_tx_delta_bytes": null,
+      "nic_rx_delta_bytes": null,
+      "note": "node-global NIC counters; not attributable to training process"
+    }
+  ],
+  "time_to_accuracy_s": {
+    "50": null,
+    "60": null,
+    "70": null
+  },
+  "validation_scope": "four_rank_exact_step_in_horizon",
+  "final_observed_accuracy": null,
+  "final_validation_elapsed_s": null,
+  "total_logged_optimizer_steps": 0,
+  "local_steps_during_union_outages": 0,
+  "message_staleness_s_median": null,
+  "message_staleness_s_p95": null,
+  "communication_blocked_s_note": "E2 ready->complete is NOT pure communication idle; E3 deferral is separately recorded",
+  "interruption_note": "Exposed to scheduled outage is a timestamp overlap risk, NOT a confirmed failed collective.",
+  "recovery_note": "Post-outage first completed rank-level communication; missing observations are censored",
+  "scheduler_latency_note": "Peer deferral and NCCL coordination waits are logged separately"
+}
+{
+  "scope": "trainer-owned peer TCP candidates, excludes rendezvous port; not verified NCCL-only",
+  "monitor_complete": false,
+  "socket_count": 0,
+  "interval_count": 0,
+  "missing_sample_intervals": 0,
+  "counter_resets": 0,
+  "totals": {
+    "bytes_sent": null,
+    "bytes_retrans": null,
+    "bytes_acked": null,
+    "bytes_received": null,
+    "data_segs_out": null,
+    "segs_out": null,
+    "total_retrans": null
+  },
+  "retx_ratio_pct": null,
+  "recovery_count": 0,
+  "round_count": 0,
+  "note": "Observed interval deltas only; boundary intervals, socket closure and failed samples can omit bytes. Round totals are conservative; no per-event timing. nstat is namespace-wide."
+}
+E2 FAILED:
+ - RuntimeError('Coordinator interrupted during startup')
+ - Coordinator interrupted
+ - Missing clean completion markers for ranks [0, 1, 2, 3]
+ - TCP monitor rank 0 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/ddp/results/E3_1_ddp_off_nccl_K32_V128_adaptive_v1_E100_LR100_W5_1e427c6baa_10800s_R02_20261204T232611Z_1796426771042303622/tcp_monitor/monitor_status_rank0.json'
+ - TCP monitor rank 1 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/ddp/results/E3_1_ddp_off_nccl_K32_V128_adaptive_v1_E100_LR100_W5_1e427c6baa_10800s_R02_20261204T232611Z_1796426771042303622/tcp_monitor/monitor_status_rank1.json'
+ - TCP monitor rank 2 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/ddp/results/E3_1_ddp_off_nccl_K32_V128_adaptive_v1_E100_LR100_W5_1e427c6baa_10800s_R02_20261204T232611Z_1796426771042303622/tcp_monitor/monitor_status_rank2.json'
+ - TCP monitor rank 3 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/ddp/results/E3_1_ddp_off_nccl_K32_V128_adaptive_v1_E100_LR100_W5_1e427c6baa_10800s_R02_20261204T232611Z_1796426771042303622/tcp_monitor/monitor_status_rank3.json'
+ - Nonzero process exits: {'train_rank0.log': -9, 'train_rank1.log': 15, 'train_rank2.log': -9, 'train_rank3.log': 15}
+WARNING: off exited 1; preserving raw logs for comparison.
+FAILED (1) ddp off; raw results preserved

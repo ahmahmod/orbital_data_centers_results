@@ -1,0 +1,177 @@
+diloco: 1 planned cases; MAX_SECONDS=120
+NEXT diloco8 off; pair=nccl_K16_V128_adaptive_v1_E100_LR100_W5_9b96b6d1fc_120s_R999_20261203T160222Z_1796313742811990923
+======= E3_1 METHOD=diloco8 SCHEDULE=off MAX_SECONDS=120 =======
+Checking SSH keys and worker/traffic-control state...
+PASS: all allocated workers idle; strict SSH keys available
+DRY RUN: no tc qdisc changes; satellite trace is logged only.
+Four allocated workers: [('graffiti-1.nancy.grid5000.fr', '172.16.64.1', 'ens4f0'), ('graffiti-10.nancy.grid5000.fr', '172.16.64.10', 'ens4f0'), ('graffiti-2.nancy.grid5000.fr', '172.16.64.2', 'ens4f0'), ('graffiti-5.nancy.grid5000.fr', '172.16.64.5', 'ens4f0')]
+graffiti-1.nancy.grid5000.fr 2.7.1+cu126 NVIDIA GeForce RTX 2080 Ti
+graffiti-10.nancy.grid5000.fr 2.7.1+cu126 NVIDIA GeForce RTX 2080 Ti
+graffiti-2.nancy.grid5000.fr 2.7.1+cu126 NVIDIA GeForce RTX 2080 Ti
+graffiti-5.nancy.grid5000.fr 2.7.1+cu126 NVIDIA GeForce RTX 2080 Ti
+E3 control bind address: 172.16.79.101
+E3 frontend control ready on http://172.16.79.101:41123
+NCCL topology verification: verified; attempts=1
+E3 NCCL topology: verified_ring_union; required directed edges=8
+NCCL AND ALL TC AGENTS READY; shared trace epoch=1796313983.4609935
+Launched 8 remote processes, start=1796313983.461, run=eae7203db338
+Training ends at 1796314103.461; shutdown grace 300s
+[rank0] [E3] mode=off; scheduler=ReactiveScheduler
+[rank0] [DILOCO8] Step=1 Loss=4.8096 Samples=32 Elapsed=0.5s Speed=2.13 steps/s
+[rank0] [DILOCO8] Step=20 Loss=6.2543 Samples=640 Elapsed=1.6s Speed=12.50 steps/s
+[rank0] [DILOCO8] Step=40 Loss=4.9311 Samples=1280 Elapsed=2.3s Speed=17.04 steps/s
+[rank0] [DILOCO8] Step=60 Loss=4.4725 Samples=1920 Elapsed=3.0s Speed=19.94 steps/s
+[rank0] [DILOCO8] Step=80 Loss=4.4913 Samples=2560 Elapsed=4.0s Speed=20.05 steps/s
+[rank0] [DILOCO8] Step=100 Loss=4.5826 Samples=3200 Elapsed=4.7s Speed=21.27 steps/s
+[rank0] [DILOCO8] Step=120 Loss=4.6379 Samples=3840 Elapsed=5.5s Speed=21.89 steps/s
+[rank0] [DILOCO8] Step=140 Loss=4.4656 Samples=4480 Elapsed=6.3s Speed=22.28 steps/s
+[rank0] [DILOCO8] Step=160 Loss=4.5318 Samples=5120 Elapsed=7.1s Speed=22.61 steps/s
+[rank0] [DILOCO8] Step=180 Loss=4.2446 Samples=5760 Elapsed=7.9s Speed=22.71 steps/s
+[rank0] [DILOCO8] Step=200 Loss=4.4201 Samples=6400 Elapsed=8.7s Speed=23.11 steps/s
+[rank0] [DILOCO8] Step=220 Loss=4.5772 Samples=7040 Elapsed=9.3s Speed=23.67 steps/s
+[rank0] [DILOCO8] Step=240 Loss=4.4290 Samples=7680 Elapsed=10.0s Speed=23.93 steps/s
+[rank0] [DILOCO8] Step=260 Loss=4.5173 Samples=8320 Elapsed=10.8s Speed=24.09 steps/s
+[rank0] [DILOCO8] Step=280 Loss=4.4626 Samples=8960 Elapsed=11.5s Speed=24.28 steps/s
+[rank0] [DILOCO8] Step=300 Loss=4.4333 Samples=9600 Elapsed=12.2s Speed=24.68 steps/s
+[rank0] [DILOCO8] Step=320 Loss=4.5380 Samples=10240 Elapsed=12.9s Speed=24.87 steps/s
+[rank0] [DILOCO8] Step=340 Loss=4.4234 Samples=10880 Elapsed=13.5s Speed=25.24 steps/s
+[rank0] [DILOCO8] Step=360 Loss=4.5361 Samples=11520 Elapsed=14.2s Speed=25.38 steps/s
+[rank0] [DILOCO8] Step=380 Loss=4.5499 Samples=12160 Elapsed=14.8s Speed=25.65 steps/s
+[rank0] [DILOCO8] Step=400 Loss=4.4695 Samples=12800 Elapsed=15.6s Speed=25.63 steps/s
+[rank0] [Rank 0] Training finished at step=400; epochs_completed=100; reason=epochs_completed
+[rank0] [Rank 0] Destroying process group
+[rank0] [Rank 0] Process group destroyed
+TRAINING COMPLETE: all four workers exited successfully; stopping contact replay and finalizing this method.
+FINALIZATION: stopping remaining training workers before tc agents
+Log/output folder: /home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/diloco/results/E3_1_diloco8_off_nccl_K16_V128_adaptive_v1_E100_LR100_W5_9b96b6d1fc_120s_R999_20261203T160222Z_1796313742811990923
+{
+  "ranks_seen": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "training_step_events": 1600,
+  "communications_completed": 200,
+  "mean_comm_ready_to_complete_s": 0.09860439,
+  "scheduled_outage_intervals_per_direction": 0,
+  "outage_steps_note": "Per-link progress may count one optimizer step in multiple simultaneous outages.",
+  "ready_complete_note": "Ready-to-complete is application-level duration, not pure network blocking.",
+  "failure_note": "Missing or incomplete communications can indicate blocked or failed collectives; see training logs."
+}
+/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/diloco/results/E3_1_diloco8_off_nccl_K16_V128_adaptive_v1_E100_LR100_W5_9b96b6d1fc_120s_R999_20261203T160222Z_1796313742811990923 generated 7 plots; validation slots: 5 complete 4-worker slots: 5
+{
+  "method": "diloco8",
+  "schedule_mode": "off",
+  "sync_transport": "native_nccl",
+  "measurement_horizon_censored": true,
+  "gossip_snapshot_metrics": null,
+  "run_success": true,
+  "failure_reasons": [],
+  "trace_sha256": "a7dbad1deea65af9fc379e39a30f664af4cd2eefc6cadb8f8cc5a03243e5d6ca",
+  "start_unix": 1796313983.4609935,
+  "duration_s": 120.0,
+  "operation_count": 200,
+  "operation_started_count": 200,
+  "training_communication_count": 200,
+  "training_communication_completed": 200,
+  "validation_barrier_operation_count": 0,
+  "operation_completed_count": 200,
+  "scheduled_outage_exposed_count": 0,
+  "scheduled_outage_exposure_rate": 0.0,
+  "transport_outage_exposed_count": 0,
+  "transport_outage_exposure_rate": 0.0,
+  "transport_outage_attempted_count": 200,
+  "transport_exposure_note": "Completed operation interval overlap on verified NCCL ring/ACK edges or Gloo peer data/ACK edges; risk not failure.",
+  "observed_failures": 0,
+  "observed_timeout_events": 0,
+  "nccl_watchdog_timeout_rank_sequences": 0,
+  "timeout_count_note": "Lower bound: maximum of event-log timeout count and distinct NCCL watchdog rank/sequence reports; avoids counting duplicated logs twice.",
+  "training_process_success": true,
+  "completed_epochs_target": true,
+  "total_explicit_deferral_s": 0,
+  "total_rendezvous_wait_s": 0.07442879676818848,
+  "completed_logical_bytes": 8976105600.0,
+  "logical_bytes_to_target": {
+    "50": null,
+    "60": null,
+    "70": null
+  },
+  "actual_H_median": 8.0,
+  "actual_H_range": [
+    8,
+    8
+  ],
+  "useful_contact_utilization": null,
+  "useful_contact_utilization_note": "Requires observed attributable on-wire bytes and per-link applied capacity; E2 logical collective sizes are not on-wire volume.",
+  "successful_transmission_count": 200,
+  "observed_tcp_bytes": null,
+  "observed_tcp_bytes_note": "No validated per-flow TCP aggregation in this summary; see E2 socket monitoring",
+  "per_rank_nic_counters": [
+    {
+      "rank": 0,
+      "nic_tx_delta_bytes": 3242981812.0,
+      "nic_rx_delta_bytes": 3275443596.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 1,
+      "nic_tx_delta_bytes": 3243069278.0,
+      "nic_rx_delta_bytes": 3274609076.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 2,
+      "nic_tx_delta_bytes": 3312755916.0,
+      "nic_rx_delta_bytes": 3345615556.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 3,
+      "nic_tx_delta_bytes": 3242426356.0,
+      "nic_rx_delta_bytes": 3276087228.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    }
+  ],
+  "time_to_accuracy_s": {
+    "50": null,
+    "60": null,
+    "70": null
+  },
+  "validation_scope": "four_rank_exact_step_in_horizon",
+  "final_observed_accuracy": 0.0,
+  "final_validation_elapsed_s": 15.748014450073242,
+  "total_logged_optimizer_steps": 1600,
+  "local_steps_during_union_outages": 0,
+  "message_staleness_s_median": null,
+  "message_staleness_s_p95": null,
+  "communication_blocked_s_note": "E2 ready->complete is NOT pure communication idle; E3 deferral is separately recorded",
+  "interruption_note": "Exposed to scheduled outage is a timestamp overlap risk, NOT a confirmed failed collective.",
+  "recovery_note": "Post-outage first completed rank-level communication; missing observations are censored",
+  "scheduler_latency_note": "Peer deferral and NCCL coordination waits are logged separately"
+}
+{
+  "scope": "trainer-owned peer TCP candidates, excludes rendezvous port; not verified NCCL-only",
+  "monitor_complete": true,
+  "socket_count": 32,
+  "interval_count": 4792,
+  "missing_sample_intervals": 0,
+  "counter_resets": 0,
+  "totals": {
+    "bytes_sent": 13465235036,
+    "bytes_retrans": 1011356,
+    "bytes_acked": 13464223680,
+    "bytes_received": 13464223680,
+    "data_segs_out": 9311925,
+    "segs_out": 9511532,
+    "total_retrans": 700
+  },
+  "retx_ratio_pct": 0.007510867781335325,
+  "recovery_count": 0,
+  "round_count": 200,
+  "note": "Observed interval deltas only; boundary intervals, socket closure and failed samples can omit bytes. Round totals are conservative; no per-event timing. nstat is namespace-wide."
+}
+E2 SUCCESS: /home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/diloco/results/E3_1_diloco8_off_nccl_K16_V128_adaptive_v1_E100_LR100_W5_9b96b6d1fc_120s_R999_20261203T160222Z_1796313742811990923
+FINISHED: /home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/diloco/results/E3_1_diloco8_off_nccl_K16_V128_adaptive_v1_E100_LR100_W5_9b96b6d1fc_120s_R999_20261203T160222Z_1796313742811990923
+FINISHED diloco8 off
+Campaign finished: launched=1 skipped=0 failed=0

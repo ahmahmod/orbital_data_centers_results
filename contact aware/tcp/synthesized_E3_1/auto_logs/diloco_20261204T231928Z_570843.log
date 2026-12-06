@@ -1,0 +1,134 @@
+diloco: 4 planned cases; MAX_SECONDS=10800
+NEXT diloco8 off; pair=nccl_K32_V128_adaptive_v1_E100_LR100_W5_641f67b496_10800s_R01_20261204T231930Z_1796426370454094656
+======= E3_1 METHOD=diloco8 SCHEDULE=off MAX_SECONDS=10800 =======
+Checking SSH keys and worker/traffic-control state...
+PASS: all allocated workers idle; strict SSH keys available
+Four allocated workers: [('granite-1.nancy.grid5000.fr', '172.16.67.1', 'enp1s0f0np0'), ('granite-11.nancy.grid5000.fr', '172.16.67.11', 'enp1s0f0np0'), ('granite-4.nancy.grid5000.fr', '172.16.67.4', 'enp1s0f0np0'), ('granite-6.nancy.grid5000.fr', '172.16.67.6', 'enp1s0f0np0')]
+Traceback (most recent call last):
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 711, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 266, in main
+    print(host, ssh(host, shlex.join([str(python), '-c', probe]), timeout=100), flush=True)
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 73, in ssh
+    return run(['ssh',*ssh_options(h,enroll=enroll),f'root@{h}',command],timeout)
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 7, in run
+    if check and p.returncode:raise RuntimeError(f'{shlex.join(map(str,argv))}: {p.returncode}: {p.stderr.strip()} {p.stdout.strip()}')
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ssh -o BatchMode=yes -o ConnectTimeout=10 -o UserKnownHostsFile=/home/amahmod/.ssh/e3-reservations/nancy-7121425-de28f395c6e28993.known_hosts -o GlobalKnownHostsFile=/dev/null -o StrictHostKeyChecking=yes -o UpdateHostKeys=no root@granite-1.nancy.grid5000.fr '/home/amahmod/experiments_grid/.venv/bin/python -c '"'"'import torch, torchvision; assert torch.cuda.is_available(); x=torch.ones((32,32),device="cuda"); y=x@x; torch.cuda.synchronize(); assert y.sum().item()==32768.0; print(torch.__version__,torch.cuda.get_device_name(0))'"'"'': 1: /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:287: UserWarning: 
+NVIDIA RTX PRO 6000 Blackwell Server Edition with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_90.
+If you want to use the NVIDIA RTX PRO 6000 Blackwell Server Edition GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import torch, torchvision; assert torch.cuda.is_available(); x=torch.ones((32,32),device="cuda"); y=x@x; torch.cuda.synchronize(); assert y.sum().item()==32768.0; print(torch.__version__,torch.cuda.get_device_name(0))
+                                                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: no kernel image is available for execution on the device
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions. 
+WARNING: off exited 1; preserving raw logs for comparison.
+FAILED (1) diloco8 off; raw results preserved
+NEXT diloco8 aware; pair=nccl_K32_V128_adaptive_v1_E100_LR100_W5_f33f2560f1_10800s_R01_20261204T231948Z_1796426388690087547
+======= E3_1 METHOD=diloco8 SCHEDULE=aware MAX_SECONDS=10800 =======
+Checking SSH keys and worker/traffic-control state...
+PASS: all allocated workers idle; strict SSH keys available
+Four allocated workers: [('granite-1.nancy.grid5000.fr', '172.16.67.1', 'enp1s0f0np0'), ('granite-11.nancy.grid5000.fr', '172.16.67.11', 'enp1s0f0np0'), ('granite-4.nancy.grid5000.fr', '172.16.67.4', 'enp1s0f0np0'), ('granite-6.nancy.grid5000.fr', '172.16.67.6', 'enp1s0f0np0')]
+Traceback (most recent call last):
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 711, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 266, in main
+    print(host, ssh(host, shlex.join([str(python), '-c', probe]), timeout=100), flush=True)
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 73, in ssh
+    return run(['ssh',*ssh_options(h,enroll=enroll),f'root@{h}',command],timeout)
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 7, in run
+    if check and p.returncode:raise RuntimeError(f'{shlex.join(map(str,argv))}: {p.returncode}: {p.stderr.strip()} {p.stdout.strip()}')
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ssh -o BatchMode=yes -o ConnectTimeout=10 -o UserKnownHostsFile=/home/amahmod/.ssh/e3-reservations/nancy-7121425-de28f395c6e28993.known_hosts -o GlobalKnownHostsFile=/dev/null -o StrictHostKeyChecking=yes -o UpdateHostKeys=no root@granite-1.nancy.grid5000.fr '/home/amahmod/experiments_grid/.venv/bin/python -c '"'"'import torch, torchvision; assert torch.cuda.is_available(); x=torch.ones((32,32),device="cuda"); y=x@x; torch.cuda.synchronize(); assert y.sum().item()==32768.0; print(torch.__version__,torch.cuda.get_device_name(0))'"'"'': 1: /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:287: UserWarning: 
+NVIDIA RTX PRO 6000 Blackwell Server Edition with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_90.
+If you want to use the NVIDIA RTX PRO 6000 Blackwell Server Edition GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import torch, torchvision; assert torch.cuda.is_available(); x=torch.ones((32,32),device="cuda"); y=x@x; torch.cuda.synchronize(); assert y.sum().item()==32768.0; print(torch.__version__,torch.cuda.get_device_name(0))
+                                                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: no kernel image is available for execution on the device
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions. 
+WARNING: aware exited 1; preserving raw logs for comparison.
+FAILED (1) diloco8 aware; raw results preserved
+NEXT diloco64 off; pair=nccl_K32_V128_adaptive_v1_E100_LR100_W5_323b4a307c_10800s_R01_20261204T232005Z_1796426405686819780
+======= E3_1 METHOD=diloco64 SCHEDULE=off MAX_SECONDS=10800 =======
+Checking SSH keys and worker/traffic-control state...
+PASS: all allocated workers idle; strict SSH keys available
+Four allocated workers: [('granite-1.nancy.grid5000.fr', '172.16.67.1', 'enp1s0f0np0'), ('granite-11.nancy.grid5000.fr', '172.16.67.11', 'enp1s0f0np0'), ('granite-4.nancy.grid5000.fr', '172.16.67.4', 'enp1s0f0np0'), ('granite-6.nancy.grid5000.fr', '172.16.67.6', 'enp1s0f0np0')]
+Traceback (most recent call last):
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 711, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 266, in main
+    print(host, ssh(host, shlex.join([str(python), '-c', probe]), timeout=100), flush=True)
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 73, in ssh
+    return run(['ssh',*ssh_options(h,enroll=enroll),f'root@{h}',command],timeout)
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 7, in run
+    if check and p.returncode:raise RuntimeError(f'{shlex.join(map(str,argv))}: {p.returncode}: {p.stderr.strip()} {p.stdout.strip()}')
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ssh -o BatchMode=yes -o ConnectTimeout=10 -o UserKnownHostsFile=/home/amahmod/.ssh/e3-reservations/nancy-7121425-de28f395c6e28993.known_hosts -o GlobalKnownHostsFile=/dev/null -o StrictHostKeyChecking=yes -o UpdateHostKeys=no root@granite-1.nancy.grid5000.fr '/home/amahmod/experiments_grid/.venv/bin/python -c '"'"'import torch, torchvision; assert torch.cuda.is_available(); x=torch.ones((32,32),device="cuda"); y=x@x; torch.cuda.synchronize(); assert y.sum().item()==32768.0; print(torch.__version__,torch.cuda.get_device_name(0))'"'"'': 1: /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:287: UserWarning: 
+NVIDIA RTX PRO 6000 Blackwell Server Edition with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_90.
+If you want to use the NVIDIA RTX PRO 6000 Blackwell Server Edition GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import torch, torchvision; assert torch.cuda.is_available(); x=torch.ones((32,32),device="cuda"); y=x@x; torch.cuda.synchronize(); assert y.sum().item()==32768.0; print(torch.__version__,torch.cuda.get_device_name(0))
+                                                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: no kernel image is available for execution on the device
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions. 
+WARNING: off exited 1; preserving raw logs for comparison.
+FAILED (1) diloco64 off; raw results preserved
+NEXT diloco64 aware; pair=nccl_K32_V128_adaptive_v1_E100_LR100_W5_9ff713dedb_10800s_R01_20261204T232023Z_1796426423105495062
+======= E3_1 METHOD=diloco64 SCHEDULE=aware MAX_SECONDS=10800 =======
+Checking SSH keys and worker/traffic-control state...
+PASS: all allocated workers idle; strict SSH keys available
+Four allocated workers: [('granite-1.nancy.grid5000.fr', '172.16.67.1', 'enp1s0f0np0'), ('granite-11.nancy.grid5000.fr', '172.16.67.11', 'enp1s0f0np0'), ('granite-4.nancy.grid5000.fr', '172.16.67.4', 'enp1s0f0np0'), ('granite-6.nancy.grid5000.fr', '172.16.67.6', 'enp1s0f0np0')]
+Traceback (most recent call last):
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 711, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 266, in main
+    print(host, ssh(host, shlex.join([str(python), '-c', probe]), timeout=100), flush=True)
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 73, in ssh
+    return run(['ssh',*ssh_options(h,enroll=enroll),f'root@{h}',command],timeout)
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 7, in run
+    if check and p.returncode:raise RuntimeError(f'{shlex.join(map(str,argv))}: {p.returncode}: {p.stderr.strip()} {p.stdout.strip()}')
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ssh -o BatchMode=yes -o ConnectTimeout=10 -o UserKnownHostsFile=/home/amahmod/.ssh/e3-reservations/nancy-7121425-de28f395c6e28993.known_hosts -o GlobalKnownHostsFile=/dev/null -o StrictHostKeyChecking=yes -o UpdateHostKeys=no root@granite-1.nancy.grid5000.fr '/home/amahmod/experiments_grid/.venv/bin/python -c '"'"'import torch, torchvision; assert torch.cuda.is_available(); x=torch.ones((32,32),device="cuda"); y=x@x; torch.cuda.synchronize(); assert y.sum().item()==32768.0; print(torch.__version__,torch.cuda.get_device_name(0))'"'"'': 1: /home/amahmod/experiments_grid/.venv/lib/python3.13/site-packages/torch/cuda/__init__.py:287: UserWarning: 
+NVIDIA RTX PRO 6000 Blackwell Server Edition with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_70 sm_75 sm_80 sm_86 sm_90.
+If you want to use the NVIDIA RTX PRO 6000 Blackwell Server Edition GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import torch, torchvision; assert torch.cuda.is_available(); x=torch.ones((32,32),device="cuda"); y=x@x; torch.cuda.synchronize(); assert y.sum().item()==32768.0; print(torch.__version__,torch.cuda.get_device_name(0))
+                                                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA error: no kernel image is available for execution on the device
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions. 
+WARNING: aware exited 1; preserving raw logs for comparison.
+FAILED (1) diloco64 aware; raw results preserved
+Campaign finished: launched=4 skipped=0 failed=4

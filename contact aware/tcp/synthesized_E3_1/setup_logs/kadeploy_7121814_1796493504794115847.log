@@ -1,0 +1,30 @@
+Deployment #D-6884a4aa-73a3-41ae-a58b-49e2b75ec98f started
+Grab the key file /home/amahmod/.ssh/authorized_keys
+Launching a deployment of debian13-big:deploy:x86_64:2026111610 on graffiti-[1-4].nancy.grid5000.fr
+Performing a Deploy[SetDeploymentMiniOSTrusted] step
+  switch_pxe
+  send_deployment_kernel
+  set_default_vlan
+  kexec
+  wait_reboot
+  startup_script
+  send_key_in_deploy_env
+  create_partition_table
+  format_deploy_part
+  mount_deploy_part
+  format_tmp_part
+  format_swap_part
+End of step Deploy[SetDeploymentMiniOSTrusted] after 302s
+Performing a Deploy[BroadcastEnvKascade] step
+  send_environment
+   * Broadcast time: 326s
+  manage_user_post_install
+Timeout in the BroadcastEnvKascade step, let's kill the instance
+End of deployment on cluster graffiti after 1207s
+Deployment #D-6884a4aa-73a3-41ae-a58b-49e2b75ec98f done
+
+The deployment failed on nodes
+graffiti-1.nancy.grid5000.fr (BroadcastEnvKascade-manage_user_post_install: Timeout in the BroadcastEnvKascade step)
+graffiti-2.nancy.grid5000.fr (BroadcastEnvKascade-manage_user_post_install: Timeout in the BroadcastEnvKascade step)
+graffiti-3.nancy.grid5000.fr (BroadcastEnvKascade-manage_user_post_install: Timeout in the BroadcastEnvKascade step)
+graffiti-4.nancy.grid5000.fr (BroadcastEnvKascade-manage_user_post_install: Timeout in the BroadcastEnvKascade step)

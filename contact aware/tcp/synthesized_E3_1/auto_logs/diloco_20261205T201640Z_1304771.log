@@ -1,0 +1,29 @@
+diloco: 4 planned cases; MAX_SECONDS=5500
+NEXT diloco8 off; pair=nccl_K32_V128_adaptive_v1_E100_LR100_W5_d7f5f782f6_5500s_R03_20261205T201642Z_1796501802339654561
+======= E3_1 METHOD=diloco8 SCHEDULE=off MAX_SECONDS=5500 =======
+Checking SSH keys and worker/traffic-control state...
+PASS: all allocated workers idle; strict SSH keys available
+Four allocated workers: [('graffiti-1.nancy.grid5000.fr', '172.16.64.1', 'ens4f0'), ('graffiti-2.nancy.grid5000.fr', '172.16.64.2', 'ens4f0'), ('graffiti-3.nancy.grid5000.fr', '172.16.64.3', 'ens4f0'), ('graffiti-4.nancy.grid5000.fr', '172.16.64.4', 'ens4f0')]
+Traceback (most recent call last):
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 711, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/runner.py", line 266, in main
+    print(host, ssh(host, shlex.join([str(python), '-c', probe]), timeout=100), flush=True)
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 73, in ssh
+    return run(['ssh',*ssh_options(h,enroll=enroll),f'root@{h}',command],timeout)
+  File "/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/remote.py", line 6, in run
+    p=subprocess.run(argv, stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,timeout=timeout)
+  File "/usr/lib/python3.13/subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.13/subprocess.py", line 2128, in _communicate
+    ready = selector.select(timeout)
+  File "/usr/lib/python3.13/selectors.py", line 398, in select
+    fd_event_list = self._selector.poll(timeout)
+KeyboardInterrupt
+FAILED (-2) diloco8 off; raw results preserved
