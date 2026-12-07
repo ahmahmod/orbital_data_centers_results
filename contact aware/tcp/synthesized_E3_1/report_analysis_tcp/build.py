@@ -270,3 +270,86 @@ ax.set(xlim=(0,180),ylim=(0,1),xlabel='Minutes elapsed',
 ax.set_yticks([]);ax.grid(axis='x',alpha=.2)
 save('11_common_ring_contacts')
 print('Figures generated ->',OUT)
+
+
+# Additional E1 reference CSV, capacity/delay and scheduler-flow figures.
+# E1 is descriptive because training environment and validation cadence differ.
+repo_root=HERE.parents[3]
+e1_root=repo_root/'continuous_connectivity'/'diloco'/'results'
+e1_rows=[]
+for h,identifier in ((8,'E1_b_diloco_A2_H8_OLR0.3_OM0.9*'),(64,'E1_b_diloco_A1_H64_OLR0.3_OM0.9*')):
+    matches=list(e1_root.glob(identifier))
+    if len(matches)==1:
+        folder=matches[0]
+        summ=json.loads((folder/'summary.json').read_text())
+        rows=read(folder/'validation_aggregate.csv')
+        e1=dict(H=h,mode='E1',epoch100_s=summ['wall_training_s'],
+                peak_rank0_validation_pct=100*summ['best_validation_accuracy_rank0'],
+                source_directory=str(folder.relative_to(repo_root)))
+        for threshold in (50,60,70):
+            first=next((x for x in rows if num(x.get('mean_accuracy')) is not None
+                      and num(x['mean_accuracy'])*100>=threshold),None)
+            e1[f't{threshold}_s']=num(first.get('elapsed_s')) if first else None
+        e1_rows.append(e1)
+write('e1_continuous_reference.csv',e1_rows)
+if len(e1_rows)==2:
+    fig,ax=plt.subplots(figsize=(8,4))
+    for i,h in enumerate((8,64)):
+        e=next(x for x in e1_rows if x['H']==h)
+        for j,(mode,color) in enumerate((('E1','#8B909B'),('off','#B15C58'),('aware','#17839A'))):
+            value=(e['t70_s'] if mode=='E1' else next(x['t70_s'] for x in runs
+                    if x['H']==h and x['mode']==mode))/60
+            ax.bar(i+(j-1)*.25,value,.23,color=color,label=mode.upper() if i==0 else None)
+    ax.set_xticks([0,1],['DiLoCo-8','DiLoCo-64'])
+    ax.set(title='Time to 70%: E1 continuous versus E3 contact replay',
+           ylabel='Elapsed training minutes')
+    ax.legend();ax.grid(axis='y',alpha=.2)
+    save('12_e1_vs_e3_time_to_70')
+
+# Delay and capacity are actual trace values. Blank regions indicate outages.
+try:import numpy as np
+except ImportError:np=None
+if np is not None:
+    pair_labels=[];rates=[];delays=[]
+    pairs=sorted({tuple(sorted((int(r['src'].rsplit('-',1)[1]),
+                                int(r['dst'].rsplit('-',1)[1])))) for r in first})
+    for a,b in pairs:
+        pair_labels.append(f'S{a}↔S{b}')
+        rr=[];dd=[]
+        for minute in range(60):
+            t=minute*60+30
+            q=next((row for row in first if row['src'].endswith(f'{a:03}')
+                   and row['dst'].endswith(f'{b:03}')
+                   and num(row['t_start_s'])<=t<num(row['t_end_s'])),None)
+            rate=num(q['rate_bps']) if q else 0
+            rr.append(rate/1e9 if rate and rate>0 else np.nan)
+            dd.append(num(q['prop_delay_ms']) if rate and rate>0 else np.nan)
+        rates.append(rr);delays.append(dd)
+    fig,axs=plt.subplots(1,2,figsize=(11,4.2),sharey=True)
+    for ax,arr,name,limit in zip(axs,[rates,delays],['Contact capacity (Gbps)','Propagation delay (ms)'],[9.8,12]):
+        im=ax.imshow(np.asarray(arr),aspect='auto',origin='upper',extent=[0,60,len(pairs),0],
+                     vmin=0,vmax=limit)
+        ax.set_yticks([i+.5 for i in range(len(pairs))],pair_labels)
+        ax.set(title=name,xlabel='Minute in hour');fig.colorbar(im,ax=ax,shrink=.8)
+    save('13_contact_capacity_delay')
+
+from matplotlib.patches import FancyBboxPatch,FancyArrowPatch
+fig,ax=plt.subplots(figsize=(12,3.8))
+ax.set(xlim=(0,12),ylim=(0,3.8));ax.axis('off')
+steps=[('H-step local train','unchanged H'),('All ranks READY','frontend broker'),
+       ('Check ring & ACKs','future contacts'),('Estimate batch K','time + safety'),
+       ('GRANT or wait','K≤32'),('Execute K cycles','local + AllReduce'),
+       ('DRAIN / repeat','update estimates')]
+for i,(name,subtitle) in enumerate(steps):
+    x=i*1.72+.05
+    ax.add_patch(FancyBboxPatch((x,1.35),1.58,1.2,boxstyle='round,pad=.04',
+                 facecolor='#E1EFF1' if i in (0,1,5,6) else '#EDE8F5',edgecolor='#4D7384'))
+    ax.text(x+.79,2.2,name,ha='center',va='center',fontweight='bold',fontsize=8)
+    ax.text(x+.79,1.75,subtitle,ha='center',va='center',fontsize=7)
+    if i<6:ax.add_patch(FancyArrowPatch((x+1.58,1.95),(x+1.72,1.95),
+                         arrowstyle='-|>',mutation_scale=12))
+ax.text(6,.6,'When the predicted contact cannot accommodate K cycles, do not launch the collective; defer to a suitable window.',
+        ha='center',fontsize=9)
+ax.set_title('E3_1 DiLoCo adaptive contact-aware batch-grant mechanism')
+save('14_aware_scheduler_flowchart')
+print('E1 and contact-diagram source exports completed.')
