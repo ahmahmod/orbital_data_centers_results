@@ -1,0 +1,67 @@
+{
+  "return_codes": {
+    "train_rank0.log": -9,
+    "train_rank1.log": -9,
+    "train_rank2.log": 0,
+    "train_rank3.log": -9,
+    "tc_rank0.log": -9,
+    "tc_rank1.log": 0,
+    "tc_rank2.log": -9,
+    "tc_rank3.log": 0
+  },
+  "failures": [],
+  "shutdown_warnings": [
+    "train_rank0.log: application completion marker verified; launcher exit -9",
+    "train_rank1.log: application completion marker verified; launcher exit -9",
+    "train_rank3.log: application completion marker verified; launcher exit -9",
+    "tc_rank0.log: remote process gone and qdisc/ownership checked; launcher exit -9",
+    "tc_rank2.log: remote process gone and qdisc/ownership checked; launcher exit -9"
+  ],
+  "training_process_success": true,
+  "completed_epochs_target": false,
+  "trainer_completion": {
+    "0": {
+      "run_id": "7911e493d739",
+      "rank": 0,
+      "step": 35104,
+      "completed_epochs": 99,
+      "outer_round": 0,
+      "reason": "wall_budget",
+      "finished_unix": 1796724486.6293027
+    },
+    "1": {
+      "run_id": "7911e493d739",
+      "rank": 1,
+      "step": 35104,
+      "completed_epochs": 99,
+      "outer_round": 0,
+      "reason": "wall_budget",
+      "finished_unix": 1796724488.0794804
+    },
+    "2": {
+      "run_id": "7911e493d739",
+      "rank": 2,
+      "step": 35104,
+      "completed_epochs": 99,
+      "outer_round": 0,
+      "reason": "wall_budget",
+      "finished_unix": 1796724488.0437005
+    },
+    "3": {
+      "run_id": "7911e493d739",
+      "rank": 3,
+      "step": 35104,
+      "completed_epochs": 99,
+      "outer_round": 0,
+      "reason": "wall_budget",
+      "finished_unix": 1796724487.2009816
+    }
+  },
+  "remote_processes_verified_gone": true,
+  "shutdown_grace_s": 300,
+  "wall_end": 1796724551.9549508,
+  "run_id": "7911e493d739",
+  "success": true,
+  "training_completed_early": false,
+  "completion_reason": "wall_budget_or_no_feasible_contact"
+}

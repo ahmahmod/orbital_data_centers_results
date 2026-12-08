@@ -1,0 +1,68 @@
+{
+  "return_codes": {
+    "train_rank0.log": 0,
+    "train_rank1.log": 0,
+    "train_rank2.log": -9,
+    "train_rank3.log": -9,
+    "tc_rank0.log": -9,
+    "tc_rank1.log": -9,
+    "tc_rank2.log": -9,
+    "tc_rank3.log": -9
+  },
+  "failures": [],
+  "shutdown_warnings": [
+    "train_rank2.log: application completion marker verified; launcher exit -9",
+    "train_rank3.log: application completion marker verified; launcher exit -9",
+    "tc_rank0.log: remote process gone and qdisc/ownership checked; launcher exit -9",
+    "tc_rank1.log: remote process gone and qdisc/ownership checked; launcher exit -9",
+    "tc_rank2.log: remote process gone and qdisc/ownership checked; launcher exit -9",
+    "tc_rank3.log: remote process gone and qdisc/ownership checked; launcher exit -9"
+  ],
+  "training_process_success": true,
+  "completed_epochs_target": true,
+  "trainer_completion": {
+    "0": {
+      "run_id": "05b321efe4b4",
+      "rank": 0,
+      "step": 35200,
+      "completed_epochs": 100,
+      "outer_round": 0,
+      "reason": "epochs_completed",
+      "finished_unix": 1796684227.7609515
+    },
+    "1": {
+      "run_id": "05b321efe4b4",
+      "rank": 1,
+      "step": 35200,
+      "completed_epochs": 100,
+      "outer_round": 0,
+      "reason": "epochs_completed",
+      "finished_unix": 1796684227.1246016
+    },
+    "2": {
+      "run_id": "05b321efe4b4",
+      "rank": 2,
+      "step": 35200,
+      "completed_epochs": 100,
+      "outer_round": 0,
+      "reason": "epochs_completed",
+      "finished_unix": 1796684226.901043
+    },
+    "3": {
+      "run_id": "05b321efe4b4",
+      "rank": 3,
+      "step": 35200,
+      "completed_epochs": 100,
+      "outer_round": 0,
+      "reason": "epochs_completed",
+      "finished_unix": 1796684227.334336
+    }
+  },
+  "remote_processes_verified_gone": true,
+  "shutdown_grace_s": 300,
+  "wall_end": 1796684283.891189,
+  "run_id": "05b321efe4b4",
+  "success": true,
+  "training_completed_early": true,
+  "completion_reason": "epochs_completed"
+}
