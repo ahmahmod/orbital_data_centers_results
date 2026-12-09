@@ -16,6 +16,7 @@ from e2_metrics import STEP_FIELDS, VALIDATION_FIELDS, writer, sync_cuda, evalua
 from torchvision import models
 from e1_training import add_training_arguments, validate_training_args, loaders, lr_at
 from schedule import ContactScheduler
+from tcp_monitor import Monitor, config as tcp_config
 
 def emit(writer,rank,event,step,**extra):
     writer.writerow(dict(rank=rank,event=event,step=step,unix_s=time.time(),**extra))
@@ -49,6 +50,9 @@ class AsyncRing:
         self.outbox = queue.Queue(maxsize=1)
         self.outbox_lock=threading.Lock()
         self.stopping=False
+        self.cancel=threading.Event()
+        self.failed=threading.Event()
+        if scheduler is not None:scheduler.cancel_event=self.cancel
         self.inbox = queue.Queue(maxsize=2)
         self.events = queue.Queue()
         self.sender = threading.Thread(target=self.send_loop, daemon=True)
@@ -64,7 +68,7 @@ class AsyncRing:
                     dist.send(torch.full((self.n+1,), -1., dtype=torch.float32),
                               dst=self.right, group=self.group)
                 except Exception as exc:
-                    self.events.put(('comm_error', 0, 0, repr(exc)))
+                    self.failed.set();self.events.put(('comm_error', 0, 0, repr(exc)))
                 return
             version, payload, created_unix = item
             try:
@@ -82,12 +86,14 @@ class AsyncRing:
                             if newer is not None:
                                 self.events.put(('outbox_drop',version,0,'deferred_snapshot_replaced'))
                                 version,payload,created_unix=newer
+                if self.cancel.is_set():continue
                 if self.scheduler is not None and not self.scheduler.begin_send(opid,version,created_unix):
                     # No transmission was launched. Requeue only if no newer snapshot exists.
                     with self.outbox_lock:
                         if not self.stopping and self.outbox.empty():
                             self.outbox.put_nowait((version,payload,created_unix))
                     continue
+                if self.cancel.is_set():continue
                 send_start=time.monotonic()
                 dist.send(payload, dst=self.right, group=self.group)
                 if self.scheduler is not None:
@@ -96,7 +102,7 @@ class AsyncRing:
                 self.events.put(('comm_complete', version,
                                  payload.numel()*payload.element_size(), 'ring_gossip'))
             except Exception as exc:
-                self.events.put(('comm_error', version, 0, repr(exc)))
+                self.failed.set();self.events.put(('comm_error', version, 0, repr(exc)))
                 return
 
     def recv_loop(self):
@@ -116,7 +122,7 @@ class AsyncRing:
                     if dropped is not None:self.events.put(('inbox_drop', dropped[0], 0, 'stale_snapshot_dropped'))
                     self.inbox.put_nowait(item)
         except Exception as exc:
-            self.events.put(('comm_error', 0, 0, repr(exc)))
+            self.failed.set();self.events.put(('comm_error', 0, 0, repr(exc)))
 
     def submit(self, version, payload):
         with self.outbox_lock:
@@ -134,20 +140,17 @@ class AsyncRing:
                 return True
 
     def shutdown(self, timeout=30):
-        # Do not indefinitely block the coordinator if a link is down.
         with self.outbox_lock:
             self.stopping=True
-            try:
-                self.outbox.put_nowait(None)
-            except queue.Full:
-                if self.scheduler is None or not self.scheduler.latest:return False
-                try:old=self.outbox.get_nowait()
-                except queue.Empty:old=None
-                if old is not None:self.events.put(('outbox_drop',old[0],0,'shutdown_snapshot_discarded'))
-                self.outbox.put_nowait(None)
-        self.sender.join(timeout)
-        self.receiver.join(timeout)
-        return not (self.sender.is_alive() or self.receiver.is_alive())
+            self.cancel.set()
+            try:old=self.outbox.get_nowait()
+            except queue.Empty:old=None
+            if old is not None:self.events.put(('outbox_drop',old[0],0,'shutdown_snapshot_discarded'))
+            if self.sender.is_alive():self.outbox.put_nowait(None)
+        deadline=time.monotonic()+timeout
+        for thread in (self.sender,self.receiver):
+            thread.join(max(0,deadline-time.monotonic()))
+        return not (self.sender.is_alive() or self.receiver.is_alive()) and not self.failed.is_set()
 
 
 def main():
@@ -219,12 +222,20 @@ def main():
     comm_events=0;comm_bytes=0;comm_seconds=0.0;comm_max=0.0;comm_failures=0
     sync_every=int(''.join(c for c in a.method if c.isdigit()) or '1')
     # CPU/Gloo model exchange using bounded send and receive queues.
-    gossip_pg=dist.new_group(ranks=list(range(a.world)),backend='gloo')
+    gossip_pg=dist.new_group(ranks=list(range(a.world)),backend='gloo',timeout=datetime.timedelta(seconds=a.comm_timeout))
+    tcpcfg=tcp_config(enabled=False)
+    tcpmon=None
+    if tcpcfg['enabled']:
+        nodes=json.loads((output/'nodes.json').read_text())['nodes']
+        peers=[n['ip'] for n in nodes if int(n['rank'])!=rank]
+        tcpmon=Monitor(output,rank,os.getpid(),peers,a.port,tcpcfg)
+        tcpmon.start()
     ring=AsyncRing(gossip_pg, sum(p.numel() for p in model.parameters()), rank, a.world, scheduler=scheduler)
 
     def communicate_gossip(step, send=True):
         if ring is None:
             return
+        if ring.failed.is_set():raise RuntimeError('Gossip transport thread failed')
         # Drain completed sends and errors from the background sender.
         while True:
             try:
@@ -351,23 +362,44 @@ def main():
         if a.eval_steps and last_validated!=step:
             validate_checkpoint(step,'final')
         log('run_finished',step,detail=reason)
+        done=output/f'e3_trainer_done_rank{rank}.json'
+        tmp=done.with_suffix('.tmp')
+        tmp.write_text(json.dumps(dict(run_id=os.getenv('E3_RUN_ID',''),rank=rank,completed_epochs=step//len(loader),reason=reason,finished_unix=time.time(),step=step)))
+        tmp.replace(done)
         print(f'[Rank {rank}] Training finished at step={step}; epochs_completed={min(epoch, a.epochs)}; reason={reason}',flush=True)
     except Exception:
         log('run_failed',step,detail=traceback.format_exc()[-1500:]);raise
     finally:
         print(f'[Rank {rank}] Cleanup started; gossip sender active={ring.sender.is_alive() if ring else False}',flush=True)
-        if ring is not None:
-            closed=ring.shutdown(timeout=30)
-            if not closed:
-                print(f'[Rank {rank}] WARNING: Gossip send/receive threads remain active',flush=True)
+        # All ranks stop submitting before sending their sentinel. Keep early
+        # finishers receiving while peers finish training; use unshaped NFS.
+        with ring.outbox_lock:
+            ring.stopping=True
+            ring.cancel.set()
+        deadline=time.monotonic()+(max(30,a.start+a.duration-time.time()) if (output/f'e3_trainer_done_rank{rank}.json').exists() else 0)
+        while not all((output/f'e3_trainer_done_rank{i}.json').exists() for i in range(a.world)) and time.monotonic()<deadline:
+            time.sleep(.2)
+        closed=ring.shutdown(timeout=30)
+        while True:
+            try:kind,version,payload,detail=ring.events.get_nowait()
+            except queue.Empty:break
+            log(kind,version,payload,ring.right,detail)
+        if tcpmon:
+            try:tcpmon.close()
+            except Exception as exc:print(f'TCP MONITOR INCOMPLETE: {exc}',flush=True)
         if resources:resources.close()
         eventfile.close();progress.close();valfile.close()
+        if not closed:
+            # Never run Torch/C++ destructors concurrently with blocked Gloo.
+            print(f'[Rank {rank}] Gossip shutdown incomplete; exiting without process-group destruction',flush=True)
+            os._exit(2)
         scheduler.close()
-        print(f'[Rank {rank}] Destroying process group',flush=True)
-        # Avoid a final blocking barrier on disconnected network.
-        try:
-            dist.destroy_process_group()
-            print(f'[Rank {rank}] Process group destroyed',flush=True)
-        except Exception as exc:
-            print(f'[Rank {rank}] Process group shutdown error: {exc!r}',flush=True)
+        drained=output/f"gossip_drained_rank{rank}"
+        tmp=drained.with_suffix(".tmp");tmp.write_text(os.getenv("E3_RUN_ID",""));tmp.replace(drained)
+        deadline=time.monotonic()+20
+        while not all((output/f"gossip_drained_rank{i}").exists() for i in range(a.world)):
+            if time.monotonic()>=deadline:os._exit(2)
+            time.sleep(.1)
+        dist.destroy_process_group(gossip_pg)
+        dist.destroy_process_group()
 if __name__=='__main__':main()

@@ -1,0 +1,31 @@
+{
+  "return_codes": {
+    "tc_rank0.log": 0,
+    "tc_rank1.log": 0,
+    "tc_rank2.log": 0,
+    "tc_rank3.log": 0,
+    "train_rank0.log": 6,
+    "train_rank1.log": 0,
+    "train_rank2.log": 15,
+    "train_rank3.log": 15
+  },
+  "failures": [
+    "One or more remote processes exited nonzero",
+    "TCP monitor rank 0 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip8_off_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_30dd4ede96_7200s_R01_20261209T100148Z_1796810508270484315/tcp_monitor/monitor_status_rank0.json'",
+    "TCP monitor rank 1 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip8_off_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_30dd4ede96_7200s_R01_20261209T100148Z_1796810508270484315/tcp_monitor/monitor_status_rank1.json'",
+    "TCP monitor rank 2 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip8_off_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_30dd4ede96_7200s_R01_20261209T100148Z_1796810508270484315/tcp_monitor/monitor_status_rank2.json'",
+    "TCP monitor rank 3 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip8_off_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_30dd4ede96_7200s_R01_20261209T100148Z_1796810508270484315/tcp_monitor/monitor_status_rank3.json'",
+    "Nonzero process exits: {'train_rank0.log': 6, 'train_rank2.log': 15, 'train_rank3.log': 15}"
+  ],
+  "shutdown_warnings": [],
+  "training_process_success": false,
+  "completed_epochs_target": false,
+  "trainer_completion": {},
+  "remote_processes_verified_gone": true,
+  "shutdown_grace_s": 300,
+  "wall_end": 1796811570.7855954,
+  "run_id": "46c55b50e9b3",
+  "success": false,
+  "training_completed_early": false,
+  "completion_reason": "duration_or_failure"
+}

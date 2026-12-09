@@ -1,0 +1,22 @@
+{
+  "experiment": "E2",
+  "method": "gossip64",
+  "plots": [
+    "01_train_loss.png",
+    "02_validation_accuracy.png",
+    "03_validation_loss.png",
+    "20_worker_validation.png",
+    "21_worker_validation_loss.png",
+    "22_accuracy_dispersion.png",
+    "23_accuracy_std.png"
+  ],
+  "validation_ranks": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "validation_slots": 254,
+  "complete_validation_slots": 254,
+  "note": "Validation is independently computed for each worker. Means are NOT global model accuracy. Gossip async communication is counted from event logs, not attributed to optimizer steps. GPU/host timestamps are samples; timing instrumentation adds synchronization overhead."
+}

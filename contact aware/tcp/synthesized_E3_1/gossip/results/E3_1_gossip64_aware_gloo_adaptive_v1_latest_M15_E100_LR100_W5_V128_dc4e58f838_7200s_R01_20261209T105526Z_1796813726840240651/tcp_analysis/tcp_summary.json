@@ -1,0 +1,35 @@
+{
+  "scope": "trainer-owned peer TCP candidates, excludes rendezvous port; not verified training-data-only (NCCL/Gloo bootstrap and control may remain)",
+  "rank_statuses": [
+    {
+      "rank": 0,
+      "samples": 6753,
+      "rows": 89245,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.3895716759998322,
+      "max_gap_s": 0.39818582000043534,
+      "complete": true,
+      "scope": "owned established peer sockets excluding master port; bootstrap/control candidates may remain",
+      "local_path": "/tmp/e3-tcp-z9nxihla"
+    }
+  ],
+  "monitor_complete": false,
+  "socket_count": 14,
+  "interval_count": 86558,
+  "missing_sample_intervals": 0,
+  "counter_resets": 0,
+  "totals": {
+    "bytes_sent": 18998407592,
+    "bytes_retrans": 14282948,
+    "bytes_acked": 18984356204,
+    "bytes_received": 11534316108,
+    "data_segs_out": 13122947,
+    "segs_out": 13368874,
+    "total_retrans": 9889
+  },
+  "retx_ratio_pct": 0.07517971140915188,
+  "recovery_count": 0,
+  "round_count": 1183,
+  "note": "Observed interval deltas only; boundary intervals, socket closure and failed samples can omit bytes. Round totals are conservative; no per-event timing. nstat is namespace-wide."
+}

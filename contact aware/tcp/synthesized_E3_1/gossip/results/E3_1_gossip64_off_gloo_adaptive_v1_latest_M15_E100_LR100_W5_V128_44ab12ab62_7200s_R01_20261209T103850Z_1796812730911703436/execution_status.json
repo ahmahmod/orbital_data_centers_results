@@ -1,0 +1,29 @@
+{
+  "return_codes": {
+    "tc_rank0.log": 0,
+    "tc_rank1.log": 0,
+    "tc_rank2.log": 0,
+    "tc_rank3.log": 0,
+    "train_rank0.log": 0,
+    "train_rank1.log": 0,
+    "train_rank2.log": 0,
+    "train_rank3.log": 0
+  },
+  "failures": [
+    "TCP monitor rank 0 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip64_off_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_44ab12ab62_7200s_R01_20261209T103850Z_1796812730911703436/tcp_monitor/monitor_status_rank0.json'",
+    "TCP monitor rank 1 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip64_off_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_44ab12ab62_7200s_R01_20261209T103850Z_1796812730911703436/tcp_monitor/monitor_status_rank1.json'",
+    "TCP monitor rank 2 incomplete: {'rank': 2, 'samples': 7612, 'rows': 103828, 'empty': 0, 'errors': [\"Command '['ss', '-tinpoeOH', 'state', 'established']' timed out after 4 seconds\"], 'max_query_s': 0.3657355450000068, 'max_gap_s': 4.199015837999923, 'complete': False, 'error_count': 1, 'scope': 'owned established peer sockets excluding master port; bootstrap/control candidates may remain', 'local_path': '/tmp/e3-tcp-40o0yffi'}",
+    "TCP monitor rank 3 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip64_off_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_44ab12ab62_7200s_R01_20261209T103850Z_1796812730911703436/tcp_monitor/monitor_status_rank3.json'"
+  ],
+  "shutdown_warnings": [],
+  "training_process_success": true,
+  "completed_epochs_target": true,
+  "trainer_completion": {},
+  "remote_processes_verified_gone": true,
+  "shutdown_grace_s": 300,
+  "wall_end": 1796813714.4276628,
+  "run_id": "35c344113b30",
+  "success": false,
+  "training_completed_early": true,
+  "completion_reason": "epochs_completed"
+}

@@ -1,0 +1,15 @@
+{
+  "rank": 2,
+  "samples": 7612,
+  "rows": 103828,
+  "empty": 0,
+  "errors": [
+    "Command '['ss', '-tinpoeOH', 'state', 'established']' timed out after 4 seconds"
+  ],
+  "max_query_s": 0.3657355450000068,
+  "max_gap_s": 4.199015837999923,
+  "complete": false,
+  "error_count": 1,
+  "scope": "owned established peer sockets excluding master port; bootstrap/control candidates may remain",
+  "local_path": "/tmp/e3-tcp-40o0yffi"
+}

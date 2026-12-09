@@ -1,0 +1,103 @@
+{
+  "method": "gossip64",
+  "schedule_mode": "off",
+  "sync_transport": "native_gloo",
+  "measurement_horizon_censored": true,
+  "gossip_snapshot_metrics": {
+    "submitted_snapshots": 2200,
+    "skipped_busy_snapshots": 0,
+    "sender_queue_drops": 911,
+    "receiver_queue_drops": 0,
+    "applied_snapshots": 1279,
+    "completed_snapshot_sends": 1281,
+    "note": "Host-side completed sends are distinct from received or applied model snapshots."
+  },
+  "run_success": false,
+  "failure_reasons": [
+    "TCP monitor rank 0 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip64_off_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_44ab12ab62_7200s_R01_20261209T103850Z_1796812730911703436/tcp_monitor/monitor_status_rank0.json'",
+    "TCP monitor rank 1 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip64_off_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_44ab12ab62_7200s_R01_20261209T103850Z_1796812730911703436/tcp_monitor/monitor_status_rank1.json'",
+    "TCP monitor rank 2 incomplete: {'rank': 2, 'samples': 7612, 'rows': 103828, 'empty': 0, 'errors': [\"Command '['ss', '-tinpoeOH', 'state', 'established']' timed out after 4 seconds\"], 'max_query_s': 0.3657355450000068, 'max_gap_s': 4.199015837999923, 'complete': False, 'error_count': 1, 'scope': 'owned established peer sockets excluding master port; bootstrap/control candidates may remain', 'local_path': '/tmp/e3-tcp-40o0yffi'}",
+    "TCP monitor rank 3 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip64_off_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_44ab12ab62_7200s_R01_20261209T103850Z_1796812730911703436/tcp_monitor/monitor_status_rank3.json'"
+  ],
+  "trace_sha256": "15232626b76f2583deefb1e07ad4f8595aa141c3ccf4e02ea84a74faa5d48359",
+  "start_unix": 1796812928.7264109,
+  "duration_s": 7200.0,
+  "operation_count": 1285,
+  "operation_started_count": 1285,
+  "training_communication_count": 1285,
+  "training_communication_completed": 1281,
+  "validation_barrier_operation_count": 0,
+  "operation_completed_count": 1281,
+  "scheduled_outage_exposed_count": 4,
+  "scheduled_outage_exposure_rate": 0.0031128404669260703,
+  "transport_outage_exposed_count": 2,
+  "transport_outage_exposure_rate": 0.00156128024980484,
+  "transport_outage_attempted_count": 1281,
+  "transport_exposure_note": "Completed operation interval overlap on verified NCCL ring/ACK edges or Gloo peer data/ACK edges; risk not failure.",
+  "observed_failures": 0,
+  "observed_timeout_events": 0,
+  "nccl_watchdog_timeout_rank_sequences": 0,
+  "timeout_count_note": "Lower bound: maximum of event-log timeout count and distinct NCCL watchdog rank/sequence reports; avoids counting duplicated logs twice.",
+  "training_process_success": true,
+  "completed_epochs_target": true,
+  "total_explicit_deferral_s": 0,
+  "total_rendezvous_wait_s": 0.0010747909545898438,
+  "completed_logical_bytes": 57491961492.0,
+  "logical_bytes_to_target": {
+    "50": 47034797536.0,
+    "60": 55292815424.0,
+    "70": 57491961492.0
+  },
+  "actual_H_median": 64,
+  "actual_H_range": [
+    64,
+    64
+  ],
+  "useful_contact_utilization": null,
+  "useful_contact_utilization_note": "Requires observed attributable on-wire bytes and per-link applied capacity; E2 logical collective sizes are not on-wire volume.",
+  "successful_transmission_count": 1281,
+  "observed_tcp_bytes": null,
+  "observed_tcp_bytes_note": "No validated per-flow TCP aggregation in this summary; see E2 socket monitoring",
+  "per_rank_nic_counters": [
+    {
+      "rank": 0,
+      "nic_tx_delta_bytes": 22864681715.0,
+      "nic_rx_delta_bytes": 14253087656.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 1,
+      "nic_tx_delta_bytes": 12349823360.0,
+      "nic_rx_delta_bytes": 22826340469.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 2,
+      "nic_tx_delta_bytes": 10912640018.0,
+      "nic_rx_delta_bytes": 12315875631.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 3,
+      "nic_tx_delta_bytes": 14255330367.0,
+      "nic_rx_delta_bytes": 10867315072.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    }
+  ],
+  "time_to_accuracy_s": {
+    "50": 324.1880581378937,
+    "60": 489.0401999950409,
+    "70": 597.0602505207062
+  },
+  "validation_scope": "four_rank_exact_step_in_horizon",
+  "final_observed_accuracy": 0.7457,
+  "final_validation_elapsed_s": 721.2713820934296,
+  "total_logged_optimizer_steps": 140800,
+  "local_steps_during_union_outages": 72776,
+  "message_staleness_s_median": 0.19711947441101074,
+  "message_staleness_s_p95": 0.563650369644165,
+  "communication_blocked_s_note": "E2 ready->complete is NOT pure communication idle; E3 deferral is separately recorded",
+  "interruption_note": "Exposed to scheduled outage is a timestamp overlap risk, NOT a confirmed failed collective.",
+  "recovery_note": "Post-outage first completed rank-level communication; missing observations are censored",
+  "scheduler_latency_note": "Peer deferral and NCCL coordination waits are logged separately"
+}

@@ -1,0 +1,28 @@
+{
+  "return_codes": {
+    "tc_rank0.log": 0,
+    "tc_rank1.log": 0,
+    "tc_rank2.log": 0,
+    "tc_rank3.log": 0,
+    "train_rank0.log": 0,
+    "train_rank1.log": 0,
+    "train_rank2.log": 0,
+    "train_rank3.log": 0
+  },
+  "failures": [
+    "TCP monitor rank 0 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip8_aware_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_228a1010b6_7200s_R01_20261209T101942Z_1796811582635953300/tcp_monitor/monitor_status_rank0.json'",
+    "TCP monitor rank 2 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip8_aware_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_228a1010b6_7200s_R01_20261209T101942Z_1796811582635953300/tcp_monitor/monitor_status_rank2.json'",
+    "TCP monitor rank 3 incomplete: [Errno 2] No such file or directory: '/home/amahmod/experiments_grid/contact_aware_sched/synthesized_E3_1/gossip/results/E3_1_gossip8_aware_gloo_adaptive_v1_latest_M15_E100_LR100_W5_V128_228a1010b6_7200s_R01_20261209T101942Z_1796811582635953300/tcp_monitor/monitor_status_rank3.json'"
+  ],
+  "shutdown_warnings": [],
+  "training_process_success": true,
+  "completed_epochs_target": true,
+  "trainer_completion": {},
+  "remote_processes_verified_gone": true,
+  "shutdown_grace_s": 300,
+  "wall_end": 1796812715.338007,
+  "run_id": "0a1d499d8887",
+  "success": false,
+  "training_completed_early": true,
+  "completion_reason": "epochs_completed"
+}

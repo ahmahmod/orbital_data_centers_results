@@ -100,6 +100,7 @@ class ContactScheduler(_Base):
             safety_margin_s=self.gloo_margin,rendezvous_mode='none')
         deferred=False
         while True:
+            if getattr(self,"cancel_event",None) is not None and self.cancel_event.is_set():return False,opid
             now=time.time()
             slot=self.next_slot(peer,bytes_,now)
             if slot is None or now>=self.end:
@@ -154,3 +155,4 @@ class ContactScheduler(_Base):
         self.record(comm_id=opid,current_step=fields['current_step'],peer_rank=peer,
             scheduler_action='gloo_observation',logical_bytes=bytes_,comm_blocked_s=elapsed,
             note=f'within_contact={int(now<=end)};observed_send_s={elapsed:.6f}')
+
