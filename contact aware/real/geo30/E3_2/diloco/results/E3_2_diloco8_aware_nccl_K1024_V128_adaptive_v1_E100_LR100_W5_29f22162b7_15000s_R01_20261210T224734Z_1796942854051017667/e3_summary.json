@@ -1,0 +1,157 @@
+{
+  "method": "diloco8",
+  "schedule_mode": "aware",
+  "sync_transport": "native_nccl",
+  "measurement_horizon_censored": true,
+  "gossip_snapshot_metrics": null,
+  "run_success": true,
+  "failure_reasons": [],
+  "trace_sha256": "9eb65b7e382fca948a2d8a89887094e8395cc903d8243c69f9e52d75d61cc0f2",
+  "start_unix": 1796943105.4968083,
+  "duration_s": 15000.0,
+  "operation_count": 17600,
+  "operation_started_count": 17600,
+  "training_communication_count": 17600,
+  "training_communication_completed": 17600,
+  "validation_barrier_operation_count": 0,
+  "operation_completed_count": 17600,
+  "scheduled_outage_exposed_count": 8,
+  "scheduled_outage_exposure_rate": 0.00045454545454545455,
+  "transport_outage_exposed_count": 0,
+  "transport_outage_exposure_rate": 0.0,
+  "transport_outage_attempted_count": 17600,
+  "transport_exposure_note": "Completed operation interval overlap on verified NCCL ring/ACK edges or Gloo peer data/ACK edges; risk not failure.",
+  "observed_failures": 0,
+  "observed_timeout_events": 0,
+  "nccl_watchdog_timeout_rank_sequences": 0,
+  "timeout_count_note": "Lower bound: maximum of event-log timeout count and distinct NCCL watchdog rank/sequence reports; avoids counting duplicated logs twice.",
+  "training_process_success": true,
+  "tcp_monitor_complete": true,
+  "measurement_success": true,
+  "tcp_monitor_failures": [],
+  "completed_epochs_target": true,
+  "total_explicit_deferral_s": 23949.578829162492,
+  "total_rendezvous_wait_s": 610.7466710873705,
+  "completed_logical_bytes": 789897292800.0,
+  "logical_bytes_to_target": {
+    "50": 468193668096.0,
+    "60": 588832527360.0,
+    "70": 697981971456.0
+  },
+  "actual_H_median": 8.0,
+  "actual_H_range": [
+    8,
+    8
+  ],
+  "useful_contact_utilization": null,
+  "useful_contact_utilization_note": "Requires observed attributable on-wire bytes and per-link applied capacity; E2 logical collective sizes are not on-wire volume.",
+  "successful_transmission_count": 17600,
+  "observed_tcp_bytes": null,
+  "observed_tcp_bytes_note": "No validated per-flow TCP aggregation in this summary; see E2 socket monitoring",
+  "per_rank_nic_counters": [
+    {
+      "rank": 0,
+      "nic_tx_delta_bytes": 471806406059.0,
+      "nic_rx_delta_bytes": 310697847516.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 1,
+      "nic_tx_delta_bytes": 472076048168.0,
+      "nic_rx_delta_bytes": 310744905211.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 2,
+      "nic_tx_delta_bytes": 474338039753.0,
+      "nic_rx_delta_bytes": 310762388436.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    },
+    {
+      "rank": 3,
+      "nic_tx_delta_bytes": 474806324313.0,
+      "nic_rx_delta_bytes": 310745150407.0,
+      "note": "node-global NIC counters; not attributable to training process"
+    }
+  ],
+  "time_to_accuracy_s": {
+    "50": 5988.108985424042,
+    "60": 6483.613058805466,
+    "70": 8957.20084810257
+  },
+  "validation_scope": "four_rank_exact_step_in_horizon",
+  "final_observed_accuracy": 0.72995,
+  "final_validation_elapsed_s": 9336.268114328384,
+  "total_logged_optimizer_steps": 140800,
+  "local_steps_during_union_outages": 0,
+  "local_steps_during_union_outages_note": "Communication-relevant outages (ring/ACK edges; Gossip peer pair). Legacy any-link union in local_steps_during_any_link_outage.",
+  "local_steps_during_any_link_outage": 1641,
+  "adaptive_control": null,
+  "excluded_local_phase_validations": [],
+  "adaptive_control_metrics": {
+    "mean_rank_compute_s": 474.1219667833989,
+    "mean_rank_gate_wait_s": 6140.466895525526,
+    "mean_rank_sync_s": 2572.7653152927624,
+    "mean_rank_intra_sync_s": 0.0,
+    "mean_rank_validation_s": 107.87679239526824,
+    "compute_fraction_of_active_span": 0.050785150297848206,
+    "gate_wait_fraction_of_active_span": 0.6577306225458979,
+    "optimizer_steps_in_comm_outage": 0,
+    "fraction_of_steps_in_comm_outage": 0.0,
+    "comm_outage_s": 10029.37199997902,
+    "comm_contact_s": 4970.628000020981,
+    "global_syncs_per_rank": 4400.0,
+    "intra_plane_syncs_per_rank": 0.0,
+    "defer_local_decisions": 0,
+    "effective_global_H": {
+      "n": 4400,
+      "median": 8.0,
+      "p95": 8.0,
+      "max": 8.0,
+      "mean": 8.0
+    },
+    "global_sync_gap_s": {
+      "n": 4399,
+      "median": 0.691638708114624,
+      "p95": 1.2466585636138916,
+      "max": 2024.3709037303925,
+      "mean": 2.1216671969246175
+    },
+    "relative_client_drift": {
+      "n": 17600,
+      "median": 1.1901822616815076,
+      "p95": 1.6738034970175417,
+      "max": 1.9993067198734746,
+      "mean": 1.2549191242317992
+    },
+    "global_comm_s": {
+      "n": 17600,
+      "median": 0.5754568914999254,
+      "p95": 0.6206239829989499,
+      "max": 1.869519310999749,
+      "mean": 0.5818746028182918
+    },
+    "contact_windows_total": 6,
+    "contact_windows_with_global_sync": 4,
+    "accuracy_at_horizon_pct": {
+      "25": 0.48405,
+      "50": 0.6031,
+      "75": 0.72995,
+      "100": 0.72995
+    },
+    "accuracy_time_area_normalized": 0.5743870934205597,
+    "gpu_energy_j_total": 1783777.6600244713,
+    "gpu_energy_j_to_target": {
+      "50": 1077725.4423118783,
+      "60": 1312762.6532543218,
+      "70": 1605745.9772475683
+    },
+    "note": "compute_s=h2d+forward+backward+optimizer (DDP excludes backward, which overlaps NCCL); gate_wait_s=time blocked in contact admission; energy integrates sampled GPU power."
+  },
+  "message_staleness_s_median": null,
+  "message_staleness_s_p95": null,
+  "communication_blocked_s_note": "E2 ready->complete is NOT pure communication idle; E3 deferral is separately recorded",
+  "interruption_note": "Exposed to scheduled outage is a timestamp overlap risk, NOT a confirmed failed collective.",
+  "recovery_note": "Post-outage first completed rank-level communication; missing observations are censored",
+  "scheduler_latency_note": "Peer deferral and NCCL coordination waits are logged separately"
+}

@@ -1,0 +1,132 @@
+{
+  "return_codes": {
+    "train_rank0.log": 0,
+    "train_rank1.log": 0,
+    "train_rank2.log": 0,
+    "train_rank3.log": 0,
+    "tc_rank0.log": 0,
+    "tc_rank1.log": 0,
+    "tc_rank2.log": 0,
+    "tc_rank3.log": 0
+  },
+  "failures": [],
+  "shutdown_warnings": [],
+  "training_process_success": true,
+  "training_shutdown_success": true,
+  "tcp_monitor_complete": true,
+  "tcp_monitor_failures": [],
+  "tcp_monitor_statuses": [
+    {
+      "rank": 0,
+      "samples": 80587,
+      "rows": 990596,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.550768329998391,
+      "max_gap_s": 2.1594165839997004,
+      "complete": true,
+      "byte_counter_rows": 507074,
+      "attempts": 80587,
+      "local_path": "/tmp/e3-tcp-6fhuw1l4",
+      "scope": "owned established peer sockets excluding master port",
+      "updated_unix": 1796961541.7783303,
+      "finalized": true
+    },
+    {
+      "rank": 1,
+      "samples": 81039,
+      "rows": 995685,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.38163757100119255,
+      "max_gap_s": 2.1637268889971892,
+      "complete": true,
+      "byte_counter_rows": 509451,
+      "attempts": 81039,
+      "local_path": "/tmp/e3-tcp-_hxdx0fi",
+      "scope": "owned established peer sockets excluding master port",
+      "updated_unix": 1796961541.269814,
+      "finalized": true
+    },
+    {
+      "rank": 2,
+      "samples": 83011,
+      "rows": 1017494,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.07613210499766865,
+      "max_gap_s": 2.341436466998857,
+      "complete": true,
+      "byte_counter_rows": 519428,
+      "attempts": 83011,
+      "local_path": "/tmp/e3-tcp-qlc63ctn",
+      "scope": "owned established peer sockets excluding master port",
+      "updated_unix": 1796961541.2909236,
+      "finalized": true
+    },
+    {
+      "rank": 3,
+      "samples": 82983,
+      "rows": 1020327,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.0807960970014392,
+      "max_gap_s": 2.1631365249995724,
+      "complete": true,
+      "byte_counter_rows": 522429,
+      "attempts": 82983,
+      "local_path": "/tmp/e3-tcp-zpx5_wyn",
+      "scope": "owned established peer sockets excluding master port",
+      "updated_unix": 1796961541.3764594,
+      "finalized": true
+    }
+  ],
+  "measurement_success": true,
+  "completed_epochs_target": true,
+  "trainer_completion": {
+    "0": {
+      "run_id": "953ae9bd7e8c",
+      "rank": 0,
+      "step": 35200,
+      "completed_epochs": 100,
+      "outer_round": 550,
+      "reason": "epochs_completed",
+      "finished_unix": 1796961542.0816226
+    },
+    "1": {
+      "run_id": "953ae9bd7e8c",
+      "rank": 1,
+      "step": 35200,
+      "completed_epochs": 100,
+      "outer_round": 550,
+      "reason": "epochs_completed",
+      "finished_unix": 1796961541.920065
+    },
+    "2": {
+      "run_id": "953ae9bd7e8c",
+      "rank": 2,
+      "step": 35200,
+      "completed_epochs": 100,
+      "outer_round": 550,
+      "reason": "epochs_completed",
+      "finished_unix": 1796961542.1130748
+    },
+    "3": {
+      "run_id": "953ae9bd7e8c",
+      "rank": 3,
+      "step": 35200,
+      "completed_epochs": 100,
+      "outer_round": 550,
+      "reason": "epochs_completed",
+      "finished_unix": 1796961542.1099844
+    }
+  },
+  "remote_processes_verified_gone": true,
+  "shutdown_grace_s": 300,
+  "wall_end": 1796961582.148802,
+  "run_id": "953ae9bd7e8c",
+  "success": true,
+  "tcp_retries2_restored": true,
+  "training_completed_early": true,
+  "completion_reason": "epochs_completed"
+}

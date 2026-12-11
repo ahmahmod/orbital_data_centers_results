@@ -1,0 +1,20 @@
+{
+  "set": "set1",
+  "description": "Current orbital geometry reference",
+  "source": "ODCBench-C01-raw-geometry",
+  "provenance": "ODCBench raw orbital geometry feasible contacts; NOT a globally terminal-constrained schedule",
+  "duration_hours": 3,
+  "workers_rank_order": [
+    "SAT-000-009",
+    "SAT-000-010",
+    "SAT-007-029",
+    "SAT-007-028"
+  ],
+  "assumed_rate_bps": 1000000000,
+  "ring_availability_pct": 31.986009259259273,
+  "ring_windows": 4,
+  "ring_max_outage_s": 2005.874,
+  "all_pairs_availability_pct": 30.56823148148149,
+  "all_pairs_windows": 4,
+  "all_pairs_max_outage_s": 2044.154
+}

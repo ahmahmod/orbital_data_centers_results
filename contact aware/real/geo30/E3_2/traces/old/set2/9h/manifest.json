@@ -1,0 +1,20 @@
+{
+  "set": "set2",
+  "description": "Alternative A — more frequent ring contacts",
+  "source": "near30_more_ring_contacts",
+  "provenance": "ODCBench raw orbital geometry feasible contacts; NOT a globally terminal-constrained schedule",
+  "duration_hours": 9,
+  "workers_rank_order": [
+    "SAT-000-012",
+    "SAT-014-020",
+    "SAT-011-024",
+    "SAT-014-021"
+  ],
+  "assumed_rate_bps": 1000000000,
+  "ring_availability_pct": 28.653302469135795,
+  "ring_windows": 23,
+  "ring_max_outage_s": 1840.6970000000001,
+  "all_pairs_availability_pct": 22.65990123456792,
+  "all_pairs_windows": 12,
+  "all_pairs_max_outage_s": 2226.4259999999995
+}

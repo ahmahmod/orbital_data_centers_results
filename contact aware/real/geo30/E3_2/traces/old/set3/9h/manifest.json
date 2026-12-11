@@ -1,0 +1,20 @@
+{
+  "set": "set3",
+  "description": "Alternative B — increased all-pairs availability",
+  "source": "near30_more_mesh_available",
+  "provenance": "ODCBench raw orbital geometry feasible contacts; NOT a globally terminal-constrained schedule",
+  "duration_hours": 9,
+  "workers_rank_order": [
+    "SAT-006-025",
+    "SAT-008-021",
+    "SAT-013-015",
+    "SAT-009-022"
+  ],
+  "assumed_rate_bps": 1000000000,
+  "ring_availability_pct": 38.081175925925955,
+  "ring_windows": 23,
+  "ring_max_outage_s": 1604.3159999999998,
+  "all_pairs_availability_pct": 30.128314814814825,
+  "all_pairs_windows": 12,
+  "all_pairs_max_outage_s": 2047.7600000000002
+}

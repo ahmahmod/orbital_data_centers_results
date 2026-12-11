@@ -1,0 +1,345 @@
+{
+  "schema_version": "1.0",
+  "plan_id": "fq23",
+  "source_type": "orbital_geometric_potential_not_terminal_scheduled",
+  "source_tool": "ODCBench",
+  "source_plan": "w30-550.grid.k4.r3500@1g.1d",
+  "source_csv": "directed_trace_geometric.csv",
+  "source_git_blob_sha": "ca880f8046902f6e30aa6fb76023aca4aed091dc",
+  "reference_duration_s": 86400,
+  "trace_format": [
+    "scenario_id",
+    "src",
+    "dst",
+    "t_start_s",
+    "t_end_s",
+    "available",
+    "rate_bps",
+    "prop_delay_ms"
+  ],
+  "worker_mapping": {
+    "0": "SAT-000-009",
+    "1": "SAT-003-006",
+    "2": "SAT-011-023",
+    "3": "SAT-012-021"
+  },
+  "ring_order": [
+    "SAT-000-009",
+    "SAT-003-006",
+    "SAT-011-023",
+    "SAT-012-021"
+  ],
+  "ring_directed_edges": [
+    [
+      "SAT-000-009",
+      "SAT-003-006"
+    ],
+    [
+      "SAT-003-006",
+      "SAT-000-009"
+    ],
+    [
+      "SAT-003-006",
+      "SAT-011-023"
+    ],
+    [
+      "SAT-011-023",
+      "SAT-003-006"
+    ],
+    [
+      "SAT-011-023",
+      "SAT-012-021"
+    ],
+    [
+      "SAT-012-021",
+      "SAT-011-023"
+    ],
+    [
+      "SAT-012-021",
+      "SAT-000-009"
+    ],
+    [
+      "SAT-000-009",
+      "SAT-012-021"
+    ]
+  ],
+  "pair_count": 12,
+  "trace_row_count": 612,
+  "nominal_rate_when_up_bps": 1000000000,
+  "connectivity": {
+    "day": {
+      "ring": {
+        "availability_pct": 22.42,
+        "outage_pct": 77.58,
+        "contact_windows": 60,
+        "outage_windows": 61,
+        "contact_median_s": 322.853,
+        "outage_median_s": 992.949,
+        "contact_max_s": 322.854,
+        "outage_max_s": 2014.595,
+        "total_connected_s": 19371.192
+      },
+      "all_pairs": {
+        "availability_pct": 6.714,
+        "outage_pct": 93.286,
+        "contact_windows": 60,
+        "outage_windows": 61,
+        "contact_median_s": 96.678,
+        "outage_median_s": 1219.125,
+        "contact_max_s": 96.679,
+        "outage_max_s": 2466.945,
+        "total_connected_s": 5800.676
+      }
+    },
+    "horizons": {
+      "3h": {
+        "ring": {
+          "availability_pct": 23.915,
+          "outage_pct": 76.085,
+          "contact_windows": 8,
+          "outage_windows": 9,
+          "contact_median_s": 322.853,
+          "outage_median_s": 343.658,
+          "contact_max_s": 322.854,
+          "outage_max_s": 2014.594,
+          "total_connected_s": 2582.825
+        },
+        "all_pairs": {
+          "availability_pct": 7.161,
+          "outage_pct": 92.839,
+          "contact_windows": 8,
+          "outage_windows": 9,
+          "contact_median_s": 96.678,
+          "outage_median_s": 569.834,
+          "contact_max_s": 96.678,
+          "outage_max_s": 2466.944,
+          "total_connected_s": 773.424
+        }
+      },
+      "6h": {
+        "ring": {
+          "availability_pct": 22.42,
+          "outage_pct": 77.58,
+          "contact_windows": 15,
+          "outage_windows": 16,
+          "contact_median_s": 322.853,
+          "outage_median_s": 601.073,
+          "contact_max_s": 322.854,
+          "outage_max_s": 2014.594,
+          "total_connected_s": 4842.797
+        },
+        "all_pairs": {
+          "availability_pct": 6.714,
+          "outage_pct": 93.286,
+          "contact_windows": 15,
+          "outage_windows": 16,
+          "contact_median_s": 96.678,
+          "outage_median_s": 714.161,
+          "contact_max_s": 96.678,
+          "outage_max_s": 2466.945,
+          "total_connected_s": 1450.169
+        }
+      },
+      "9h": {
+        "ring": {
+          "availability_pct": 21.922,
+          "outage_pct": 78.078,
+          "contact_windows": 22,
+          "outage_windows": 23,
+          "contact_median_s": 322.853,
+          "outage_median_s": 992.949,
+          "contact_max_s": 322.854,
+          "outage_max_s": 2014.594,
+          "total_connected_s": 7102.769
+        },
+        "all_pairs": {
+          "availability_pct": 6.565,
+          "outage_pct": 93.435,
+          "contact_windows": 22,
+          "outage_windows": 23,
+          "contact_median_s": 96.678,
+          "outage_median_s": 1219.125,
+          "contact_max_s": 96.678,
+          "outage_max_s": 2466.945,
+          "total_connected_s": 2126.915
+        }
+      },
+      "24h": {
+        "ring": {
+          "availability_pct": 22.42,
+          "outage_pct": 77.58,
+          "contact_windows": 60,
+          "outage_windows": 61,
+          "contact_median_s": 322.853,
+          "outage_median_s": 992.949,
+          "contact_max_s": 322.854,
+          "outage_max_s": 2014.595,
+          "total_connected_s": 19371.192
+        },
+        "all_pairs": {
+          "availability_pct": 6.714,
+          "outage_pct": 93.286,
+          "contact_windows": 60,
+          "outage_windows": 61,
+          "contact_median_s": 96.678,
+          "outage_median_s": 1219.125,
+          "contact_max_s": 96.679,
+          "outage_max_s": 2466.945,
+          "total_connected_s": 5800.676
+        }
+      }
+    }
+  },
+  "per_directed_link": {
+    "SAT-000-009 -> SAT-003-006": {
+      "availability_pct": 92.736,
+      "outage_pct": 7.264,
+      "contact_windows": 31,
+      "outage_windows": 30,
+      "contact_median_s": 2660.3,
+      "outage_median_s": 209.196,
+      "contact_max_s": 2660.3,
+      "outage_max_s": 209.198,
+      "total_connected_s": 80124.105,
+      "segment_count": 61
+    },
+    "SAT-000-009 -> SAT-011-023": {
+      "availability_pct": 29.919,
+      "outage_pct": 70.081,
+      "contact_windows": 30,
+      "outage_windows": 31,
+      "contact_median_s": 861.672,
+      "outage_median_s": 2007.825,
+      "contact_max_s": 861.673,
+      "outage_max_s": 2007.825,
+      "total_connected_s": 25850.154,
+      "segment_count": 61
+    },
+    "SAT-000-009 -> SAT-012-021": {
+      "availability_pct": 32.673,
+      "outage_pct": 67.327,
+      "contact_windows": 30,
+      "outage_windows": 31,
+      "contact_median_s": 940.988,
+      "outage_median_s": 1928.509,
+      "contact_max_s": 940.989,
+      "outage_max_s": 1928.509,
+      "total_connected_s": 28229.634,
+      "segment_count": 61
+    },
+    "SAT-003-006 -> SAT-000-009": {
+      "availability_pct": 92.736,
+      "outage_pct": 7.264,
+      "contact_windows": 31,
+      "outage_windows": 30,
+      "contact_median_s": 2660.3,
+      "outage_median_s": 209.196,
+      "contact_max_s": 2660.3,
+      "outage_max_s": 209.198,
+      "total_connected_s": 80124.105,
+      "segment_count": 61
+    },
+    "SAT-003-006 -> SAT-011-023": {
+      "availability_pct": 32.673,
+      "outage_pct": 67.327,
+      "contact_windows": 30,
+      "outage_windows": 31,
+      "contact_median_s": 940.988,
+      "outage_median_s": 1928.509,
+      "contact_max_s": 940.989,
+      "outage_max_s": 1928.509,
+      "total_connected_s": 28229.633,
+      "segment_count": 61
+    },
+    "SAT-003-006 -> SAT-012-021": {
+      "availability_pct": 29.919,
+      "outage_pct": 70.081,
+      "contact_windows": 30,
+      "outage_windows": 31,
+      "contact_median_s": 861.672,
+      "outage_median_s": 2007.825,
+      "contact_max_s": 861.673,
+      "outage_max_s": 2007.825,
+      "total_connected_s": 25850.155,
+      "segment_count": 61
+    },
+    "SAT-011-023 -> SAT-000-009": {
+      "availability_pct": 29.919,
+      "outage_pct": 70.081,
+      "contact_windows": 30,
+      "outage_windows": 31,
+      "contact_median_s": 861.672,
+      "outage_median_s": 2007.825,
+      "contact_max_s": 861.673,
+      "outage_max_s": 2007.825,
+      "total_connected_s": 25850.154,
+      "segment_count": 61
+    },
+    "SAT-011-023 -> SAT-003-006": {
+      "availability_pct": 32.673,
+      "outage_pct": 67.327,
+      "contact_windows": 30,
+      "outage_windows": 31,
+      "contact_median_s": 940.988,
+      "outage_median_s": 1928.509,
+      "contact_max_s": 940.989,
+      "outage_max_s": 1928.509,
+      "total_connected_s": 28229.633,
+      "segment_count": 61
+    },
+    "SAT-011-023 -> SAT-012-021": {
+      "availability_pct": 100,
+      "outage_pct": 0,
+      "contact_windows": 1,
+      "outage_windows": 0,
+      "contact_median_s": 86400,
+      "outage_median_s": null,
+      "contact_max_s": 86400,
+      "outage_max_s": 0,
+      "total_connected_s": 86400,
+      "segment_count": 1
+    },
+    "SAT-012-021 -> SAT-000-009": {
+      "availability_pct": 32.673,
+      "outage_pct": 67.327,
+      "contact_windows": 30,
+      "outage_windows": 31,
+      "contact_median_s": 940.988,
+      "outage_median_s": 1928.509,
+      "contact_max_s": 940.989,
+      "outage_max_s": 1928.509,
+      "total_connected_s": 28229.634,
+      "segment_count": 61
+    },
+    "SAT-012-021 -> SAT-003-006": {
+      "availability_pct": 29.919,
+      "outage_pct": 70.081,
+      "contact_windows": 30,
+      "outage_windows": 31,
+      "contact_median_s": 861.672,
+      "outage_median_s": 2007.825,
+      "contact_max_s": 861.673,
+      "outage_max_s": 2007.825,
+      "total_connected_s": 25850.155,
+      "segment_count": 61
+    },
+    "SAT-012-021 -> SAT-011-023": {
+      "availability_pct": 100,
+      "outage_pct": 0,
+      "contact_windows": 1,
+      "outage_windows": 0,
+      "contact_median_s": 86400,
+      "outage_median_s": null,
+      "contact_max_s": 86400,
+      "outage_max_s": 0,
+      "total_connected_s": 86400,
+      "segment_count": 1
+    }
+  },
+  "notes": [
+    "This trace represents geometrically feasible links, NOT a CPD FCP or +grid terminal-constrained designed allocation.",
+    "Ring availability requires simultaneous availability of all eight directed ring connections.",
+    "All-pairs availability requires all twelve directed worker-to-worker connections.",
+    "Contact windows, including horizon boundaries, recomputed from directed trace intervals."
+  ]
+}
