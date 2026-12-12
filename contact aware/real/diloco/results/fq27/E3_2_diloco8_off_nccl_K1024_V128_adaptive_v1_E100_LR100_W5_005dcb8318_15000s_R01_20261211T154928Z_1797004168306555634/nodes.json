@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "rank": 0,
+      "host": "graffiti-2.nancy.grid5000.fr",
+      "ip": "172.16.64.2",
+      "iface": "ens4f0",
+      "gpu_class": "allocated NVIDIA GPU",
+      "sat": "SAT-000-009"
+    },
+    {
+      "rank": 1,
+      "host": "graffiti-3.nancy.grid5000.fr",
+      "ip": "172.16.64.3",
+      "iface": "ens4f0",
+      "gpu_class": "allocated NVIDIA GPU",
+      "sat": "SAT-003-005"
+    },
+    {
+      "rank": 2,
+      "host": "graffiti-5.nancy.grid5000.fr",
+      "ip": "172.16.64.5",
+      "iface": "ens4f0",
+      "gpu_class": "allocated NVIDIA GPU",
+      "sat": "SAT-010-025"
+    },
+    {
+      "rank": 3,
+      "host": "graffiti-6.nancy.grid5000.fr",
+      "ip": "172.16.64.6",
+      "iface": "ens4f0",
+      "gpu_class": "allocated NVIDIA GPU",
+      "sat": "SAT-003-006"
+    }
+  ],
+  "oar_job_id": "7140120",
+  "site": "nancy",
+  "vlan_id": null,
+  "network_mode": "selective_tc"
+}
