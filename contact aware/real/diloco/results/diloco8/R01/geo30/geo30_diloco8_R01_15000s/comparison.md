@@ -1,0 +1,42 @@
+| metric | diloco8 off | diloco8 aware | diloco8 aware+HIER64 | diloco8 aware+AH512 | diloco8 aware+AH512+HIER64 |
+|---|---|---|---|---|---|
+| run_success | True | True | True | True | True |
+| final_accuracy | 0.7345 | 0.7299 | 0.7437 | 0.7369 | 0.7485 |
+| tta_50_s | 6020 | 5988 | 669.4 | 5742 | 542.6 |
+| tta_60_s | 6499 | 6484 | 3661 | 6413 | 3643 |
+| tta_70_s | 9048 | 8957 | 6267 | 8830 | 6224 |
+| acc_at_25pct | 0.4285 | 0.484 | 0.5793 | 0.4786 | 0.6082 |
+| acc_at_50pct | 0.6199 | 0.6031 | 0.7439 | 0.6236 | 0.7492 |
+| acc_at_75pct | 0.7345 | 0.7299 | 0.7437 | 0.7369 | 0.7485 |
+| acc_at_100pct | 0.7345 | 0.7299 | 0.7437 | 0.7369 | 0.7485 |
+| acc_time_area | 0.5745 | 0.5744 | 0.653 | 0.5833 | 0.656 |
+| compute_fraction | 0.04967 | 0.05079 | 0.05457 | 0.05309 | 0.0575 |
+| gate_wait_fraction | 0.001608 | 0.6577 | 0.7069 | 0.6621 | 0.7021 |
+| rank_compute_s | 468 | 474.1 | 474.7 | 490.5 | 495.1 |
+| rank_gate_wait_s | 15.15 | 6140 | 6150 | 6118 | 6045 |
+| rank_sync_s | 8797 | 2573 | 378.7 | 2486 | 366.2 |
+| rank_intra_sync_s | 0 | 0 | 1545 | 0 | 1562 |
+| steps_total | 140800 | 140800 | 140800 | 140800 | 140800 |
+| steps_in_outage | 20 | 0 | 0 | 0 | 2610 |
+| steps_in_outage_frac | 0.000142 | 0 | 0 | 0 | 0.01854 |
+| global_syncs_per_rank | 4400 | 4400 | 550 | 4211 | 529 |
+| intra_syncs_per_rank | 0 | 0 | 3850 | 0 | 3871 |
+| defer_local_decisions | 0 | 0 | 0 | 3 | 3 |
+| effective_H_median | 8 | 8 | 64 | 8 | 64 |
+| effective_H_max | 8 | 8 | 64 | 512 | 512 |
+| sync_gap_median_s | 0.6894 | 0.6916 | 4.808 | 0.7003 | 4.824 |
+| sync_gap_max_s | 2093 | 2024 | 2028 | 2024 | 2028 |
+| rel_drift_median | 1.193 | 1.19 | 0.9633 | 1.193 | 0.9637 |
+| rel_drift_p95 | 1.676 | 1.674 | 0.9873 | 1.682 | 0.9853 |
+| contacts_used | 4 | 4 | 4 | 4 | 4 |
+| contacts_total | 6 | 6 | 6 | 6 | 6 |
+| gpu_energy_kj | 4063 | 1784 | 1538 | 1769 | 1559 |
+| energy_to_60_kj | 2810 | 1313 | 879.9 | 1300 | 891.5 |
+| outage_exposed_rate | 0.0006818 | 0 | 0 | 0 | 0 |
+| observed_failures | 0 | 0 | 0 | 0 | 0 |
+| completed_logical_gb | 789.9 | 789.9 | 98.74 | 756 | 94.97 |
+| tcp_retx_ratio_pct | 0.001851 | 8.302e-05 | 8.676e-05 | 9.802e-06 | 6.409e-05 |
+| tcp_aborted_on_timeout | 2 | 2 | 2 | 0 | 0 |
+| tcp_rto_timeouts | 591 | 389 | 388 | 338 | 360 |
+| tcp_max_backoff | 23 | 6 | 6 | 6 | 6 |
+| tcp_recovery_max_s | 115.7 |  |  |  |  |

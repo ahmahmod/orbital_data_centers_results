@@ -1,0 +1,259 @@
+{
+  "method": "diloco8",
+  "init_unix_s": 1797036297.9053233,
+  "duration_s": 15000,
+  "nodes": [
+    {
+      "rank": 0,
+      "host": "graffiti-2.nancy.grid5000.fr",
+      "ip": "172.16.64.2",
+      "iface": "ens4f0",
+      "gpu_class": "allocated NVIDIA GPU",
+      "sat": "SAT-000-009"
+    },
+    {
+      "rank": 1,
+      "host": "graffiti-3.nancy.grid5000.fr",
+      "ip": "172.16.64.3",
+      "iface": "ens4f0",
+      "gpu_class": "allocated NVIDIA GPU",
+      "sat": "SAT-003-005"
+    },
+    {
+      "rank": 2,
+      "host": "graffiti-5.nancy.grid5000.fr",
+      "ip": "172.16.64.5",
+      "iface": "ens4f0",
+      "gpu_class": "allocated NVIDIA GPU",
+      "sat": "SAT-010-025"
+    },
+    {
+      "rank": 3,
+      "host": "graffiti-6.nancy.grid5000.fr",
+      "ip": "172.16.64.6",
+      "iface": "ens4f0",
+      "gpu_class": "allocated NVIDIA GPU",
+      "sat": "SAT-003-006"
+    }
+  ],
+  "schedule_mode": "aware",
+  "e3_margin_s": 15.0,
+  "e3_estimate_factor": 2.0,
+  "trace_file": "/home/amahmod/experiments_grid/contact_aware_sched/E3_2/traces/_aligned/fq27/9h/directed_trace.csv",
+  "trace_sha256": "bf0248525434d15affa1005c8244216f575953370aec62804719585506d54bfd",
+  "tc_applied": true,
+  "network_mode": "selective_tc",
+  "rate_scale": 1.0,
+  "dataset": "cifar100",
+  "comm_timeout_s": 5000,
+  "shutdown_grace_s": 300,
+  "training_profile": "E3_native_nccl_contact_v6",
+  "tcp_monitor": {
+    "enabled": true,
+    "sample_ms": 100,
+    "nstat_ms": 1000,
+    "backend": "ss_v2_process"
+  },
+  "validation_schedule": "every_step_checkpoint",
+  "eval_steps": 128,
+  "validation_protocol": "worker_local_no_collective",
+  "schedule_policy_file": "/home/amahmod/experiments_grid/contact_aware_sched/E3_2/diloco/schedule.py",
+  "trainer_file": "/home/amahmod/experiments_grid/contact_aware_sched/E3_2/diloco/train.py",
+  "sync_transport": "native_nccl",
+  "nccl_algorithm": "Ring",
+  "nccl_topology_policy": "ring_strict",
+  "control_transport": "frontend_tcp",
+  "nccl_grant_config": {
+    "E3_GRANT_MAX_OPS": "1024",
+    "E3_LOCAL_STEP_BUDGET_S": ".25",
+    "E3_NCCL_ESTIMATOR": "adaptive_v1",
+    "E3_COMPUTE_FACTOR": "1.5",
+    "E3_OBSERVED_FACTOR": "1.5",
+    "E3_MIN_TRANSFER_S": ".5",
+    "E3_OBSERVED_WINDOW": "32",
+    "E3_OBSERVED_MAX_AGE_S": "120",
+    "E3_OBSERVED_QUANTILE": ".9",
+    "E3_CONTACT_OPEN_GUARD_S": ".25",
+    "E3_LAUNCH_GUARD_S": ".25",
+    "E3_CONTROL_POLL_S": ".05",
+    "E3_RENDEZVOUS_TIMEOUT": "180"
+  },
+  "ddp_adaptive_timing": null,
+  "gloo_config": null,
+  "reactive_stop_config": null,
+  "nccl_control_policy": "contact_batch_grants",
+  "max_epochs": 100,
+  "lr_schedule_epochs": 100,
+  "warmup_epochs": 5,
+  "lr": 0.1,
+  "min_lr": 0.0001,
+  "lr_schedule": "warmup5_cosine100",
+  "model": "ResNet18_CIFAR_stem",
+  "outer_lr": 0.3,
+  "outer_momentum": 0.9,
+  "seed": 2026,
+  "batch_size": 32,
+  "num_workers": 4,
+  "weight_decay": 0.0005,
+  "amp_fp16": true,
+  "validation_source": "train-holdout",
+  "val_size": 5000,
+  "eval_interval_s": 300.0,
+  "resource_interval_s": 2.0,
+  "startup_mode": "four_worker_readiness",
+  "startup_ready_timeout_s": 1800.0,
+  "adaptive_control": {
+    "version": "adaptive_contact_control_v1",
+    "method_h": 8,
+    "global_sync_h": 8,
+    "validation_every_steps": 128,
+    "validation_model": "global_anchor",
+    "adaptive_h": {
+      "max_local_steps": 512,
+      "min_defer_s": 5.0,
+      "policy": "defer_to_predicted_contact_start"
+    },
+    "hierarchical": null
+  },
+  "anchor_validation_bn": "anchor_snapshot",
+  "longest_ring_outage_s": 1890.2569999999996,
+  "tcp_retries2_policy": {
+    "requested": "auto",
+    "value": 50,
+    "kernel_give_up_s": 5124.6
+  },
+  "tcp_kernel_before": {
+    "graffiti-2.nancy.grid5000.fr": {
+      "net.ipv4.tcp_retries1": "3",
+      "net.ipv4.tcp_retries2": "15",
+      "net.ipv4.tcp_syn_retries": "6",
+      "net.ipv4.tcp_keepalive_time": "7200",
+      "net.ipv4.tcp_keepalive_intvl": "75",
+      "net.ipv4.tcp_keepalive_probes": "9",
+      "net.ipv4.tcp_congestion_control": "cubic",
+      "net.ipv4.tcp_sack": "1",
+      "net.ipv4.tcp_frto": "2",
+      "kernel": "6.12.121+deb13-amd64"
+    },
+    "graffiti-3.nancy.grid5000.fr": {
+      "net.ipv4.tcp_retries1": "3",
+      "net.ipv4.tcp_retries2": "15",
+      "net.ipv4.tcp_syn_retries": "6",
+      "net.ipv4.tcp_keepalive_time": "7200",
+      "net.ipv4.tcp_keepalive_intvl": "75",
+      "net.ipv4.tcp_keepalive_probes": "9",
+      "net.ipv4.tcp_congestion_control": "cubic",
+      "net.ipv4.tcp_sack": "1",
+      "net.ipv4.tcp_frto": "2",
+      "kernel": "6.12.121+deb13-amd64"
+    },
+    "graffiti-5.nancy.grid5000.fr": {
+      "net.ipv4.tcp_retries1": "3",
+      "net.ipv4.tcp_retries2": "15",
+      "net.ipv4.tcp_syn_retries": "6",
+      "net.ipv4.tcp_keepalive_time": "7200",
+      "net.ipv4.tcp_keepalive_intvl": "75",
+      "net.ipv4.tcp_keepalive_probes": "9",
+      "net.ipv4.tcp_congestion_control": "cubic",
+      "net.ipv4.tcp_sack": "1",
+      "net.ipv4.tcp_frto": "2",
+      "kernel": "6.12.121+deb13-amd64"
+    },
+    "graffiti-6.nancy.grid5000.fr": {
+      "net.ipv4.tcp_retries1": "3",
+      "net.ipv4.tcp_retries2": "15",
+      "net.ipv4.tcp_syn_retries": "6",
+      "net.ipv4.tcp_keepalive_time": "7200",
+      "net.ipv4.tcp_keepalive_intvl": "75",
+      "net.ipv4.tcp_keepalive_probes": "9",
+      "net.ipv4.tcp_congestion_control": "cubic",
+      "net.ipv4.tcp_sack": "1",
+      "net.ipv4.tcp_frto": "2",
+      "kernel": "6.12.121+deb13-amd64"
+    }
+  },
+  "readiness_unix_s": {
+    "0": 1797036125.7142766,
+    "1": 1797036125.7335749,
+    "2": 1797036125.7092073,
+    "3": 1797036125.7337208
+  },
+  "nccl_topology": {
+    "requested": "ring_strict",
+    "effective": "verified_ring_union",
+    "fallback": false,
+    "algorithm": "Ring",
+    "detected_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "required_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "verification_reason": "verified",
+    "verification_attempts": 1,
+    "verification_elapsed_s": 0.005521846003830433,
+    "socket_connections_checked": true
+  }
+}

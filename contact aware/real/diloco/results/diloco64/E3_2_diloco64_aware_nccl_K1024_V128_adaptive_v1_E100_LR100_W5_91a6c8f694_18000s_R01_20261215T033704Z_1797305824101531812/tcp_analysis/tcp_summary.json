@@ -1,0 +1,259 @@
+{
+  "scope": "trainer-owned peer TCP candidates, excludes rendezvous port; not verified training-data-only (NCCL/Gloo bootstrap and control may remain)",
+  "rank_statuses": [
+    {
+      "rank": 0,
+      "samples": 59717,
+      "rows": 363024,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.08004216399967845,
+      "max_gap_s": 1.8332813019987952,
+      "complete": true,
+      "byte_counter_rows": 183873,
+      "attempts": 59717,
+      "local_path": "/tmp/e3-tcp-5c9w6b7h",
+      "scope": "owned established peer sockets excluding master port",
+      "updated_unix": 1797312063.5269241,
+      "finalized": true
+    },
+    {
+      "rank": 1,
+      "samples": 58153,
+      "rows": 360177,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.5051801970002998,
+      "max_gap_s": 1.8342261239995423,
+      "complete": true,
+      "byte_counter_rows": 185718,
+      "attempts": 58153,
+      "local_path": "/tmp/e3-tcp-psivoylm",
+      "scope": "owned established peer sockets excluding master port",
+      "updated_unix": 1797312063.5621943,
+      "finalized": true
+    },
+    {
+      "rank": 2,
+      "samples": 59799,
+      "rows": 363515,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.07078485800047929,
+      "max_gap_s": 1.8510997600005794,
+      "complete": true,
+      "byte_counter_rows": 184118,
+      "attempts": 59799,
+      "local_path": "/tmp/e3-tcp-kclh7d1x",
+      "scope": "owned established peer sockets excluding master port",
+      "updated_unix": 1797312063.5672956,
+      "finalized": true
+    },
+    {
+      "rank": 3,
+      "samples": 59764,
+      "rows": 370019,
+      "empty": 0,
+      "errors": [],
+      "max_query_s": 0.07719931799965707,
+      "max_gap_s": 1.7963434169996617,
+      "complete": true,
+      "byte_counter_rows": 190727,
+      "attempts": 59764,
+      "local_path": "/tmp/e3-tcp-lqyvjio6",
+      "scope": "owned established peer sockets excluding master port",
+      "updated_unix": 1797312063.5575192,
+      "finalized": true
+    }
+  ],
+  "rank_coverage": [
+    {
+      "rank": 0,
+      "rows": 363024,
+      "sample_count": 59717,
+      "complete": true,
+      "first_unix": 1797305902.2507823,
+      "last_unix": 1797312062.9905717,
+      "attempts": 59717,
+      "errors": 0
+    },
+    {
+      "rank": 1,
+      "rows": 360177,
+      "sample_count": 58153,
+      "complete": true,
+      "first_unix": 1797305902.3278856,
+      "last_unix": 1797312062.9977527,
+      "attempts": 58153,
+      "errors": 0
+    },
+    {
+      "rank": 2,
+      "rows": 363515,
+      "sample_count": 59799,
+      "complete": true,
+      "first_unix": 1797305902.30041,
+      "last_unix": 1797312062.9625456,
+      "attempts": 59799,
+      "errors": 0
+    },
+    {
+      "rank": 3,
+      "rows": 370019,
+      "sample_count": 59764,
+      "complete": true,
+      "first_unix": 1797305902.2569513,
+      "last_unix": 1797312062.9784985,
+      "attempts": 59764,
+      "errors": 0
+    }
+  ],
+  "observed_ranks": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "missing_ranks": [],
+  "monitor_complete": true,
+  "socket_count": 37,
+  "interval_count": 1402680,
+  "missing_sample_intervals": 0,
+  "counter_resets": 0,
+  "totals": {
+    "bytes_sent": 148106564328,
+    "bytes_retrans": 80280,
+    "bytes_acked": 148106483784,
+    "bytes_received": 148106483712,
+    "data_segs_out": 102536637,
+    "segs_out": 107048506,
+    "total_retrans": 96
+  },
+  "retx_ratio_pct": 5.4204214623607215e-05,
+  "recovery_count": 0,
+  "round_count": 2200,
+  "recovery_upper_s_max": null,
+  "recovery_censored": 0,
+  "max_backoff": 6,
+  "max_rto_ms": 13824.0,
+  "stalled_with_unacked_s_max": 18.699149131774902,
+  "nstat_deltas_by_rank": {
+    "0": {
+      "TcpRetransSegs": 27483,
+      "TcpExtTCPTimeouts": 67,
+      "TcpExtTCPAbortOnTimeout": 1,
+      "TcpExtTCPLossProbes": 264,
+      "TcpExtTCPSpuriousRTOs": 0,
+      "TcpExtTCPAbortOnData": 0,
+      "TcpExtTCPAbortOnClose": 23,
+      "TcpEstabResets": 0,
+      "TcpAttemptFails": 0,
+      "TcpExtTCPSynRetrans": 16
+    },
+    "1": {
+      "TcpRetransSegs": 29123,
+      "TcpExtTCPTimeouts": 39,
+      "TcpExtTCPAbortOnTimeout": 0,
+      "TcpExtTCPLossProbes": 142,
+      "TcpExtTCPSpuriousRTOs": 0,
+      "TcpExtTCPAbortOnData": 2,
+      "TcpExtTCPAbortOnClose": 27,
+      "TcpEstabResets": 0,
+      "TcpAttemptFails": 0,
+      "TcpExtTCPSynRetrans": 16
+    },
+    "2": {
+      "TcpRetransSegs": 26002,
+      "TcpExtTCPTimeouts": 118,
+      "TcpExtTCPAbortOnTimeout": 2,
+      "TcpExtTCPLossProbes": 253,
+      "TcpExtTCPSpuriousRTOs": 0,
+      "TcpExtTCPAbortOnData": 0,
+      "TcpExtTCPAbortOnClose": 21,
+      "TcpEstabResets": 2,
+      "TcpAttemptFails": 0,
+      "TcpExtTCPSynRetrans": 16
+    },
+    "3": {
+      "TcpRetransSegs": 23466,
+      "TcpExtTCPTimeouts": 96,
+      "TcpExtTCPAbortOnTimeout": 0,
+      "TcpExtTCPLossProbes": 145,
+      "TcpExtTCPSpuriousRTOs": 0,
+      "TcpExtTCPAbortOnData": 1,
+      "TcpExtTCPAbortOnClose": 26,
+      "TcpEstabResets": 0,
+      "TcpAttemptFails": 0,
+      "TcpExtTCPSynRetrans": 16
+    }
+  },
+  "nstat_deltas_total": {
+    "TcpRetransSegs": 106074,
+    "TcpExtTCPTimeouts": 320,
+    "TcpExtTCPAbortOnTimeout": 3,
+    "TcpExtTCPLossProbes": 804,
+    "TcpExtTCPSpuriousRTOs": 0,
+    "TcpExtTCPAbortOnData": 3,
+    "TcpExtTCPAbortOnClose": 97,
+    "TcpEstabResets": 2,
+    "TcpAttemptFails": 0,
+    "TcpExtTCPSynRetrans": 64
+  },
+  "kernel_tcp": {
+    "graffiti-1.nancy.grid5000.fr": {
+      "net.ipv4.tcp_retries1": "3",
+      "net.ipv4.tcp_retries2": "15",
+      "net.ipv4.tcp_syn_retries": "6",
+      "net.ipv4.tcp_keepalive_time": "7200",
+      "net.ipv4.tcp_keepalive_intvl": "75",
+      "net.ipv4.tcp_keepalive_probes": "9",
+      "net.ipv4.tcp_congestion_control": "cubic",
+      "net.ipv4.tcp_sack": "1",
+      "net.ipv4.tcp_frto": "2",
+      "kernel": "6.12.121+deb13-amd64"
+    },
+    "graffiti-10.nancy.grid5000.fr": {
+      "net.ipv4.tcp_retries1": "3",
+      "net.ipv4.tcp_retries2": "15",
+      "net.ipv4.tcp_syn_retries": "6",
+      "net.ipv4.tcp_keepalive_time": "7200",
+      "net.ipv4.tcp_keepalive_intvl": "75",
+      "net.ipv4.tcp_keepalive_probes": "9",
+      "net.ipv4.tcp_congestion_control": "cubic",
+      "net.ipv4.tcp_sack": "1",
+      "net.ipv4.tcp_frto": "2",
+      "kernel": "6.12.121+deb13-amd64"
+    },
+    "graffiti-8.nancy.grid5000.fr": {
+      "net.ipv4.tcp_retries1": "3",
+      "net.ipv4.tcp_retries2": "15",
+      "net.ipv4.tcp_syn_retries": "6",
+      "net.ipv4.tcp_keepalive_time": "7200",
+      "net.ipv4.tcp_keepalive_intvl": "75",
+      "net.ipv4.tcp_keepalive_probes": "9",
+      "net.ipv4.tcp_congestion_control": "cubic",
+      "net.ipv4.tcp_sack": "1",
+      "net.ipv4.tcp_frto": "2",
+      "kernel": "6.12.121+deb13-amd64"
+    },
+    "graffiti-9.nancy.grid5000.fr": {
+      "net.ipv4.tcp_retries1": "3",
+      "net.ipv4.tcp_retries2": "15",
+      "net.ipv4.tcp_syn_retries": "6",
+      "net.ipv4.tcp_keepalive_time": "7200",
+      "net.ipv4.tcp_keepalive_intvl": "75",
+      "net.ipv4.tcp_keepalive_probes": "9",
+      "net.ipv4.tcp_congestion_control": "cubic",
+      "net.ipv4.tcp_sack": "1",
+      "net.ipv4.tcp_frto": "2",
+      "kernel": "6.12.121+deb13-amd64"
+    }
+  },
+  "tcp_retries2_policy": {
+    "requested": "auto",
+    "value": 50,
+    "kernel_give_up_s": 5124.6
+  },
+  "aborted_on_timeout": 3,
+  "note": "Observed interval deltas only; boundary intervals, socket closure and failed samples can omit bytes. Round totals are conservative; no per-event timing. nstat is namespace-wide."
+}

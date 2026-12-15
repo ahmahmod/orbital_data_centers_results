@@ -1,0 +1,42 @@
+| metric | diloco64 off | diloco64 aware |
+|---|---|---|
+| run_success | True | True |
+| final_accuracy | 0.7539 | 0.7501 |
+| tta_50_s | 266.6 | 306.9 |
+| tta_60_s | 620.4 | 698.5 |
+| tta_70_s | 854.7 | 2999 |
+| acc_at_25pct | 0.6931 | 0.633 |
+| acc_at_50pct | 0.7539 | 0.7501 |
+| acc_at_75pct | 0.7539 | 0.7501 |
+| acc_at_100pct | 0.7539 | 0.7501 |
+| acc_time_area | 0.7041 | 0.682 |
+| compute_fraction | 0.1525 | 0.1561 |
+| gate_wait_fraction | 0.000466 | 0.6734 |
+| rank_compute_s | 473.2 | 492.2 |
+| rank_gate_wait_s | 1.446 | 2123 |
+| rank_sync_s | 2482 | 390.7 |
+| rank_intra_sync_s | 0 | 0 |
+| steps_total | 140800 | 140800 |
+| steps_in_outage | 213 | 0 |
+| steps_in_outage_frac | 0.001513 | 0 |
+| global_syncs_per_rank | 550 | 550 |
+| intra_syncs_per_rank | 0 | 0 |
+| defer_local_decisions | 0 | 0 |
+| effective_H_median | 64 | 64 |
+| effective_H_max | 64 | 64 |
+| sync_gap_median_s | 1.889 | 2.046 |
+| sync_gap_max_s | 2063 | 2025 |
+| rel_drift_median | 1.559 | 1.559 |
+| rel_drift_p95 | 1.638 | 1.639 |
+| contacts_used | 2 | 2 |
+| contacts_total | 3 | 3 |
+| gpu_energy_kj | 1524 | 791.3 |
+| energy_to_60_kj | 382 | 413.4 |
+| outage_exposed_rate | 0.001818 | 0 |
+| observed_failures | 0 | 0 |
+| completed_logical_gb | 98.74 | 98.74 |
+| tcp_retx_ratio_pct | 0.001775 | 7.616e-05 |
+| tcp_aborted_on_timeout | 2 | 0 |
+| tcp_rto_timeouts | 355 | 239 |
+| tcp_max_backoff | 22 | 6 |
+| tcp_recovery_max_s | 55.62 |  |

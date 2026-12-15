@@ -1,0 +1,19 @@
+{
+  "rank": 2,
+  "samples": 310193,
+  "rows": 1873136,
+  "empty": 0,
+  "errors": [
+    "Command '['ss', '-tinpoeOH', 'state', 'established']' died with <Signals.SIGTERM: 15>."
+  ],
+  "max_query_s": 0.07476005799981067,
+  "max_gap_s": 9.58473536800011,
+  "complete": false,
+  "byte_counter_rows": 942557,
+  "attempts": 310194,
+  "local_path": "/tmp/e3-tcp-w8yjsoe0",
+  "scope": "owned established peer sockets excluding master port",
+  "updated_unix": 1797145509.1786664,
+  "error_count": 1,
+  "finalized": true
+}
